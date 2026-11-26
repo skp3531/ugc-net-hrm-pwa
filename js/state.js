@@ -23,12 +23,16 @@ class AppState {
   loadState() {
     // 1. Settings (Theme, Font Size, Active Exam)
     this.settings = this.getStorage(STORAGE_KEYS.SETTINGS, {
-      theme: 'dark',
+      theme: 'light',
       fontSize: 'md',
       activeExam: 'ugc-net',
       activeSubject: 'hrm-code-55',
       haptics: true
     });
+    // Ensure default day mode unless user explicitly toggled/saved their preference
+    if (!this.settings.theme || !this.settings.userSetTheme) {
+      this.settings.theme = 'light';
+    }
 
     // 2. Daily Streak & Stats
     this.streakData = this.getStorage(STORAGE_KEYS.STREAK, {
@@ -88,6 +92,7 @@ class AppState {
   // --- Theme & Font Settings ---
   setTheme(theme) {
     this.settings.theme = theme;
+    this.settings.userSetTheme = true;
     this.setStorage(STORAGE_KEYS.SETTINGS, this.settings);
     this.applyTheme();
     this.notify('settings_changed', this.settings);

@@ -19,17 +19,17 @@
   --color-purple: #8b5cf6;
   --color-purple-bg: rgba(139, 92, 246, 0.15);
 
-  /* Backgrounds & Surfaces (Dark default) */
-  --bg-app: #0b0f19;
-  --bg-surface: #111827;
-  --bg-surface-elevated: #1f2937;
-  --bg-surface-glass: rgba(17, 24, 39, 0.85);
+  /* Backgrounds & Surfaces (Default Day / Light mode) */
+  --bg-app: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f1f5f9;
+  --bg-surface-glass: rgba(255, 255, 255, 0.9);
   
   /* Text & Borders */
-  --text-main: #f9fafb;
-  --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
-  --border-subtle: rgba(255, 255, 255, 0.08);
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --border-subtle: rgba(0, 0, 0, 0.08);
   --border-focus: #6366f1;
 
   /* Typography */
@@ -49,12 +49,28 @@
   --radius-full: 9999px;
 
   /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Theme overrides */
+html.dark {
+  --bg-app: #0b0f19;
+  --bg-surface: #111827;
+  --bg-surface-elevated: #1f2937;
+  --bg-surface-glass: rgba(17, 24, 39, 0.85);
+  --text-main: #f9fafb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --color-primary-light: rgba(79, 70, 229, 0.12);
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
 }
 
-/* Light Theme overrides */
+/* Light Theme (explicit) */
 html.light {
   --bg-app: #f8fafc;
   --bg-surface: #ffffff;
@@ -65,7 +81,9 @@ html.light {
   --text-muted: #94a3b8;
   --border-subtle: rgba(0, 0, 0, 0.08);
   --color-primary-light: rgba(79, 70, 229, 0.08);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
 /* Font Size Scaling */

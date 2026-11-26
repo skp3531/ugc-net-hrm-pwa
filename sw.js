@@ -4,7 +4,7 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v1.2.0';
+const CACHE_VERSION = 'pariksha-v1.3.0';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 

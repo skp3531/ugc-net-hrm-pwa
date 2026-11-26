@@ -1,0 +1,459 @@
+{
+  "id": "notes-organizational-behaviour",
+  "exam": "UGC NET Paper II - HRM & Labour Welfare (Code 55)",
+  "unit": "Unit IV: Organizational Behaviour",
+  "badge": "REVISION NOTES",
+  "title": "Organizational Behaviour",
+  "subtitle": "Introduction & Scope of OB, Contributing Disciplines, Models of OB, SOBC Model, OCB, Evidence-Based Management, Industrial Psychology",
+  "sourceDocument": "Book - Organizational Behaviour_COMPLETE.pdf",
+  "estimatedReadMinutes": 14,
+  "tags": [
+    "Organizational Behaviour",
+    "Contributing Disciplines",
+    "Models of OB",
+    "SOBC Model",
+    "Fred Luthans",
+    "OCB",
+    "Evidence-Based Management",
+    "Industrial Psychology"
+  ],
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "id": "introduction-to-ob",
+      "title": "Introduction to Organizational Behaviour",
+      "summary": "Organizational Behaviour (OB) studies individual and group behavior and the impact of organizational structure to improve organizational effectiveness.",
+      "keyPoints": [
+        {
+          "term": "Stephen P. Robbins' Definition of OB",
+          "definition": "A field of study that focuses on understanding the behavior of individuals and groups within an organization and the impact of organizational structure on that behavior, using this knowledge to improve organizational effectiveness."
+        },
+        {
+          "term": "Core Aspects Studied in OB",
+          "definition": "Personality, perception, motivation, and communication analyzed in relation to organizational structure, culture, systems, and the influence of modern technology."
+        },
+        {
+          "term": "Ultimate Goal of OB",
+          "definition": "To promote the growth and success of the organization by identifying areas for improvement and implementing changes that increase efficiency and productivity."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "id": "scope-of-organizational-behavior",
+      "title": "Scope of Organizational Behavior",
+      "summary": "The scope of OB spans 14 key workplace concepts covering individual dynamics, group processes, leadership, structure, culture, change, conflict, and power.",
+      "keyPoints": [
+        {
+          "term": "1. Individual Behavior",
+          "definition": "Studies individual behavior, attitudes, personality, learning, and perception in the workplace context."
+        },
+        {
+          "term": "2. Group Behavior",
+          "definition": "Examines dynamics within teams, workgroups, and larger organizational units, including communication, decision-making, and conflicts."
+        },
+        {
+          "term": "3. Leadership and Management",
+          "definition": "Focuses on leadership styles, effectiveness, and management practices guiding individuals and teams."
+        },
+        {
+          "term": "4. Organizational Structure",
+          "definition": "Analyzes various organizational structures, their impact, and design on organizational effectiveness."
+        },
+        {
+          "term": "5. Organizational Culture",
+          "definition": "Studies shared values, beliefs, norms, and practices shaping an organization's culture and their influence on behavior."
+        },
+        {
+          "term": "6. Job Design and Satisfaction",
+          "definition": "Explores job design principles and factors contributing to employee satisfaction and engagement."
+        },
+        {
+          "term": "7. Workplace Diversity and Inclusion",
+          "definition": "Deals with managing differences in demographics and perspectives to create inclusive work environments."
+        },
+        {
+          "term": "8. Employee Motivation",
+          "definition": "Focuses on factors driving and sustaining employee motivation and engagement."
+        },
+        {
+          "term": "9. Impact of Personality on Performance",
+          "definition": "Explores how individual personality traits affect job performance and behavior in an organizational setting."
+        },
+        {
+          "term": "10. Designing Effective Teams and Groups",
+          "definition": "Studies methodologies for creating and managing effective teams to enhance organizational productivity."
+        },
+        {
+          "term": "11. Organizational Development",
+          "definition": "Focuses on planned strategies for organizational growth, effectiveness, and improvement."
+        },
+        {
+          "term": "12. Change Management",
+          "definition": "Examines strategies and processes to manage and implement change effectively within organizations."
+        },
+        {
+          "term": "13. Management of Conflict and Stress",
+          "definition": "Deals with handling conflicts and stress in the workplace and their impact on organizational performance."
+        },
+        {
+          "term": "14. Power and Politics",
+          "definition": "Explores power dynamics, political behavior, and their influence within organizational settings."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "id": "disciplines-contributing-to-ob",
+      "title": "Disciplines that Contribute to OB",
+      "summary": "OB is an interdisciplinary field drawing from Psychology, Social Psychology, Sociology, Anthropology, Political Science, and Economics across individual, group, and organizational system units of analysis.",
+      "categories": [
+        {
+          "name": "Psychology",
+          "description": "An applied science explaining and predicting individual human behavior (Unit of Analysis: Individual). Contributes to intra-individual dynamics.",
+          "examples": [
+            "Learning and motivation",
+            "Individual decision-making, personality, perception, attitude",
+            "Job satisfaction, performance appraisal, opinion, job design, work stress, conflict management"
+          ]
+        },
+        {
+          "name": "Social Psychology",
+          "description": "A branch blending psychology and sociology to focus on people's influence on one another (Unit of Analysis: Group).",
+          "examples": [
+            "Measuring, understanding, and changing attitudes",
+            "Communication patterns and building trust",
+            "Group behavior, power, decision-making, and conflict"
+          ]
+        },
+        {
+          "name": "Sociology",
+          "description": "Studies group behavior and people in relation to their social environment or culture, especially formal and complex organizations (Units of Analysis: Group and Organizational System).",
+          "examples": [
+            "Organizational culture and formal organizational theory and structure",
+            "Organizational change and organizational technology",
+            "Communications, power, and conflicts"
+          ]
+        },
+        {
+          "name": "Anthropology",
+          "description": "Studies human activities in cultural and environmental frameworks, helping understand differences in fundamental values, attitudes, and behavior across countries and organizations (Units of Analysis: Group and Organizational System).",
+          "examples": [
+            "Comparative values and comparative attitudes",
+            "Organizational culture"
+          ]
+        },
+        {
+          "name": "Political Science",
+          "description": "Investigates behavior of individuals and groups within political environments.",
+          "examples": [
+            "Conflict resolution",
+            "Group coalition",
+            "Allocation of power and manipulation of power for self-interest"
+          ]
+        },
+        {
+          "name": "Economics",
+          "description": "Listed among the foundational disciplines contributing to understanding human behavior within organizations.",
+          "examples": [
+            "Economic foundations of organizational behavior"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "id": "models-of-organizational-behaviour",
+      "title": "Models of Organizational Behaviour",
+      "summary": "Models of OB are broadly classified into four types—Autocratic, Custodial, Supportive, and Collegial—progressing from power and obedience to teamwork and self-actualization.",
+      "categories": [
+        {
+          "name": "Autocratic Model",
+          "description": "Motto: 'Might is right'. Depends on power and authority (similar to McGregor's Theory X). Management views employees as passive and resistant; employee orientation is obedience to boss; psychological result is dependence on boss whose power to hire/fire is near absolute. Pays minimum wages for minimum performance to satisfy survival/subsistence needs. Level of morale: Compliance.",
+          "examples": [
+            "Command-driven boss-subordinate workplaces"
+          ]
+        },
+        {
+          "name": "Custodial Model",
+          "description": "Emerged to dispel insecurity, frustration, and aggression caused by the autocratic model. Depends on economic resources/money, job security, welfare, and maintenance factors. Shifts employee dependence from boss to the organization. Managers operate mostly out of McGregor's Theory X. Performance result: Passive co-operation. Level of morale: Satisfaction.",
+          "examples": [
+            "Organizations emphasizing pensions, welfare benefits, and job security"
+          ]
+        },
+        {
+          "name": "Supportive Model",
+          "description": "Based on leadership motivating people rather than money. Management provides a climate to help employees grow and accomplish work, acting as a helper to solve problems. Employees feel participation and task involvement, fulfilling self-esteem and recognition needs. Performance result: Efficient. Level of morale: Motivation.",
+          "examples": [
+            "Participative, leadership-driven teams"
+          ]
+        },
+        {
+          "name": "Collegial Model",
+          "description": "Extension of the supportive model based on a body of persons with a common purpose and mutual contribution. Managerial orientation is teamwork; employee orientation is responsibility; psychological result is self-discipline, fulfilling self-actualization needs. Performance result: Effective. Level of morale: Commitment.",
+          "examples": [
+            "Research labs and collaborative professional teams"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 5,
+      "id": "sobc-model",
+      "title": "SOBC Model",
+      "summary": "Proposed by Fred E. Luthans, the SOBC Model frames OB as a cause-effect interaction: Stimulus -> Organism -> Behaviour -> Consequences.",
+      "keyPoints": [
+        {
+          "term": "SOBC Framework Philosophy",
+          "definition": "Developed by Fred E. Luthans; based on the philosophy that 'human behaviour is caused and follows the cause-effect relationship'. All four variables interact continuously and reciprocally."
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "name": "Stimuli (S) or Situation (Cause)",
+          "detail": "Includes overt and covert stimuli, physical, socio-cultural, international, and technological environment. Organizational culture is the most important determinant of situational behaviour. Major situational inputs: organizational structure (designations, roles, positions), management processes (decision-making, control, communication, power, goal setting), and job design."
+        },
+        {
+          "step": 2,
+          "name": "Organism (O) or Organisational Participants (Individual)",
+          "detail": "Consists of cognitive mediators and physiological beings. Personality, perception, attitudes, motivation, and learning processes form the heart of micro OB and the most vital constituent in the model."
+        },
+        {
+          "step": 3,
+          "name": "Behaviour (B) or Organisational Behaviour (Action)",
+          "detail": "Individual and group behaviour representing reaction patterns to stimuli. Regulated by group dynamics, stress, conflict, politics, power, leadership, and HRM dynamics."
+        },
+        {
+          "step": 4,
+          "name": "Consequences (C) or Organisational and Behavioural Consequences (Result)",
+          "detail": "Overt and covert, positive and negative contingent consequences and environmental dynamics. Final outcomes include performance, relations, satisfaction, turnover, productivity, effectiveness, absenteeism, and morale."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 6,
+      "id": "organizational-citizenship-behaviour",
+      "title": "Organizational Citizenship Behaviour",
+      "summary": "OCB comprises discretionary, voluntary 'extra mile' employee actions beyond formal job requirements that foster positive workplace culture and productivity.",
+      "keyPoints": [
+        {
+          "term": "Organizational Citizenship Behaviour (OCB)",
+          "definition": "Voluntary, discretionary actions by employees that support the effective functioning of the organization but are not part of their formal job requirements ('going the extra mile')."
+        },
+        {
+          "term": "Examples of OCB",
+          "definition": "Helping a co-worker with a task, participating in company-organized volunteer work, promoting company image and reputation, showing commitment and dedication, and being cooperative and friendly with colleagues."
+        },
+        {
+          "term": "Benefits and Encouragement of OCB",
+          "definition": "Contributes to a positive and productive workplace culture, better morale, higher job satisfaction, and increased productivity. Organizations encourage OCB by recognizing and rewarding it, promoting a positive work culture, and fostering teamwork and interdependence."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 7,
+      "id": "evidence-based-management",
+      "title": "Evidence-Based Management",
+      "summary": "Evidence-Based Management (EBM) grounds managerial decisions in scientific research and data rather than intuition, tradition, or personal experience.",
+      "keyPoints": [
+        {
+          "term": "Evidence-Based Management (EBM)",
+          "definition": "An approach to organizational decision-making emphasizing the use of data and the latest scientific research evidence to inform management practices, rather than relying on intuition, tradition, or personal experience."
+        },
+        {
+          "term": "Applications of EBM in OB",
+          "definition": "Applied to employee motivation (designing effective incentives), leadership (identifying effective styles), organizational culture, and human resource management."
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "name": "Identify the Problem or Decision",
+          "detail": "Identify the specific problem or decision that needs to be made."
+        },
+        {
+          "step": 2,
+          "name": "Systematic Search for Evidence",
+          "detail": "Conduct a systematic search for the best available evidence."
+        },
+        {
+          "step": 3,
+          "name": "Critically Evaluate Evidence",
+          "detail": "Critically evaluate the evidence to determine its validity and usefulness."
+        },
+        {
+          "step": 4,
+          "name": "Apply Evidence",
+          "detail": "Apply the evaluated evidence to make an informed decision."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 8,
+      "id": "industrial-psychology",
+      "title": "Industrial Psychology",
+      "summary": "Industrial Psychology is the scientific, applied study of employees at work to ensure job-person fit, improve efficiency, and support employee well-being.",
+      "keyPoints": [
+        {
+          "term": "Meaning of Industrial Psychology",
+          "definition": "A branch of psychology focusing on the scientific study of employees, their abilities, attitudes, and behaviour in organisational settings to solve practical problems and ensure the best fit between the job and the individual."
+        },
+        {
+          "term": "Nature of Industrial Psychology",
+          "definition": "Scientific (uses testing, observation, surveys), applied/practical (addresses productivity, motivation, job satisfaction), human-oriented, and interdisciplinary (combines psychology, management, and sociology)."
+        },
+        {
+          "term": "Scope of Industrial Psychology",
+          "definition": "Employee selection and placement (aptitude and personality tests), training and development (skill gaps), motivation and job satisfaction, performance management (appraisal systems), safe/comfortable work environment (reducing fatigue and accidents), and leadership, communication, and group behaviour."
+        },
+        {
+          "term": "Objectives of Industrial Psychology",
+          "definition": "Improve organisational efficiency while ensuring employee well-being: increase productivity, enhance job satisfaction, reduce stress and conflicts, promote healthy workplace relationships, and create a supportive environment."
+        },
+        {
+          "term": "Relation with Organisational Behaviour (OB)",
+          "definition": "Complementary fields with slightly different focus: Industrial Psychology concentrates mainly on the individual level (selection, performance, efficiency via scientific measurement tools), whereas OB focuses more on group and organisational-level behaviour (culture, leadership, dynamics)."
+        },
+        {
+          "term": "Importance in Modern Organisations",
+          "definition": "Uses psychometric tests, HR analytics, and behavioural assessments for informed decisions; helps manage diverse workforces, improve engagement, and address stress and burnout."
+        }
+      ]
+    }
+  ],
+  "theoristsMatrix": [
+    {
+      "theorist": "Stephen P. Robbins",
+      "concept": "Definition of Organizational Behaviour",
+      "keyContribution": "Defined OB as a field of study investigating the impact of individuals, groups, and structure on behavior within organizations to improve organizational effectiveness."
+    },
+    {
+      "theorist": "Douglas McGregor",
+      "concept": "Theory X (referenced in OB Models)",
+      "keyContribution": "Managers operating under Autocratic and Custodial models of OB operate largely out of McGregor's Theory X assumptions."
+    },
+    {
+      "theorist": "Fred E. Luthans",
+      "concept": "SOBC Model",
+      "keyContribution": "Explained the conceptual framework of OB through Stimulus -> Organism -> Behaviour -> Consequences, emphasizing reciprocal cause-effect interaction."
+    }
+  ],
+  "comparisonTables": [
+    {
+      "id": "models-of-ob-comparison",
+      "title": "Comparison of the Four Models of Organizational Behaviour",
+      "headers": [
+        "Parameter Basis",
+        "Autocratic",
+        "Custodial",
+        "Supportive",
+        "Collegial"
+      ],
+      "rows": [
+        [
+          "Managerial orientation",
+          "Authority",
+          "Money",
+          "Support",
+          "Teamwork"
+        ],
+        [
+          "Employee orientation",
+          "Obedience",
+          "Job security",
+          "Performance",
+          "Responsibility"
+        ],
+        [
+          "Employee psychology",
+          "Dependence on boss",
+          "Dependence on organisation",
+          "Participation",
+          "Self-discipline"
+        ],
+        [
+          "Employee needs",
+          "Survival",
+          "Maintenance",
+          "Self-esteem & recognition",
+          "Self-actualisation"
+        ],
+        [
+          "Performance results",
+          "Minimum",
+          "Passive co-operation",
+          "Efficient",
+          "Effective"
+        ],
+        [
+          "Level of morale",
+          "Compliance",
+          "Satisfaction",
+          "Motivation",
+          "Commitment"
+        ]
+      ]
+    },
+    {
+      "id": "industrial-psychology-vs-ob",
+      "title": "Industrial Psychology vs. Organisational Behaviour",
+      "headers": [
+        "Dimension",
+        "Industrial Psychology",
+        "Organisational Behaviour (OB)"
+      ],
+      "rows": [
+        [
+          "Primary Focus Level",
+          "Individual level",
+          "Group and organisational level"
+        ],
+        [
+          "Core Areas",
+          "Employee selection, placement, performance, efficiency",
+          "Culture, leadership, group & organisational dynamics"
+        ],
+        [
+          "Primary Role",
+          "Provides scientific methods and measurement tools",
+          "Explains broader behavioural patterns within organisations"
+        ]
+      ]
+    }
+  ],
+  "quickRevisionFlashcards": [
+    {
+      "q": "Which contributing discipline to OB focuses on 'comparative values, comparative attitudes, and organizational culture'?",
+      "a": "Anthropology."
+    },
+    {
+      "q": "In the four Models of OB, which model corresponds to Employee Psychology = 'Self-discipline' and Level of Morale = 'Commitment'?",
+      "a": "Collegial Model."
+    },
+    {
+      "q": "Under the Custodial Model of OB, what are the Employee Orientation and Performance Results?",
+      "a": "Employee orientation is Job Security; performance result is Passive co-operation."
+    },
+    {
+      "q": "Who developed the SOBC Model of Organizational Behaviour, and what does SOBC stand for?",
+      "a": "Fred E. Luthans; Stimulus, Organism, Behaviour, Consequences."
+    },
+    {
+      "q": "In the SOBC model, what is identified as the most important determinant of situational behaviour?",
+      "a": "Organisational culture."
+    },
+    {
+      "q": "Are Organizational Citizenship Behaviours (OCBs) part of an employee's formal job requirements?",
+      "a": "No; OCBs are voluntary and discretionary 'extra mile' actions."
+    },
+    {
+      "q": "What are the four steps in Evidence-Based Management (EBM)?",
+      "a": "1. Identify problem/decision, 2. Systematic search for best evidence, 3. Critically evaluate evidence, 4. Apply evidence to make a decision."
+    }
+  ],
+  "examId": "ugc-net",
+  "subjectId": "hrm-code-55",
+  "subject": "Code 55 - HRM & Labour Welfare",
+  "readTime": "14 min read"
+}

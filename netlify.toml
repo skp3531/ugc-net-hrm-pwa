@@ -19,21 +19,21 @@
   [headers.values]
     Cache-Control = "no-cache, no-store, must-revalidate"
 
-# Cache static assets aggressively (CSS, JS, Icons)
+# Cache static assets (CSS, JS: revalidate on each deployment; Icons: cache longer)
 [[headers]]
   for = "/css/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/js/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/icons/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=86400"
 
 # SPA Fallback rule for deep links
 [[redirects]]

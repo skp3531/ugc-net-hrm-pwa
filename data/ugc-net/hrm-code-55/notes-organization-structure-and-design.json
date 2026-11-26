@@ -1,0 +1,588 @@
+{
+  "id": "notes-organization-structure-and-design",
+  "exam": "UGC NET Paper II - HRM & Labour Welfare (Code 55)",
+  "unit": "Unit I: Principles and Practices of Management",
+  "badge": "REVISION NOTES",
+  "title": "Organization Structure and Design",
+  "subtitle": "Process & Principles of Organizing, Span of Control (Graicunas), Authority-Responsibility-Accountability, Line & Staff, Chandler's Strategy-Structure, Types of Structures, Mechanistic vs. Organic, Mintzberg, Weisbord 6-Box, Likert's Linking Pin",
+  "sourceDocument": "Book - Organization Structure and Design_COMPLETE.pdf",
+  "estimatedReadMinutes": 25,
+  "tags": [
+    "Organization Structure",
+    "Organization Design",
+    "Departmentalization",
+    "Span of Control",
+    "Graicunas Formula",
+    "Authority and Accountability",
+    "Line and Staff",
+    "Alfred Chandler",
+    "Matrix Organization",
+    "Mechanistic vs Organic",
+    "Mintzberg Configurations",
+    "Weisbord Six Box Model",
+    "Linking Pin Model"
+  ],
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "id": "introduction-org-structure-design",
+      "title": "Introduction to Organization Structure and Design",
+      "summary": "Organization design and structure determine how tasks are divided, resources allocated, and reporting lines established to enable seamless flow of information and goal attainment.",
+      "keyPoints": [
+        {
+          "term": "Organization Design and Structure",
+          "definition": "Encompasses how tasks are divided into specialized departments (e.g., engineering, marketing, finance), how resources are allocated, and how clear reporting lines and communication channels operate across management levels."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "id": "process-of-organizing",
+      "title": "Process of Organizing",
+      "summary": "Organizing progresses through six sequential steps from determining total workload to establishing horizontal and vertical authority-responsibility relationships.",
+      "steps": [
+        {
+          "step": 1,
+          "name": "Determination of Total Workload",
+          "detail": "Determine all activities necessary for attaining enterprise objectives."
+        },
+        {
+          "step": 2,
+          "name": "Departmentation (Grouping and Sub-grouping of Activities)",
+          "detail": "Classify and group similar or related activities together into departments."
+        },
+        {
+          "step": 3,
+          "name": "Creation of Managership through Delegation of Authority",
+          "detail": "Entrust responsibility for each department's functioning to a distinct manager with requisite delegated authority."
+        },
+        {
+          "step": 4,
+          "name": "Human Organization (Division of Work within Departments)",
+          "detail": "Assign each person one part of the departmental job, creating a human organization within the enterprise."
+        },
+        {
+          "step": 5,
+          "name": "Material Organization (Arrangement of Physical Facilities)",
+          "detail": "Provide raw materials, machines, tools, technology, and other inputs to personnel across departments (physical-technical organization)."
+        },
+        {
+          "step": 6,
+          "name": "Establishment of Authority-Responsibility Relationships",
+          "detail": "Define and establish authority-responsibility relationships among managers and operators both horizontally and vertically, resulting in the final organizational structure."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "id": "principles-of-organizing",
+      "title": "Principles of Organizing",
+      "summary": "Organizational design addresses six key elements: Work Specialization, Departmentalization, Chain of Command, Span of Control (Hamilton & Graicunas), Centralization/Decentralization, and Formalization.",
+      "keyPoints": [
+        {
+          "term": "Work Specialization (Division of Labor)",
+          "definition": "Degree to which activities are sub-divided into separate jobs. Pioneered in modern assembly-line manufacturing by Henry Ford (e.g., auto workers specializing in installing windshields, tires, or engines)."
+        },
+        {
+          "term": "Departmentalization (5 Types)",
+          "definition": "Grouping divided jobs into specialized departments: 1. Functional (work performed: engineering, accounting, HR); 2. Product (major product areas: women's/men's footwear); 3. Customer (customer needs: wholesale, retail, government); 4. Geographical (location served: North, South, Midwest, East); 5. Process (work/customer flow: testing, payment)."
+        },
+        {
+          "term": "Chain of Command",
+          "definition": "Unbroken line of authority linking each individual to the top position. Based on two principles: (a) Unity of Command (one subordinate, one immediate boss; avoids conflicting demands of 'dotted-line' reporting) and (b) Scalar Chain (line of authority flowing top-to-bottom while responsibilities flow bottom-to-top)."
+        },
+        {
+          "term": "Span of Control (Sir Ian Hamilton, 1922)",
+          "definition": "Number of subordinates a superior can effectively supervise. Narrow span creates tall structures; wide span creates flat structures. Introduced by Sir Ian Hamilton (1922) via British military studies finding a rule of thumb of 3 to 6 direct subordinates."
+        },
+        {
+          "term": "Wider vs. Narrower Span Factors",
+          "definition": "Wider Span promoted by: task similarity, subordinate competence, lower interaction requirements, standardized procedures, reduced planning/coordination needs. Narrower Span favored by: geographic dispersion, frequent encounter with new problems, knowledge disparity, high task complexity, significant non-supervisory managerial roles."
+        },
+        {
+          "term": "V. A. Graicunas's Span of Control Formula",
+          "definition": "Vytautas Andrius Graiciunas mathematically showed that as subordinates (n) increase arithmetically (1, 2, 3, 4, 5, 6), relationships increase almost geometrically (1, 6, 18, 44, 100, 222). Four relationships: 1. Direct single (a) = n; 2. Cross (b) = n(n - 1); 3. Direct group (c) = n((2^n / 2) - 1); 4. Total (a + b + c) = n((2^n / 2) + n - 1)."
+        },
+        {
+          "term": "Centralization, Decentralization, and Delegation",
+          "definition": "Centralization concentrates decision-making at top management (advantages: efficient policy implementation, consistent strategy, prevents over-independence, enhanced coordination/control, economies of scale, improved decision-making). Decentralization distributes authority closer to operations (advantages: empowered decision-making, local adaptability, enhanced customer service, motivation and morale). Delegation transfers tasks and responsibilities from a higher manager to a subordinate."
+        },
+        {
+          "term": "Formalization",
+          "definition": "Level of job standardization. High formalization means precise job descriptions, many rules, well-defined procedures, uniform output, and limited discretion. Low formalization means greater freedom, less structured behavior, and ability to consider alternatives."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "id": "authority-responsibility-accountability-delegation",
+      "title": "Authority, Responsibility, Accountability and Delegation",
+      "summary": "Authority (right to command) flows downward and can be delegated; Responsibility (obligation to perform) cannot be entirely delegated; Accountability (answerability for outcomes) flows upward and cannot be delegated at all.",
+      "keyPoints": [
+        {
+          "term": "Authority",
+          "definition": "Legitimate power assigned to a manager to make decisions, issue orders, and allocate resources. Flows top-down; subject to corporate restraints (objectives, policies, budgets); can be delegated."
+        },
+        {
+          "term": "Responsibility",
+          "definition": "Obligation to carry out an assigned task; arises from delegated authority and flows upward. Authority and responsibility must go hand-in-hand (authority without responsibility causes misuse; responsibility without authority causes poor performance). Cannot be entirely delegated."
+        },
+        {
+          "term": "Accountability",
+          "definition": "Obligation to answer to a superior for results of delegated work; arises from responsibility and flows upward. Cannot be delegated or abdicated at all; higher authority's accountability for subordinates' acts is absolute."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 5,
+      "id": "line-staff-and-functional-relationships",
+      "title": "Line, Staff and Functional Relationships",
+      "summary": "Organizations divide roles into direct Line functions and advisory Staff functions, creating Line, Staff, and Functional authority relationships.",
+      "categories": [
+        {
+          "name": "Line Function & Line Relationships",
+          "description": "Core activities making a direct contribution to producing/selling goods or services; foundation of the chain of command where managers have vertical power to direct subordinates below them.",
+          "examples": [
+            "Manufacturing/production workers",
+            "Marketing and sales staff"
+          ]
+        },
+        {
+          "name": "Staff Function & Staff Relationships",
+          "description": "Support functions contributing indirectly via specialized advice and assistance to line managers. Staff authority is subservient to line authority; staff can advise/recommend but cannot issue direct orders to line workers.",
+          "examples": [
+            "Human Resources (HR)",
+            "Finance",
+            "Purchasing",
+            "Information Technology",
+            "Legal"
+          ]
+        },
+        {
+          "name": "Functional Relationships",
+          "description": "Staff specialists possess authority to enforce instructions on line managers strictly within their specialized area of expertise.",
+          "examples": [
+            "HR department instructing a line manager to follow mandatory redundancy procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 6,
+      "id": "organizational-structure-and-org-charts",
+      "title": "Organizational Structure",
+      "summary": "Organizational structure formally defines 'who reports to whom', visually mapped through an organizational chart (org chart).",
+      "keyPoints": [
+        {
+          "term": "Four Elements Illustrated by an Org Chart",
+          "definition": "1. Hierarchy (levels of management from top executives to lower employees); 2. Reporting Lines (lines of authority and communication); 3. Departments or Units (how teams/units interconnect); 4. Roles and Responsibilities (overview of positional functions)."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 7,
+      "id": "structure-and-strategy",
+      "title": "Structure and Strategy",
+      "summary": "Alfred Chandler studied major American firms (1909-1959) and coined 'structure follows strategy', establishing that organizational structure must adapt to support strategic goals.",
+      "keyPoints": [
+        {
+          "term": "Alfred Chandler ('Structure Follows Strategy')",
+          "definition": "Pivotal 1960s study of major American firms (1909-1959), influencing frameworks like Peters and Waterman's Organizational Excellence. Premise: when an organization develops a new strategy (e.g., expanding product lines or entering new markets), its structure must be redesigned to align with it."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 8,
+      "id": "types-of-organizational-structure",
+      "title": "Types of Organizational Structure",
+      "summary": "Eleven organizational structure types span from traditional Simple, Functional, Divisional (including SBUs), Committee, Project, and Matrix forms to modern Network, Virtual, Free Form, Boundaryless, and Horizontal/Vertical designs.",
+      "categories": [
+        {
+          "name": "Simple Structure (Entrepreneurial Organization)",
+          "description": "Used by small or newly emerging organizations; low complexity, less formalization, authority centralized in a single person (owner), more organic than mechanistic.",
+          "examples": [
+            "Owner -> Assistant -> Staff 1, 2, 3"
+          ]
+        },
+        {
+          "name": "Functional Structure",
+          "description": "Groups employees based on specific job functions under a CEO.",
+          "examples": [
+            "Marketing",
+            "HR",
+            "Sales",
+            "Production",
+            "Finance",
+            "Accounting",
+            "R&D"
+          ]
+        },
+        {
+          "name": "Divisional Structure & Strategic Business Unit (SBU)",
+          "description": "Extension of functional structure organized by Product (e.g., Uber Moto/Auto/Go/XL/Shuttle; shampoo/soap/washing powder), Market (B2C vs. B2B), or Geography (e.g., Infosys APAC/North America/EMEA/Latin America/Australia; North vs. South India). Includes SBU (originated at General Electric in 1960s): autonomous business unit with its own independent vision, mission, strategy, objectives, and competitors.",
+          "examples": [
+            "Uber (Product divisions)",
+            "Infosys (Geographic divisions)",
+            "General Electric (SBUs)"
+          ]
+        },
+        {
+          "name": "Committee Organization",
+          "description": "A group of people handles a particular function/department; also called commission, task force (ad hoc committee for specific purpose and time period), quality circle, or board.",
+          "examples": [
+            "Purchase committee",
+            "Promotion committee",
+            "Ethics committee",
+            "Finance committee",
+            "Executive committee"
+          ]
+        },
+        {
+          "name": "Project Organization",
+          "description": "Improvement on traditional functional structure; temporary (1-2 projects) or permanent (continuous projects). Preferred when a company has a 'small number of large projects'.",
+          "examples": [
+            "Project A and Project B each with dedicated R&D, Admin, Quality, Accounts"
+          ]
+        },
+        {
+          "name": "Matrix Organization",
+          "description": "Most complex structure; groups employees simultaneously by both function and product. Suitable for a 'large number of smaller projects' (unlike project organization).",
+          "examples": [
+            "Product a/b/c intersecting with Sales, Customer Service, and Accounting"
+          ]
+        },
+        {
+          "name": "Network Organization",
+          "description": "Operates through interconnected nodes/units dispersed globally with decentralized operations, global collaboration, local expertise leverage, and technology-enabled connectivity.",
+          "examples": [
+            "Core office in London with Accounting (USA), Assembly (Mexico), Call Centre (India), Product Development (China), Design (Australia)"
+          ]
+        },
+        {
+          "name": "Virtual Organization",
+          "description": "Heavily technology-reliant framework connecting a dispersed workforce or separate companies around a core firm to present a unified front. Offers flexibility, lower costs, wider talent pool; poses communication, unity, and isolation challenges.",
+          "examples": [
+            "Tech startups",
+            "Freelancing",
+            "Consulting firms"
+          ]
+        },
+        {
+          "name": "Free Form Organization",
+          "description": "Special team-based organization without hierarchy or boss-subordinate positions; high flexibility, speed, and adaptability. Also called naturalistic, organic, and ad-hoc organization.",
+          "examples": [
+            "Hierarchy-free dynamic team organizations"
+          ]
+        },
+        {
+          "name": "Boundaryless Organization",
+          "description": "Breaks down internal departmental/hierarchical barriers and external geographical barriers. Features: elimination of chain of command, limitless spans of control, empowered cross-functional teams over departments, technology bridging geographical distances.",
+          "examples": [
+            "Open, cross-functional collaborative enterprises"
+          ]
+        },
+        {
+          "name": "Horizontal (Flat) vs. Vertical Organization",
+          "description": "Horizontal (Flat) organizations are modern, customer-driven, with reduced hierarchy, direct information sharing, team-based work, and fast decisions (suited to smaller, flexible firms). Vertical organizations are traditional, with clear hierarchy, top-down approach, concentrated decision-making, and instruction-based roles (suited to large, complex operations).",
+          "examples": [
+            "Flat startup with direct CEO access vs. Traditional tall corporation"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 9,
+      "id": "mechanistic-and-organic-models",
+      "title": "Mechanistic and Organic Models",
+      "summary": "Mechanistic models are bureaucratic and suited to certain environments, while Organic models are flexible, decentralized, and suited to uncertain environments.",
+      "categories": [
+        {
+          "name": "Mechanistic Organizations",
+          "description": "Best suited for highly certain external environments and recurring events. Bureaucratic, standardized processes, formal rules/procedures, clearly defined tasks, precisely specified rights/obligations, hierarchical control, and vertical communication.",
+          "examples": [
+            "Highly standardized bureaucratic enterprises"
+          ]
+        },
+        {
+          "name": "Organic Organizations",
+          "description": "Best suited for uncertain, changing external environments. Flat structures, fewer formal procedures, loosely defined roles, continually evolving tasks, commitment to goals over authority, decentralized fast decision-making, lateral and vertical communication.",
+          "examples": [
+            "Agile, innovative organizations in dynamic markets"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 10,
+      "id": "mintzberg-organizational-configurations",
+      "title": "Organizational Configuration Framework by Mintzberg",
+      "summary": "Henry Mintzberg (1980) identified five basic organizational configurations—Entrepreneurial, Machine, Professional, Divisional, and Innovative—and later added a sixth, the Idealistic (Missionary) Organization.",
+      "categories": [
+        {
+          "name": "1. Entrepreneurial Organization (Simple Structure)",
+          "description": "Flat structure controlled directly by owner or few top managers; flexible and reflexive in young/small firms, hard to maintain as company grows.",
+          "examples": [
+            "A small, privately-owned bakery"
+          ]
+        },
+        {
+          "name": "2. Machine Organization (Machine Bureaucracy)",
+          "description": "Efficiency-focused tall, tight vertical structure with centralized decision-making, routines, and standardized procedures.",
+          "examples": [
+            "Income Tax Department",
+            "Large corporations"
+          ]
+        },
+        {
+          "name": "3. Professional Organization",
+          "description": "Highly trained professionals control their own work (decentralized decisions) within standardized machine-like procedures.",
+          "examples": [
+            "McKinsey & Company (consulting firm)"
+          ]
+        },
+        {
+          "name": "4. Divisional (Diversified) Organization",
+          "description": "Central headquarters supports multiple autonomous business units/product lines, each with its own structure and decision-making.",
+          "examples": [
+            "Procter & Gamble"
+          ]
+        },
+        {
+          "name": "5. Innovative Organization (Adhocracy)",
+          "description": "Fast, reflexive, ad-hoc structure free of bureaucracy and rigid routines, thriving in dynamic/creative industries.",
+          "examples": [
+            "PhonePe (tech startup)"
+          ]
+        },
+        {
+          "name": "6. Idealistic Organization (Missionary Organization - Later Addition)",
+          "description": "Characterized by shared norms infusing work and controlled by the entire organization, similar to a religious order.",
+          "examples": [
+            "Amnesty International"
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": 11,
+      "id": "weisbord-six-box-model",
+      "title": "Six Box Model",
+      "summary": "Developed by Marvin Weisbord in 'Organizational Diagnosis: A Workbook of Theory and Practice', the Six-Box Model evaluates organizational functioning across six diagnostic dimensions.",
+      "keyPoints": [
+        {
+          "term": "1. Purposes",
+          "definition": "What 'businesses' are we in?"
+        },
+        {
+          "term": "2. Structure",
+          "definition": "How do we divide up the work?"
+        },
+        {
+          "term": "3. Relationships",
+          "definition": "How do we manage conflict (coordinate) among people and with our technologies?"
+        },
+        {
+          "term": "4. Rewards",
+          "definition": "Is there an incentive for doing all that needs doing?"
+        },
+        {
+          "term": "5. Leadership",
+          "definition": "Is someone keeping the boxes in balance?"
+        },
+        {
+          "term": "6. Helpful Mechanisms",
+          "definition": "Have we adequate coordinating technologies?"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 12,
+      "id": "likert-linking-pin-model",
+      "title": "Linking Pin Model",
+      "summary": "Rensis Likert's Linking Pin Model replaces isolated individual hierarchies with overlapping group-to-group relationships where each manager links an upper and a lower group.",
+      "keyPoints": [
+        {
+          "term": "Core Concept of Linking Pin Model",
+          "definition": "Every individual (except top/bottom extremes) is a member of two groups—a member of a higher-level group and leader of a lower-level group—acting as a 'linking pin' connecting Senior Managers, Middle Managers, Supervisors, and Workers."
+        },
+        {
+          "term": "Focus and Horizontal Linkages",
+          "definition": "Emphasizes group-to-group relationships, upward communication, supervisory influence, and bottom-up high-performance goals. Likert expanded it with horizontal linkages: subordinate as linking pin, vertical overlapping line-and-staff linkages, vertical overlapping product department linkages, and multiple overlapping horizontal/vertical group structures."
+        }
+      ]
+    }
+  ],
+  "theoristsMatrix": [
+    {
+      "theorist": "Henry Ford",
+      "concept": "Work Specialization / Assembly Line",
+      "keyContribution": "Pioneered modern assembly-line manufacturing demonstrating efficiency gains from work specialization (division of labor)."
+    },
+    {
+      "theorist": "Sir Ian Hamilton",
+      "concept": "Span of Control (1922)",
+      "keyContribution": "Introduced span of control via British military studies, establishing the rule of thumb of 3 to 6 direct subordinates."
+    },
+    {
+      "theorist": "V. A. Graicunas (Vytautas Andrius Graiciunas)",
+      "concept": "Mathematical Formula for Span of Control",
+      "keyContribution": "Formulated direct (n), cross (n(n-1)), group (n(2^n/2 - 1)), and total (n(2^n/2 + n - 1)) relationships showing exponential growth as subordinates increase."
+    },
+    {
+      "theorist": "Alfred Chandler",
+      "concept": "Structure Follows Strategy",
+      "keyContribution": "Studied major American firms (1909-1959) in the 1960s and proved organizational structure must adapt to support changes in strategy."
+    },
+    {
+      "theorist": "Henry Mintzberg",
+      "concept": "Organizational Configuration Framework (1980)",
+      "keyContribution": "Identified 5 basic configurations (Entrepreneurial, Machine, Professional, Divisional, Adhocracy) and later added a 6th (Missionary/Idealistic)."
+    },
+    {
+      "theorist": "Marvin Weisbord",
+      "concept": "Six-Box Model",
+      "keyContribution": "Book: Organizational Diagnosis: A Workbook of Theory and Practice. Six diagnostic boxes: Purposes, Structure, Relationships, Rewards, Leadership, Helpful Mechanisms."
+    },
+    {
+      "theorist": "Rensis Likert",
+      "concept": "Linking Pin Model",
+      "keyContribution": "Proposed overlapping group-to-group structure where managers act as linking pins between higher and lower units, emphasizing upward communication and horizontal linkages."
+    }
+  ],
+  "comparisonTables": [
+    {
+      "id": "authority-responsibility-accountability-table",
+      "title": "Comparison of Authority, Responsibility, and Accountability",
+      "headers": [
+        "Basis",
+        "Authority",
+        "Responsibility",
+        "Accountability"
+      ],
+      "rows": [
+        [
+          "Meaning",
+          "Right to Command",
+          "Obligation to perform an assigned task",
+          "Answerability for outcome of the assigned task"
+        ],
+        [
+          "Delegation",
+          "Can be delegated",
+          "Cannot be entirely delegated",
+          "Cannot be delegated at all"
+        ],
+        [
+          "Origin",
+          "Arises from formal position",
+          "Arises from delegated authority",
+          "Arises from responsibility"
+        ],
+        [
+          "Flow",
+          "Flows downward from superior to subordinate",
+          "Flows upward from subordinate to superior",
+          "Flows upward from subordinate to superior"
+        ]
+      ]
+    },
+    {
+      "id": "mechanistic-vs-organic-table",
+      "title": "Mechanistic vs. Organic Organizational Models",
+      "headers": [
+        "Feature",
+        "Mechanistic Model",
+        "Organic Model"
+      ],
+      "rows": [
+        [
+          "Best Environment",
+          "Highly certain external environment",
+          "Uncertain, changing external environment"
+        ],
+        [
+          "Tasks & Roles",
+          "Clearly defined tasks; precisely specified rights/obligations",
+          "Loosely defined roles; continually evolving tasks"
+        ],
+        [
+          "Control & Decisions",
+          "Hierarchical control; centralized, rule-driven",
+          "Decentralized control; commitment to goals; fast decisions"
+        ],
+        [
+          "Communication",
+          "Vertical interaction and communication",
+          "Lateral and vertical communication"
+        ]
+      ]
+    },
+    {
+      "id": "project-vs-matrix-org",
+      "title": "Project Organization vs. Matrix Organization",
+      "headers": [
+        "Structure",
+        "Best Suited For",
+        "Key Characteristic"
+      ],
+      "rows": [
+        [
+          "Project Organization",
+          "Small number of large projects",
+          "Dedicated functional teams under each project (temporary or permanent)"
+        ],
+        [
+          "Matrix Organization",
+          "Large number of smaller projects",
+          "Most complex structure; dual grouping by both function and product"
+        ]
+      ]
+    }
+  ],
+  "quickRevisionFlashcards": [
+    {
+      "q": "Who introduced the concept of Span of Control in 1922, and what was his rule of thumb?",
+      "a": "Sir Ian Hamilton; 3 to 6 direct subordinates."
+    },
+    {
+      "q": "What is V. A. Graicunas's formula for total direct and cross relationships?",
+      "a": "n((2^n / 2) + n - 1), where n is the number of subordinates."
+    },
+    {
+      "q": "Between Authority, Responsibility, and Accountability, which one cannot be delegated at all?",
+      "a": "Accountability (it flows upward and is absolute)."
+    },
+    {
+      "q": "How does a Functional relationship differ from a Staff relationship?",
+      "a": "In a staff relationship, specialists only advise/recommend; in a functional relationship, staff specialists can enforce instructions on line managers within their area of expertise."
+    },
+    {
+      "q": "Who coined the phrase 'structure follows strategy'?",
+      "a": "Alfred Chandler (based on his 1960s study of American firms from 1909 to 1959)."
+    },
+    {
+      "q": "When did the phrase 'Strategic Business Unit (SBU)' originate and at which company?",
+      "a": "In the 1960s at General Electric."
+    },
+    {
+      "q": "What is an ad hoc committee formed for a specific purpose and time period called?",
+      "a": "A task force."
+    },
+    {
+      "q": "Which sixth configuration did Henry Mintzberg later add to his 5 Organizational Configurations?",
+      "a": "Idealistic Organization (Missionary Organization), e.g., Amnesty International."
+    },
+    {
+      "q": "Name the six boxes in Marvin Weisbord's Six-Box Model.",
+      "a": "Purposes, Structure, Relationships, Rewards, Leadership, and Helpful Mechanisms."
+    },
+    {
+      "q": "Who proposed the Linking Pin Model of organizational structure?",
+      "a": "Rensis Likert."
+    }
+  ],
+  "examId": "ugc-net",
+  "subjectId": "hrm-code-55",
+  "subject": "Code 55 - HRM & Labour Welfare",
+  "readTime": "25 min read"
+}

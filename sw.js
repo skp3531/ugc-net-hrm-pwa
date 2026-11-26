@@ -4,7 +4,7 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v1.3.0';
+const CACHE_VERSION = 'pariksha-v1.4.1';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 
@@ -40,6 +40,10 @@ const RAW_ASSETS = [
   'data/ugc-net/hrm-code-55/mcq-labour-laws.json',
   'data/ugc-net/hrm-code-55/mock-test-1.json',
   'data/ugc-net/hrm-code-55/notes-labour-codes.json',
+  'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json',
+  'data/ugc-net/hrm-code-55/notes-theories-of-management.json',
+  'data/ugc-net/hrm-code-55/notes-organization-structure-and-design.json',
+  'data/ugc-net/hrm-code-55/notes-organizational-behaviour.json',
   'data/powergrid/powergrid-raw.json',
   'data/powergrid/notes-powergrid-standards.json',
   'data/powergrid/mcq-powergrid-standards.json',
@@ -120,24 +124,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3. Static Assets (CSS, JS, Fonts, Icons) - Cache-First with Network fallback
+  // 3. Static Assets (CSS, JS, Fonts, Icons) - Stale-While-Revalidate with ignoreSearch
   event.respondWith(
-    caches.match(request).then(async (cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      try {
-        const networkResponse = await fetch(request);
-        if (networkResponse && networkResponse.status === 200) {
-          const cache = await caches.open(STATIC_CACHE);
-          cache.put(request, networkResponse.clone());
-        }
-        return networkResponse;
-      } catch (err) {
-        console.warn('[SW] Offline asset fetch failed:', request.url);
-        // Fallback for icons or styles if available
-        return cachedResponse;
-      }
+    caches.match(request, { ignoreSearch: true }).then((cachedResponse) => {
+      const fetchPromise = fetch(request)
+        .then(async (networkResponse) => {
+          if (networkResponse && networkResponse.status === 200) {
+            const cache = await caches.open(STATIC_CACHE);
+            cache.put(request, networkResponse.clone());
+          }
+          return networkResponse;
+        })
+        .catch((err) => {
+          console.warn('[SW] Offline asset fetch failed:', request.url);
+          return cachedResponse;
+        });
+
+      return cachedResponse || fetchPromise;
     })
   );
 });

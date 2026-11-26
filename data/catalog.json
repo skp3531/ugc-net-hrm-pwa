@@ -23,7 +23,7 @@
             "pyqCount": 3,
             "mcqCount": 1,
             "mockCount": 1,
-            "notesCount": 1
+            "notesCount": 5
           },
           "categories": {
             "pyq": [
@@ -93,6 +93,50 @@
                 "negativeMarks": 0,
                 "file": "data/ugc-net/hrm-code-55/notes-labour-codes.json",
                 "readTime": "15 min read"
+              },
+              {
+                "id": "notes-management-and-its-functions",
+                "title": "Management and its Functions",
+                "subtitle": "Concept of Management, Levels & Skills of Managers, Planning, Organizing, Leading, Controlling, Coordination, Managerial Roles",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/notes-management-and-its-functions.json",
+                "readTime": "18 min read"
+              },
+              {
+                "id": "notes-organization-structure-and-design",
+                "title": "Organization Structure and Design",
+                "subtitle": "Process & Principles of Organizing, Span of Control (Graicunas), Authority-Responsibility-Accountability, Line & Staff, Chandler's Strategy-Structure, Types of Structures, Mechanistic vs. Organic, Mintzberg, Weisbord 6-Box, Likert's Linking Pin",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/notes-organization-structure-and-design.json",
+                "readTime": "25 min read"
+              },
+              {
+                "id": "notes-organizational-behaviour",
+                "title": "Organizational Behaviour",
+                "subtitle": "Introduction & Scope of OB, Contributing Disciplines, Models of OB, SOBC Model, OCB, Evidence-Based Management, Industrial Psychology",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/notes-organizational-behaviour.json",
+                "readTime": "14 min read"
+              },
+              {
+                "id": "notes-theories-of-management",
+                "title": "Theories of Management",
+                "subtitle": "Pre-Scientific Pioneers, Classical Theories (Weber, Taylor, Fayol), Neo-Classical (Hawthorne, Behavioural Science), Modern Theories (Systems, Socio-Technical, Quantitative, Contingency, MBO)",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/notes-theories-of-management.json",
+                "readTime": "35 min read"
               }
             ]
           }

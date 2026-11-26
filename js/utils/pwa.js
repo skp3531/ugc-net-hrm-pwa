@@ -19,7 +19,8 @@ class PWAManager {
   registerServiceWorker() {
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js')
+        const swUrl = new URL('sw.js', document.baseURI).href;
+        navigator.serviceWorker.register(swUrl)
           .then((reg) => {
             console.log('[PWA] Service Worker registered successfully:', reg.scope);
 

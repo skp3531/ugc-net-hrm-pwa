@@ -14,14 +14,16 @@ class DataLoader {
 
   async loadCatalog() {
     try {
-      const res = await fetch(`/data/catalog.json?_t=${Date.now()}`);
+      const catalogUrl = new URL(`data/catalog.json?_t=${Date.now()}`, document.baseURI).href;
+      const res = await fetch(catalogUrl);
       if (!res.ok) throw new Error(`HTTP error ${res.status}`);
       this.catalog = await res.json();
       return this.catalog;
     } catch (err) {
       if (this.catalog) return this.catalog;
       console.warn('Network error loading catalog.json, trying local fallback:', err);
-      const fallback = await fetch('data/catalog.json');
+      const fallbackUrl = new URL('data/catalog.json', document.baseURI).href;
+      const fallback = await fetch(fallbackUrl);
       this.catalog = await fallback.json();
       return this.catalog;
     }
@@ -36,7 +38,7 @@ class DataLoader {
     try {
       const fetchUrl = cleanPath.startsWith('http')
         ? cleanPath
-        : `/${cleanPath}?_v=1.0.2`;
+        : new URL(`${cleanPath}?_v=1.0.3`, document.baseURI).href;
       const res = await fetch(fetchUrl);
       if (!res.ok) throw new Error(`Could not load paper: ${cleanPath} (Status ${res.status})`);
       const data = await res.json();

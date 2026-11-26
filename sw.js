@@ -4,42 +4,47 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v1.0.3';
+const CACHE_VERSION = 'pariksha-v1.0.4';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 
-const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/css/app.css',
-  '/css/components.css',
-  '/css/nta-mock.css',
-  '/css/dark-mode.css',
-  '/js/app.js',
-  '/js/state.js',
-  '/js/data-loader.js',
-  '/js/utils/renderer.js',
-  '/js/utils/pwa.js',
-  '/js/views/home-view.js',
-  '/js/views/exams-view.js',
-  '/js/views/reader-view.js',
-  '/js/views/mock-view.js',
-  '/js/views/result-view.js',
-  '/js/views/notes-view.js',
-  '/js/views/saved-view.js',
-  '/js/views/search-view.js',
-  '/icons/favicon.svg',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png',
-  '/icons/icon-maskable-512.png',
-  '/data/catalog.json',
-  '/data/ugc-net/hrm-code-55/pyq-june-2025.json',
-  '/data/ugc-net/hrm-code-55/pyq-dec-2025.json',
-  '/data/ugc-net/hrm-code-55/mcq-labour-laws.json',
-  '/data/ugc-net/hrm-code-55/mock-test-1.json',
-  '/data/ugc-net/hrm-code-55/notes-labour-codes.json'
+const RAW_ASSETS = [
+  './',
+  'index.html',
+  'manifest.json',
+  'css/app.css',
+  'css/components.css',
+  'css/nta-mock.css',
+  'css/dark-mode.css',
+  'js/app.js',
+  'js/state.js',
+  'js/data-loader.js',
+  'js/utils/renderer.js',
+  'js/utils/pwa.js',
+  'js/views/home-view.js',
+  'js/views/exams-view.js',
+  'js/views/reader-view.js',
+  'js/views/mock-view.js',
+  'js/views/result-view.js',
+  'js/views/notes-view.js',
+  'js/views/saved-view.js',
+  'js/views/search-view.js',
+  'icons/favicon.svg',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/icon-maskable-512.png',
+  'data/catalog.json',
+  'data/ugc-net/hrm-code-55/pyq-june-2025.json',
+  'data/ugc-net/hrm-code-55/pyq-dec-2025.json',
+  'data/ugc-net/hrm-code-55/mcq-labour-laws.json',
+  'data/ugc-net/hrm-code-55/mock-test-1.json',
+  'data/ugc-net/hrm-code-55/notes-labour-codes.json'
 ];
+
+// Dynamically resolve against service worker registration scope so it works on any domain or subpath
+const CORE_ASSETS = RAW_ASSETS.map((asset) => {
+  return new URL(asset, self.registration ? self.registration.scope : self.location.origin).href;
+});
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

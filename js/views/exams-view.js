@@ -153,11 +153,13 @@ function renderCategoryCards(subject, category) {
   }
 
   return items.map((item, idx) => {
+    const isPyqOrMcq = (category === 'pyq' || category === 'mcq');
     return `
-      <div class="content-item-card clickable" data-file="${item.file}" data-id="${item.id}" data-category="${category}">
+      <div class="content-item-card" data-file="${item.file}" data-id="${item.id}" data-category="${category}">
         <div class="item-card-left">
           <div class="item-index-badge">${idx + 1}</div>
           <div class="item-meta">
+            <div class="item-category-tag">${category.toUpperCase()} • UGC NET CODE 55</div>
             <h3 class="item-title">${item.title}</h3>
             <p class="item-subtitle">${item.subtitle || ''}</p>
             <div class="item-pills-row">
@@ -165,13 +167,30 @@ function renderCategoryCards(subject, category) {
               ${item.durationMinutes ? `<span class="item-pill">⏱️ ${item.durationMinutes} Mins</span>` : ''}
               ${item.readTime ? `<span class="item-pill">⌛ ${item.readTime}</span>` : ''}
               <span class="item-pill marks">+${item.marksPerQuestion || 2} / -${item.negativeMarks || 0}</span>
+              ${category === 'pyq' ? '<span class="item-pill badge-verified">✓ 100% Official Solved</span>' : ''}
             </div>
           </div>
         </div>
+
         <div class="item-card-action">
-          <button type="button" class="btn-start-content">
-            ${category === 'mock' ? 'Start Mock' : category === 'notes' ? 'Read Notes' : 'Start Practice'} →
-          </button>
+          ${isPyqOrMcq ? `
+            <div class="action-buttons-group">
+              <button type="button" class="btn-action-primary btn-study-direct" data-file="${item.file}" data-title="${item.title}">
+                📖 Solved (Direct Answers)
+              </button>
+              <button type="button" class="btn-action-secondary btn-practice-interactive" data-file="${item.file}" data-title="${item.title}">
+                🎯 Practice Test
+              </button>
+            </div>
+          ` : category === 'mock' ? `
+            <button type="button" class="btn-action-cbt btn-launch-mock" data-file="${item.file}" data-title="${item.title}">
+              ⏱️ Launch NTA CBT Mock →
+            </button>
+          ` : `
+            <button type="button" class="btn-action-primary btn-read-notes" data-file="${item.file}" data-title="${item.title}">
+              📖 Read Revision Notes →
+            </button>
+          `}
         </div>
       </div>
     `;
@@ -179,8 +198,51 @@ function renderCategoryCards(subject, category) {
 }
 
 function attachCardListeners(pane, router, category) {
+  // Study Direct (All Answers revealed)
+  pane.querySelectorAll('.btn-study-direct').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const file = btn.getAttribute('data-file');
+      const title = btn.getAttribute('data-title') || '';
+      router.navigate('reader', { file, title, mode: 'study' });
+    });
+  });
+
+  // Practice Interactive
+  pane.querySelectorAll('.btn-practice-interactive').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const file = btn.getAttribute('data-file');
+      const title = btn.getAttribute('data-title') || '';
+      router.navigate('reader', { file, title, mode: 'practice' });
+    });
+  });
+
+  // Launch Mock CBT
+  pane.querySelectorAll('.btn-launch-mock').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const file = btn.getAttribute('data-file');
+      const title = btn.getAttribute('data-title') || '';
+      router.navigate('mock', { file, title });
+    });
+  });
+
+  // Read Notes
+  pane.querySelectorAll('.btn-read-notes').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const file = btn.getAttribute('data-file');
+      const title = btn.getAttribute('data-title') || '';
+      router.navigate('notes', { file, title });
+    });
+  });
+
+  // Entire card click fallback
   pane.querySelectorAll('.content-item-card').forEach(card => {
-    card.addEventListener('click', () => {
+    card.addEventListener('click', (e) => {
+      // Don't duplicate if a button was clicked
+      if (e.target.closest('button')) return;
       const file = card.getAttribute('data-file');
       const title = card.querySelector('.item-title')?.textContent || '';
       
@@ -189,7 +251,8 @@ function attachCardListeners(pane, router, category) {
       } else if (category === 'notes') {
         router.navigate('notes', { file, title });
       } else {
-        router.navigate('reader', { file, title, mode: 'practice' });
+        // Default to study mode (direct answers revealed)
+        router.navigate('reader', { file, title, mode: 'study' });
       }
     });
   });

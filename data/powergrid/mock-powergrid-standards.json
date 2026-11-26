@@ -1,0 +1,123 @@
+{
+  "examId": "powergrid",
+  "subjectId": "powergrid-notes",
+  "paperId": "mock-powergrid-standards",
+  "title": "POWERGRID Departmental Promotion CBT Mock",
+  "subtitle": "Computer Based Test (CBT) Simulator - Time Bound 15 Mins",
+  "durationMinutes": 15,
+  "defaultMarks": 2,
+  "negativeMarks": 0,
+  "totalQuestions": 6,
+  "instructions": [
+    "Total duration of this mock test is 15 minutes.",
+    "The clock will be set at the server/system and the countdown timer at the top right will display remaining time.",
+    "Each question carries +2 marks. There is NO negative marking for incorrect answers in this departmental assessment.",
+    "Use the Question Palette on the right to navigate directly to any question number.",
+    "Palette Status Legend: Green = Answered, Red = Not Answered, Violet = Marked for Review, Grey = Not Visited.",
+    "Click 'Save & Next' to record your response and proceed to the next question."
+  ],
+  "questions": [
+    {
+      "id": "pg-mock-01",
+      "num": 1,
+      "type": "mcq",
+      "topic": "Corporate Milestones & Accreditations",
+      "text": "On which date was POWERGRID accorded Maharatna status by the Government of India?",
+      "options": {
+        "A": "23 October 1992",
+        "B": "8 November 1990",
+        "C": "23 October 2019",
+        "D": "16 February 2024"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "POWERGRID received Maharatna status on 23 October 2019 during its 30th Raising Day celebrations."
+    },
+    {
+      "id": "pg-mock-02",
+      "num": 2,
+      "type": "mcq",
+      "topic": "Grid Interconnection & Technological Milestones",
+      "text": "Which transmission line achieved 'One Nation, One Grid, One Frequency' in 2013?",
+      "options": {
+        "A": "765 kV Sipat–Seoni line",
+        "B": "765 kV Raichur–Solapur single-circuit line",
+        "C": "±800 kV Raigarh–Pugalur HVDC",
+        "D": "±500 kV Rihand–Dadri HVDC"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Commissioning of the 765 kV Raichur–Solapur single-circuit line in 2013 synchronously interconnected the Southern Regional Grid with the rest of the National Grid, realizing 'One Nation, One Grid, One Frequency'."
+    },
+    {
+      "id": "pg-mock-03",
+      "num": 3,
+      "type": "mcq",
+      "topic": "Corporate Awards & Recognitions",
+      "text": "In which category did POWERGRID receive the PMIS Recognition of Partner Company Award?",
+      "options": {
+        "A": "Digital Transformation",
+        "B": "Innovation in Exit Pathways",
+        "C": "Green Energy Transition",
+        "D": "Excellence in Skill Development"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "POWERGRID was conferred the PMIS Recognition of Partner Company Award in the 'Innovation in Exit Pathways' category."
+    },
+    {
+      "id": "pg-mock-04",
+      "num": 4,
+      "type": "mcq",
+      "topic": "ESG Roadmap & Sustainability Commitments",
+      "text": "What are POWERGRID's target years for 'Net Water Positive' and 'Net Zero' respectively?",
+      "options": {
+        "A": "2025 and 2030",
+        "B": "2030 and 2047",
+        "C": "2030 and 2070",
+        "D": "2028 and 2047"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "POWERGRID targets Net Water Positive by 2030 and Net Zero emissions by 2047."
+    },
+    {
+      "id": "pg-mock-05",
+      "num": 5,
+      "type": "mcq",
+      "topic": "CEA Regulations 2010 & Line Clearances",
+      "text": "As per CEA Regulations 2010, what is the Right of Way (RoW) width for a 400 kV Double Circuit (D/C) transmission line?",
+      "options": {
+        "A": "52 m",
+        "B": "46 m",
+        "C": "35 m",
+        "D": "67 m"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "For 400 kV lines, the Right of Way (RoW) width as per CEA Regulations 2010 is 52 m for Single Circuit (S/C) lines and 46 m for Double Circuit (D/C) lines."
+    },
+    {
+      "id": "pg-mock-06",
+      "num": 6,
+      "type": "mcq",
+      "topic": "Integrated Management System (IMS) Standards",
+      "text": "Which ISO standard corresponds to Asset Management System in POWERGRID's Integrated Management System?",
+      "options": {
+        "A": "ISO 50001:2018",
+        "B": "ISO 37001:2016",
+        "C": "ISO 55001:2014",
+        "D": "ISO 22301"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "ISO 55001:2014 specifies requirements for an Asset Management System. In contrast, ISO 50001:2018 is for Energy Management, ISO 37001:2016 is for Anti-Bribery, and ISO 22301 is for Business Continuity Management."
+    }
+  ]
+}

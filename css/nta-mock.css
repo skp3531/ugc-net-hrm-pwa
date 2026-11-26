@@ -8,12 +8,27 @@
  * - Not Visited: Grey (#6b7280 / #4b5563)
  */
 
+/* Fullscreen CBT Override for Body */
+body.cbt-active-mode {
+  padding-bottom: 0 !important;
+  background-color: #0b0f19 !important;
+  overflow-x: hidden;
+}
+
+body.cbt-active-mode .app-top-bar,
+body.cbt-active-mode .bottom-nav-bar,
+body.cbt-active-mode .pwa-install-banner {
+  display: none !important;
+}
+
 /* NTA CBT Full-Screen Layout */
 .view-nta-mock {
   position: relative;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: #0b0f19;
+  color: #f8fafc;
 }
 
 /* CBT Header */
@@ -41,11 +56,11 @@
 .cbt-badge {
   background: #2563eb;
   color: #ffffff;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 800;
-  padding: 3px 6px;
+  padding: 4px 8px;
   border-radius: 4px;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
   white-space: nowrap;
 }
 
@@ -56,27 +71,37 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  max-width: 220px;
+  max-width: 320px;
 }
 
 /* CBT Timer Box */
 .cbt-timer-box {
   background: #1e293b;
-  border: 1px solid #334155;
+  border: 1.5px solid #334155;
   border-radius: var(--radius-full);
-  padding: 5px 12px;
+  padding: 5px 14px;
   display: flex;
   align-items: center;
   gap: 6px;
-  box-shadow: inset 0 1px 2px rgba(0,0,0,0.4);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.4);
+}
+
+.timer-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #94a3b8;
+  display: none;
+}
+@media (min-width: 500px) {
+  .timer-label { display: inline; }
 }
 
 .timer-digits {
   font-family: var(--font-mono);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   color: #38bdf8;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
 }
 
 .timer-warning .timer-digits {
@@ -108,11 +133,11 @@
   color: #f1f5f9;
   font-size: 12px;
   font-weight: 700;
-  padding: 6px 10px;
+  padding: 6px 12px;
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   cursor: pointer;
 }
 
@@ -120,12 +145,54 @@
   background: #dc2626;
   border: none;
   color: #ffffff;
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 800;
-  padding: 6px 12px;
+  padding: 7px 14px;
   border-radius: var(--radius-md);
   cursor: pointer;
   white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.4);
+  transition: all 0.15s ease;
+}
+.btn-submit-test:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+}
+
+/* NTA Sub Header Bar */
+.cbt-sub-bar {
+  background: #172033;
+  border-bottom: 1px solid #1e293b;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #cbd5e1;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cbt-section-tag {
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.sub-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cbt-mark-scheme strong {
+  color: #4ade80;
+}
+
+.cbt-lang-chip {
+  background: #0f172a;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid #334155;
 }
 
 /* CBT Question Layout */
@@ -139,11 +206,21 @@
 .cbt-question-area {
   flex: 1;
   width: 100%;
-  padding-bottom: 74px; /* Space for bottom toolbar */
+  padding-bottom: 84px; /* Space for bottom toolbar */
+  padding-left: 14px;
+  padding-right: 14px;
 }
 
 .cbt-card-wrap {
   padding-top: 14px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cbt-card-wrap .question-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
 }
 
 /* Fixed CBT Bottom Toolbar */
@@ -154,13 +231,14 @@
   right: 0;
   height: 64px;
   background: #0f172a;
-  border-top: 1px solid #1e293b;
+  border-top: 2px solid #1e293b;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 16px;
   gap: 10px;
   z-index: 150;
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.4);
 }
 
 .toolbar-left, .toolbar-right {
@@ -171,9 +249,9 @@
 
 .btn-cbt {
   border: none;
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 700;
-  padding: 8px 12px;
+  padding: 9px 14px;
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: all 0.15s ease;
@@ -184,6 +262,9 @@
   background: #334155;
   color: #f8fafc;
 }
+.btn-cbt.btn-prev:hover {
+  background: #475569;
+}
 .btn-cbt.btn-prev:disabled {
   opacity: 0.35;
   pointer-events: none;
@@ -191,31 +272,62 @@
 
 .btn-cbt.btn-clear {
   background: transparent;
-  border: 1px solid #475569;
+  border: 1.5px solid #475569;
   color: #cbd5e1;
+}
+.btn-cbt.btn-clear:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #64748b;
 }
 
 .btn-cbt.btn-review {
-  background: #6d28d9;
+  background: #7c3aed;
   color: #ffffff;
+}
+.btn-cbt.btn-review:hover {
+  background: #6d28d9;
 }
 
 .btn-cbt.btn-save-next {
   background: #10b981;
   color: #ffffff;
   font-weight: 800;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+}
+.btn-cbt.btn-save-next:hover {
+  background: #059669;
+  transform: translateY(-1px);
 }
 
-/* NTA QUESTION PALETTE DRAWER (Slide-out) */
+/* Backdrop for Mobile Slide-out Drawer */
+.cbt-palette-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 180;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.cbt-palette-backdrop.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* NTA QUESTION PALETTE DRAWER */
 .cbt-palette-drawer {
   position: fixed;
   top: 56px;
-  right: -320px;
-  width: 300px;
+  right: -360px;
+  width: 320px;
   height: calc(100vh - 56px);
   background: #0f172a;
   border-left: 2px solid #1e293b;
-  box-shadow: -4px 0 16px rgba(0,0,0,0.5);
+  box-shadow: -6px 0 24px rgba(0,0,0,0.6);
   z-index: 200;
   display: flex;
   flex-direction: column;
@@ -224,6 +336,51 @@
 
 .cbt-palette-drawer.open {
   right: 0;
+}
+
+/* Candidate Profile Card inside Palette */
+.cbt-candidate-card {
+  padding: 12px 16px;
+  background: #172033;
+  border-bottom: 1px solid #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cbt-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #334155;
+  border: 2px solid #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.candidate-meta {
+  overflow: hidden;
+}
+
+.cand-name {
+  font-size: 13px;
+  font-weight: 800;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cand-sub {
+  font-size: 11px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .palette-drawer-header {
@@ -249,10 +406,65 @@
 }
 
 .btn-close-palette {
-  background: none;
-  border: none;
-  color: #94a3b8;
-  font-size: 16px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #cbd5e1;
+  font-size: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* ======================================================== */
+/* TWO-COLUMN DESKTOP / TABLET LAYOUT (AUTHENTIC NTA CBT)   */
+/* ======================================================== */
+@media (min-width: 900px) {
+  .cbt-layout-container {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 0;
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+    min-height: calc(100vh - 100px);
+  }
+
+  .cbt-palette-drawer {
+    position: static;
+    top: auto;
+    right: auto;
+    width: 100%;
+    height: auto;
+    min-height: calc(100vh - 100px);
+    box-shadow: none;
+    border-left: 2px solid #1e293b;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+  }
+
+  .btn-close-palette,
+  .btn-palette-toggle,
+  .cbt-palette-backdrop {
+    display: none !important;
+  }
+
+  .cbt-question-area {
+    padding-bottom: 84px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .cbt-bottom-toolbar {
+    left: 0;
+    right: 340px;
+    border-right: 2px solid #1e293b;
+  }
+}
   cursor: pointer;
 }
 

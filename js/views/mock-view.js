@@ -110,20 +110,23 @@ export async function renderMockView(container, router, params = {}) {
         <header class="cbt-header">
           <div class="cbt-header-left">
             <span class="cbt-badge">NTA CBT</span>
-            <div class="cbt-exam-name" title="${mockData.title}">${mockData.title}</div>
+            <div class="cbt-exam-name" title="${mockData.title}">
+              <strong>UGC NET Code 55</strong> · ${mockData.title}
+            </div>
           </div>
 
           <div class="cbt-header-center">
-            <div class="cbt-timer-box ${timeRemaining < 300 ? 'timer-danger' : timeRemaining < 600 ? 'timer-warning' : ''}" id="cbt-timer-box">
+            <div class="cbt-timer-box ${timeRemaining < 300 ? 'timer-danger' : timeRemaining < 600 ? 'timer-warning' : ''}" id="cbt-timer-box" title="Remaining Test Time">
               <span class="timer-icon">⏱️</span>
+              <span class="timer-label">Time Left:</span>
               <span class="timer-digits" id="cbt-timer-display">${formatTime(timeRemaining)}</span>
             </div>
           </div>
 
           <div class="cbt-header-right">
-            <button type="button" class="btn-palette-toggle" id="btn-toggle-palette">
+            <button type="button" class="btn-palette-toggle" id="btn-toggle-palette" aria-label="Open Question Palette">
               <span class="palette-icon">▦</span>
-              <span class="palette-text">Palette</span>
+              <span class="palette-text">Palette (${stats.answered}/${totalQuestions})</span>
             </button>
             <button type="button" class="btn-submit-test" id="btn-open-submit">
               Submit Test
@@ -131,7 +134,18 @@ export async function renderMockView(container, router, params = {}) {
           </div>
         </header>
 
-        <!-- Main CBT Layout (Question View + Slide-out Question Palette) -->
+        <!-- NTA Exam Metadata Sub-Header -->
+        <div class="cbt-sub-bar">
+          <div class="sub-bar-left">
+            <span class="cbt-section-tag">Section: Paper II (Subject Core - Labour Welfare / HRM)</span>
+          </div>
+          <div class="sub-bar-right">
+            <span class="cbt-mark-scheme">Marking: <strong>+2.00</strong> for Correct, <strong>0.00</strong> for Wrong</span>
+            <span class="cbt-lang-chip">Language: <strong>English</strong></span>
+          </div>
+        </div>
+
+        <!-- Main CBT Layout (Two-column on Desktop, Responsive Drawer on Mobile) -->
         <div class="cbt-layout-container">
           <!-- Main Question Area -->
           <main class="cbt-question-area" id="cbt-question-area">
@@ -148,50 +162,62 @@ export async function renderMockView(container, router, params = {}) {
             <!-- Bottom CBT Navigation Toolbar -->
             <footer class="cbt-bottom-toolbar">
               <div class="toolbar-left">
-                <button type="button" class="btn-cbt btn-prev" id="btn-cbt-prev" ${currentIndex === 0 ? 'disabled' : ''}>
-                  ← Previous
-                </button>
-                <button type="button" class="btn-cbt btn-clear" id="btn-cbt-clear">
+                <button type="button" class="btn-cbt btn-clear" id="btn-cbt-clear" title="Clear chosen answer for this question">
                   Clear Response
+                </button>
+                <button type="button" class="btn-cbt btn-prev" id="btn-cbt-prev" ${currentIndex === 0 ? 'disabled' : ''} title="Go to previous question">
+                  ← Previous
                 </button>
               </div>
 
               <div class="toolbar-right">
-                <button type="button" class="btn-cbt btn-review" id="btn-cbt-review">
+                <button type="button" class="btn-cbt btn-review" id="btn-cbt-review" title="Mark for review and go to next question">
                   Mark for Review &amp; Next
                 </button>
-                <button type="button" class="btn-cbt btn-save-next" id="btn-cbt-save-next">
+                <button type="button" class="btn-cbt btn-save-next" id="btn-cbt-save-next" title="Save answer and go to next question">
                   Save &amp; Next →
                 </button>
               </div>
             </footer>
           </main>
 
-          <!-- NTA Question Palette Drawer -->
+          <!-- Backdrop overlay for mobile palette -->
+          <div class="cbt-palette-backdrop ${isPaletteOpen ? 'active' : ''}" id="cbt-palette-backdrop"></div>
+
+          <!-- NTA Question Palette Sidebar / Drawer -->
           <aside class="cbt-palette-drawer ${isPaletteOpen ? 'open' : ''}" id="cbt-palette-drawer">
+            <!-- Candidate Profile Card in NTA Style -->
+            <div class="cbt-candidate-card">
+              <div class="cbt-avatar">👤</div>
+              <div class="candidate-meta">
+                <div class="cand-name">UGC NET Aspirant</div>
+                <div class="cand-sub">Roll No: 250550198 · Subject Code 55</div>
+              </div>
+            </div>
+
             <div class="palette-drawer-header">
               <div class="palette-drawer-title">
                 <span>Question Palette</span>
-                <span class="palette-sub">Total: ${totalQuestions} Qs</span>
+                <span class="palette-sub">Total: ${totalQuestions} Questions</span>
               </div>
-              <button type="button" class="btn-close-palette" id="btn-close-palette">✕</button>
+              <button type="button" class="btn-close-palette" id="btn-close-palette" aria-label="Close Palette">✕</button>
             </div>
 
-            <!-- NTA Legend Badges -->
+            <!-- NTA Official Legend Badges -->
             <div class="palette-legend-grid">
-              <div class="legend-item">
+              <div class="legend-item" title="Questions answered">
                 <span class="legend-badge answered">${stats.answered}</span>
                 <span class="legend-text">Answered</span>
               </div>
-              <div class="legend-item">
+              <div class="legend-item" title="Questions visited but not answered">
                 <span class="legend-badge not-answered">${stats.notAnswered}</span>
                 <span class="legend-text">Not Answered</span>
               </div>
-              <div class="legend-item">
+              <div class="legend-item" title="Questions marked for review">
                 <span class="legend-badge marked">${stats.marked}</span>
-                <span class="legend-text">Marked for Review</span>
+                <span class="legend-text">Review</span>
               </div>
-              <div class="legend-item">
+              <div class="legend-item" title="Questions not yet visited">
                 <span class="legend-badge not-visited">${stats.notVisited}</span>
                 <span class="legend-text">Not Visited</span>
               </div>
@@ -204,7 +230,7 @@ export async function renderMockView(container, router, params = {}) {
                   const r = responses[q.id];
                   const isCurrent = idx === currentIndex;
                   return `
-                    <button type="button" class="palette-num-btn ${r.status} ${isCurrent ? 'current-active' : ''}" data-index="${idx}">
+                    <button type="button" class="palette-num-btn ${r.status} ${isCurrent ? 'current-active' : ''}" data-index="${idx}" title="Jump to Question ${idx + 1}">
                       ${idx + 1}
                     </button>
                   `;
@@ -215,7 +241,7 @@ export async function renderMockView(container, router, params = {}) {
             <!-- Palette Footer Submit -->
             <div class="palette-drawer-footer">
               <button type="button" class="btn-cbt-submit-drawer" id="btn-drawer-submit">
-                Submit Entire Test
+                ✓ Submit Entire Test
               </button>
             </div>
           </aside>
@@ -388,7 +414,17 @@ export async function renderMockView(container, router, params = {}) {
     container.querySelector('#btn-close-palette')?.addEventListener('click', () => {
       isPaletteOpen = false;
       const drawer = container.querySelector('#cbt-palette-drawer');
+      const backdrop = container.querySelector('#cbt-palette-backdrop');
       if (drawer) drawer.classList.remove('open');
+      if (backdrop) backdrop.classList.remove('active');
+    });
+
+    container.querySelector('#cbt-palette-backdrop')?.addEventListener('click', () => {
+      isPaletteOpen = false;
+      const drawer = container.querySelector('#cbt-palette-drawer');
+      const backdrop = container.querySelector('#cbt-palette-backdrop');
+      if (drawer) drawer.classList.remove('open');
+      if (backdrop) backdrop.classList.remove('active');
     });
 
     // 7. Palette number buttons click

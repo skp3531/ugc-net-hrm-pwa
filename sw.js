@@ -4,7 +4,7 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v1.0.4';
+const CACHE_VERSION = 'pariksha-v1.2.0';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 
@@ -34,11 +34,16 @@ const RAW_ASSETS = [
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
   'data/catalog.json',
+  'data/ugc-net/hrm-code-55/pyq-dec-2024.json',
   'data/ugc-net/hrm-code-55/pyq-june-2025.json',
   'data/ugc-net/hrm-code-55/pyq-dec-2025.json',
   'data/ugc-net/hrm-code-55/mcq-labour-laws.json',
   'data/ugc-net/hrm-code-55/mock-test-1.json',
-  'data/ugc-net/hrm-code-55/notes-labour-codes.json'
+  'data/ugc-net/hrm-code-55/notes-labour-codes.json',
+  'data/powergrid/powergrid-raw.json',
+  'data/powergrid/notes-powergrid-standards.json',
+  'data/powergrid/mcq-powergrid-standards.json',
+  'data/powergrid/mock-powergrid-standards.json'
 ];
 
 // Dynamically resolve against service worker registration scope so it works on any domain or subpath

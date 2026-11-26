@@ -1,0 +1,201 @@
+{
+  "exam_title": "POWERGRID Master Study Note & Technical Standards",
+  "category": "POWERGRID Promotion / Departmental Exam",
+  "last_updated": "2026-11-26",
+  "modules": [
+    {
+      "id": "mod_corporate_profile",
+      "title": "Corporate Profile, Governance & Key Statistics",
+      "facts": [
+        { "label": "Incorporation (as NPTC)", "value": "23 October 1989" },
+        { "label": "Certificate of Commencement", "value": "8 November 1990" },
+        { "label": "Renamed as POWERGRID", "value": "23 October 1992" },
+        { "label": "Mini Ratna Category-I & CTU", "value": "1998" },
+        { "label": "Stock Exchange Listing", "value": "2007" },
+        { "label": "Navratna Status", "value": "2008" },
+        { "label": "Maharatna Status", "value": "23 October 2019 (30th Raising Day; 3rd largest CPSE by gross block)" },
+        { "label": "MoU Rating with Ministry of Power", "value": "Consistently rated 'Excellent' since 1993-94" }
+      ],
+      "board_of_directors": [
+        { "name": "Shri Vamsi Rama Mohan Burra", "role": "Chairman & Managing Director" },
+        { "name": "Dr. Yatindra Dwivedi", "role": "Director (Personnel)" },
+        { "name": "Shri Naveen Srivastava", "role": "Director (Operations)" },
+        { "name": "Shri Amol Babulal Taori", "role": "Director (Finance)" },
+        { "name": "Shri Akhilesh Pathak", "role": "Director (Projects)" },
+        { "name": "Dr. Saibaba Darbamulla", "role": "Government Nominee Director" },
+        { "name": "Shri Anupam Kumar", "role": "Government Nominee Director" }
+      ],
+      "key_statistics_as_on_2026_10_31": {
+        "transmission": {
+          "lines_ckm": "1,87,893",
+          "substations": 294,
+          "system_availability": "99.61%",
+          "transformation_capacity_mva": "6,61,116"
+        },
+        "consultancy": {
+          "domestic_clients": "150+",
+          "countries_served": "25+",
+          "global_clients": "25+"
+        },
+        "telecom": {
+          "network_km": "~1,00,000",
+          "points_of_presence": "3,000+",
+          "cities_covered": 500,
+          "backbone_availability": ">99.9%",
+          "data_centre_capacity": "1,000 racks, 14 MW"
+        }
+      }
+    },
+    {
+      "id": "mod_tech_firsts",
+      "title": "Technological Firsts, HVDC, GIS & VSC Technology",
+      "milestones": [
+        { "year": "1989", "event": "First Back-to-Back HVDC terminal at Vindhyachal" },
+        { "year": "1990", "event": "First HVDC line in Asia: ±500 kV Rihand–Dadri bipole" },
+        { "year": "1997", "event": "First 220 kV GIS at Kayamkulam, Kerala (handed to NTPC in 2007); 1,000 MW Chandrapur HVDC B2B" },
+        { "year": "2007", "event": "First 400 kV GIS (Maharanibagh, Delhi); First 765 kV AIS (Seoni, MP) & Sipat–Seoni line" },
+        { "year": "2012", "event": "India's first 1,200 kV National Test Station dedicated at Bina, MP (power flow commenced 8 May 2016)" },
+        { "year": "2013", "event": "One Nation, One Grid, One Frequency achieved via 765 kV Raichur–Solapur S/C line" },
+        { "year": "2015", "event": "NTAMC inaugurated at Manesar; World's longest multi-terminal ±800 kV HVDC (Biswanath Chariali–Alipurduar–Agra, ~1,800 km)" },
+        { "year": "2015-16", "event": "First 'Make in India' 400 kV GIS at Betul (MP) and Navsari (Gujarat)" },
+        { "year": "2020", "event": "India's first 400 kV Digital Substation (Malerkotla, Punjab); First indigenous 400 kV Optical CT with BHEL; 11 REMCs completed" },
+        { "year": "2021", "event": "PGInvIT launched (₹7,734.99 cr); First VSC-HVDC (±320 kV Pugalur–North Thrissur); World's first 420 kV Natural Ester Oil Reactor (Maithon); 250th remote substation (Khetri)" },
+        { "year": "2023", "event": "6.6 GW power transferred via ±800 kV Raigarh–Pugalur HVDC; CCEA approved 13 GW Ladakh GEC Phase-II ISTS (₹20,773.70 cr, 40% CFA, target FY 2029-30)" },
+        { "year": "2024", "event": "Won 1st TBCB HVDC project; PM dedicated ₹900 cr Rajasthan REZ projects; Joined PMIS (launched Dec 2024)" },
+        { "year": "2025", "event": "Secured 1st BESS (150 MW/300 MWh); World's largest 765/400/220 kV Digital Substation; 85 MW pilot solar PV; 50% internal RE electricity achieved" },
+        { "year": "2026", "event": "Asia's 1st 315 MVA 400/220 kV synthetic ester oil transformer; ±800 kV Barmer-II–South Kalamb HVDC; Acquired Kakinada I Transmission Ltd (Green Hydrogen); Kurnool/Ananthpuram REZ projects" }
+      ],
+      "vsc_vs_lcc_hvdc": {
+        "why_vsc_for_kerala": [
+          "Reduced land requirement (fewer harmonic filters & reactive compensation)",
+          "High suitability for underground XLPE cables",
+          "Independent reactive power control & dynamic voltage support",
+          "Black-start capability for passive AC networks",
+          "Power reversal by reversing DC current without changing DC voltage polarity"
+        ],
+        "comparison": [
+          { "feature": "Main semiconductor", "vsc": "IGBT (fully controllable)", "lcc": "Thyristor" },
+          { "feature": "Commutation", "vsc": "Self-commutated", "lcc": "Line-commutated" },
+          { "feature": "Reactive power", "vsc": "Can supply or absorb", "lcc": "Normally consumes" },
+          { "feature": "AC system strength", "vsc": "Works with weak/passive networks", "lcc": "Requires strong AC system" },
+          { "feature": "Commutation failure", "vsc": "No classical thyristor failure", "lcc": "Susceptible during AC disturbances" },
+          { "feature": "Power reversal", "vsc": "DC current direction reversed", "lcc": "DC voltage polarity reversed" }
+        ]
+      }
+    },
+    {
+      "id": "mod_esg_finance_ims",
+      "title": "Financials, ESG, Management Systems & Awards",
+      "financials": {
+        "fy_2025_26": {
+          "revenue_cr": 46732.87,
+          "ebitda_cr": 39677,
+          "capex_cr": 39967,
+          "eps_inr": 17.13,
+          "dividend_cr": 8371
+        },
+        "q2_fy_2026_27": {
+          "standalone_pat_cr": 3819,
+          "standalone_total_income_cr": 11900,
+          "consolidated_pat_cr": 3866,
+          "consolidated_total_income_cr": 12055
+        }
+      },
+      "esg_targets": [
+        { "goal": "50% electricity from RE", "target": "Dec 2025", "status": "Achieved by Dec 2025" },
+        { "goal": "Zero waste to landfill", "target": "2030", "status": ">90% diverted via recycle/reuse" },
+        { "goal": "Net Water Positive", "target": "2030", "status": ">50% water withdrawal replenished" },
+        { "goal": "Net Zero Emissions", "target": "2047", "status": "~20% YoY reduction in emissions intensity" }
+      ],
+      "certifications": [
+        { "standard": "PAS 99:2012", "area": "Integrated Management System Framework (BSI)" },
+        { "standard": "ISO 9001:2015", "area": "Quality Management System" },
+        { "standard": "ISO 14001:2015", "area": "Environmental Management System" },
+        { "standard": "ISO 45001:2018", "area": "Occupational Health & Safety" },
+        { "standard": "ISO/IEC 27001:2022", "area": "Information Security Management" },
+        { "standard": "ISO 50001:2018", "area": "Energy Management System" },
+        { "standard": "ISO 55001:2014", "area": "Asset Management System" },
+        { "standard": "ISO 22301", "area": "Business Continuity Management" },
+        { "standard": "ISO 37001:2016", "area": "Anti-Bribery Management System" },
+        { "standard": "IEC 61850", "area": "Substation Automation & Communication" }
+      ],
+      "six_capitals": ["Financial", "Manufactured", "Intellectual", "Human", "Social & Relationship", "Natural"],
+      "awards": [
+        "PMIS Recognition of Partner Company Award ('Innovation in Exit Pathways')",
+        "S&P Global Energy Awards 2026 Finalist (3 categories: Power Excellence, Infrastructure Project, Corporate Impact)",
+        "TERI-UNDP 5th Water Sustainability Award",
+        "Partnership Award 2026 by IIT Madras (POWERGRID Vidyalakshmi Scholarship Scheme)",
+        "McKeown Award (Director Operations, IAM Global Asset Management Excellence Awards 2026)",
+        "NIXI Award (PowerTel - ISP with Maximum Traffic User)",
+        "PSE Technology & Innovation Award (Enterprise Mobility, Indian Express)",
+        "FICCI DE&I Award (Innovative Diversity & Inclusion Practices)",
+        "Golden Peacock, CBIP, and SKOCH Awards"
+      ]
+    },
+    {
+      "id": "mod_transmission_standards",
+      "title": "Transmission Line Clearances (CEA Regulations, 2010)",
+      "clearances": [
+        { "voltage": "66 kV", "row_m": 18, "bldg_vert_mm": 4000, "bldg_horiz_mm": 2300 },
+        { "voltage": "132 kV", "row_m": 27, "bldg_vert_mm": 4600, "bldg_horiz_mm": 2900 },
+        { "voltage": "220 kV", "row_m": 35, "ground_m": 7.015, "midspan_m": 8.5, "bldg_vert_mm": 5500, "bldg_horiz_mm": 3800, "highway_m": 12.52 },
+        { "voltage": "±320 kV HVDC", "row_m": 44, "ground_m": 8.5, "midspan_m": 8.5 },
+        { "voltage": "400 kV", "row_m": "52 (S/C), 46 (D/C)", "tree_m": 5.5, "ground_m": 8.84, "midspan_m": 9.0, "bldg_vert_mm": 7300, "bldg_horiz_mm": 5600, "highway_m": 14.0, "river_nav_mm": 21900, "river_non_nav_mm": 6400 },
+        { "voltage": "±500 kV HVDC", "row_m": 52, "tree_m": 7.4, "ground_m": 12.5, "midspan_m": 9.0, "bldg_vert_mm": 9100, "bldg_horiz_mm": 7400, "highway_m": 17.25, "river_nav_mm": 24030, "river_non_nav_mm": 6750 },
+        { "voltage": "765 kV", "row_m": "64 (S/C Delta), 85 (S/C Horiz), 67 (D/C)", "tree_m": 9.0, "ground_m": 18.0, "midspan_m": 9.0, "bldg_vert_mm": 10600, "bldg_horiz_mm": 8900, "highway_m": 18.8, "river_nav_mm": 25550, "river_non_nav_mm": 9400 },
+        { "voltage": "±800 kV HVDC", "row_m": 69, "ground_m": 18.0, "midspan_m": "12 (pole), 6.1 (DMR)", "bldg_vert_mm": 12400, "bldg_horiz_mm": 10700, "highway_m": 22.75, "river_nav_mm": 27700, "river_non_nav_mm": 11000 },
+        { "voltage": "1200 kV", "row_m": "89 (S/C)", "ground_m": 24.0, "midspan_m": 18.0, "bldg_vert_mm": 14500, "bldg_horiz_mm": 12800, "highway_m": 30.0, "river_nav_mm": 29900, "river_non_nav_mm": 11000 }
+      ],
+      "railway_clearances_m": [
+        { "voltage": "Above 132 kV & up to 220 kV", "high_rise_ohe": 18.46, "traction_to_crossing": 4.58 },
+        { "voltage": "Above 220 kV & up to 400 kV", "normal_ohe": 18.26, "high_rise_ohe": 20.26, "traction_to_crossing": 5.49 },
+        { "voltage": "Above 400 kV & up to 500 kV", "normal_ohe": 19.16, "high_rise_ohe": 21.16, "traction_to_crossing": 7.94 },
+        { "voltage": "Above 500 kV & up to 800 kV", "normal_ohe": 21.86, "high_rise_ohe": 23.86, "traction_to_crossing": 7.94 }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "On which date was POWERGRID accorded Maharatna status by the Government of India?",
+      "options": ["23 October 1992", "8 November 1990", "23 October 2019", "16 February 2024"],
+      "answer_index": 2,
+      "explanation": "POWERGRID received Maharatna status on 23 October 2019 during its 30th Raising Day celebrations."
+    },
+    {
+      "id": 2,
+      "question": "Which transmission line achieved 'One Nation, One Grid, One Frequency' in 2013?",
+      "options": ["765 kV Sipat–Seoni line", "765 kV Raichur–Solapur single-circuit line", "±800 kV Raigarh–Pugalur HVDC", "±500 kV Rihand–Dadri HVDC"],
+      "answer_index": 1,
+      "explanation": "Commissioning of the 765 kV Raichur–Solapur line in 2013 synchronously interconnected all five regional grids."
+    },
+    {
+      "id": 3,
+      "question": "In which category did POWERGRID receive the PMIS Recognition of Partner Company Award?",
+      "options": ["Digital Transformation", "Innovation in Exit Pathways", "Green Energy Transition", "Excellence in Skill Development"],
+      "answer_index": 1,
+      "explanation": "POWERGRID was conferred the PMIS Recognition of Partner Company Award in the 'Innovation in Exit Pathways' category."
+    },
+    {
+      "id": 4,
+      "question": "What are POWERGRID's target years for 'Net Water Positive' and 'Net Zero' respectively?",
+      "options": ["2025 and 2030", "2030 and 2047", "2030 and 2070", "2028 and 2047"],
+      "answer_index": 1,
+      "explanation": "POWERGRID targets Net Water Positive by 2030 and Net Zero emissions by 2047."
+    },
+    {
+      "id": 5,
+      "question": "As per CEA Regulations 2010, what is the Right of Way (RoW) width for a 400 kV Double Circuit (D/C) transmission line?",
+      "options": ["52 m", "46 m", "35 m", "67 m"],
+      "answer_index": 1,
+      "explanation": "For 400 kV, RoW is 52 m for Single Circuit (S/C) and 46 m for Double Circuit (D/C)."
+    },
+    {
+      "id": 6,
+      "question": "Which ISO standard corresponds to Asset Management System in POWERGRID's Integrated Management System?",
+      "options": ["ISO 50001:2018", "ISO 37001:2016", "ISO 55001:2014", "ISO 22301"],
+      "answer_index": 2,
+      "explanation": "ISO 55001:2014 is for Asset Management System, whereas ISO 50001 is Energy and ISO 37001 is Anti-Bribery."
+    }
+  ]
+}

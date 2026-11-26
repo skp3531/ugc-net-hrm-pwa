@@ -63,7 +63,7 @@ class DataLoader {
       // Avoid duplicate indexing
       if (this.searchIndex.some(item => item.id === q.id)) continue;
 
-      let searchableText = `${q.text || ''} ${q.topic || ''} ${q.assertion || ''} ${q.reason || ''} ${q.explanation || ''}`;
+      let searchableText = `${q.text || q.question || ''} ${q.topic || ''} ${q.assertion || ''} ${q.reason || ''} ${q.explanation || q.solution || ''}`;
       if (q.statements) {
         searchableText += ' ' + q.statements.map(s => typeof s === 'string' ? s : `${s.label || ''} ${s.text || ''}`).join(' ');
       }

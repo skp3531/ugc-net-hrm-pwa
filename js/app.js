@@ -158,6 +158,12 @@ class AppRouter {
     const isNotes = (viewName === 'notes');
     const isFullscreenMode = isMock || isReader || isNotes;
 
+    if (isMock) {
+      document.body.classList.add('cbt-active-mode');
+    } else {
+      document.body.classList.remove('cbt-active-mode');
+    }
+
     if (this.topBar) {
       this.topBar.style.display = isFullscreenMode ? 'none' : 'flex';
     }

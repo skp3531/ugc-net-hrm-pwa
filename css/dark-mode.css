@@ -47,6 +47,31 @@ html.light .option-row:hover {
   background: #f1f5f9;
 }
 
+html.light .option-row.default-highlight,
+html.light .option-row.is-correct {
+  background: #f0fdf4 !important;
+  border-color: #22c55e !important;
+  color: #15803d !important;
+}
+
+html.light .option-row.default-highlight .option-bullet,
+html.light .option-row.is-correct .option-bullet {
+  background: #16a34a !important;
+  border-color: #16a34a !important;
+  color: #ffffff !important;
+}
+
+html.light .option-row.is-wrong {
+  background: #fef2f2 !important;
+  border-color: #ef4444 !important;
+}
+
+html.light .option-row.is-wrong .option-bullet {
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
 html.light .q-number-badge {
   background: #f1f5f9;
   border-color: #cbd5e1;

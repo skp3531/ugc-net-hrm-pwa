@@ -21,14 +21,33 @@ export async function renderHomeView(container, router) {
   const solvedCount = streak.totalQuestionsSolved || 0;
   const accuracy = solvedCount > 0 ? Math.round((streak.totalCorrect / solvedCount) * 100) : 0;
 
-  // Find latest PYQ and Mock (prioritizing full 100-Q June 2025 paper)
+  // Find latest PYQ, MCQ, Mock and Notes
   const pyqList = (subject && subject.categories && subject.categories.pyq) ? subject.categories.pyq : [];
+  const mcqList = (subject && subject.categories && subject.categories.mcq) ? subject.categories.mcq : [];
   const mockList = (subject && subject.categories && subject.categories.mock) ? subject.categories.mock : [];
   const notesList = (subject && subject.categories && subject.categories.notes) ? subject.categories.notes : [];
 
   const firstPyq = pyqList.find(p => p.id === 'pyq-june-2025') || pyqList[0];
   const firstMock = mockList[0];
   const firstNote = notesList[0];
+  const firstMcq = mcqList[0];
+
+  const topicChips = exam?.id === 'powergrid'
+    ? [
+        { label: 'CEA Regulations 2010', query: 'CEA Regulations' },
+        { label: 'HVDC & GIS Milestones', query: 'HVDC' },
+        { label: 'VSC vs LCC Technology', query: 'VSC' },
+        { label: 'ESG & Net Zero 2047', query: 'Net Zero' },
+        { label: 'RoW Clearances', query: 'Right of Way' },
+        { label: 'ISO 55001 Asset Mgmt', query: 'ISO 55001' }
+      ]
+    : [
+        { label: 'Factories Act 1948', query: 'Factories Act' },
+        { label: '4 Labour Codes 2019-20', query: 'Code on Wages' },
+        { label: 'Industrial Disputes Act', query: 'Industrial Disputes' },
+        { label: 'OB Theorists & Models', query: 'Theorist' },
+        { label: 'Trade Unions Act 1926', query: 'Trade Unions' }
+      ];
 
   container.innerHTML = `
     <div class="view-home animate-fade-in">
@@ -86,6 +105,7 @@ export async function renderHomeView(container, router) {
       </section>
 
       <!-- Solved PYQ Papers Section -->
+      ${pyqList.length > 0 ? `
       <section class="home-actions-section">
         <div class="section-header-flex">
           <h2 class="section-heading">Previous Year Solved Papers (100 Qs)</h2>
@@ -109,10 +129,11 @@ export async function renderHomeView(container, router) {
           `).join('')}
         </div>
       </section>
+      ` : ''}
 
       <!-- CBT Mock & Revision Section -->
       <section class="home-actions-section">
-        <h2 class="section-heading">NTA CBT Simulator &amp; Revision</h2>
+        <h2 class="section-heading">${exam?.id === 'powergrid' ? 'POWERGRID CBT Simulator & Standards' : 'CBT Simulator & Revision'}</h2>
         
         <div class="action-card-grid">
           <!-- Timed Mock Test Card -->
@@ -120,9 +141,9 @@ export async function renderHomeView(container, router) {
             <div class="action-hero-card mock-hero clickable" id="card-start-mock">
               <div class="card-icon-badge mock-badge">⏱️</div>
               <div class="card-info">
-                <span class="card-tag">NTA Computer Based Test</span>
+                <span class="card-tag">${exam?.badge || 'CBT Simulator'}</span>
                 <h3 class="card-title">${firstMock.title}</h3>
-                <p class="card-sub">Timed ${firstMock.durationMinutes} Mins · ${firstMock.totalQuestions} Questions · +2 / 0</p>
+                <p class="card-sub">Timed ${firstMock.durationMinutes} Mins · ${firstMock.totalQuestions} Questions · +${firstMock.marksPerQuestion || 2} / -${firstMock.negativeMarks || 0}</p>
               </div>
               <div class="card-arrow">→</div>
             </div>
@@ -133,9 +154,22 @@ export async function renderHomeView(container, router) {
             <div class="action-hero-card notes-hero clickable" id="card-start-notes">
               <div class="card-icon-badge notes-badge">📖</div>
               <div class="card-info">
-                <span class="card-tag">Statutory Cheat Sheet</span>
+                <span class="card-tag">Master Revision Notes</span>
                 <h3 class="card-title">${firstNote.title}</h3>
-                <p class="card-sub">4 Labour Codes Comparison Tables &amp; Theorists Matrix</p>
+                <p class="card-sub">${firstNote.subtitle || 'High-Yield Comparison Tables & Cheat Sheet'}</p>
+              </div>
+              <div class="card-arrow">→</div>
+            </div>
+          ` : ''}
+
+          <!-- Topic Practice Card -->
+          ${firstMcq ? `
+            <div class="action-hero-card pyq-hero clickable" id="card-start-mcq">
+              <div class="card-icon-badge" style="background: rgba(14, 165, 233, 0.15); color: #0284c7;">📝</div>
+              <div class="card-info">
+                <span class="card-tag">Topic-wise Practice</span>
+                <h3 class="card-title">${firstMcq.title}</h3>
+                <p class="card-sub">Interactive MCQs · ${firstMcq.totalQuestions} Questions · Instant Explanations</p>
               </div>
               <div class="card-arrow">→</div>
             </div>
@@ -146,26 +180,16 @@ export async function renderHomeView(container, router) {
       <!-- Quick Revision Topics -->
       <section class="home-topics-section">
         <div class="section-header-flex">
-          <h2 class="section-heading">High-Yield UGC NET Topics</h2>
+          <h2 class="section-heading">High-Yield ${exam ? exam.name : 'Competitive'} Topics</h2>
           <button type="button" class="btn-text-link" id="btn-see-all-exams">Browse All →</button>
         </div>
 
         <div class="topic-chips-scroll">
-          <div class="topic-chip clickable" data-search="Factories Act">
-            <span class="chip-dot"></span> Factories Act 1948
-          </div>
-          <div class="topic-chip clickable" data-search="Code on Wages">
-            <span class="chip-dot"></span> 4 Labour Codes 2019-20
-          </div>
-          <div class="topic-chip clickable" data-search="Industrial Disputes">
-            <span class="chip-dot"></span> Industrial Disputes Act
-          </div>
-          <div class="topic-chip clickable" data-search="Theorist">
-            <span class="chip-dot"></span> OB Theorists &amp; Models
-          </div>
-          <div class="topic-chip clickable" data-search="Trade Unions">
-            <span class="chip-dot"></span> Trade Unions Act 1926
-          </div>
+          ${topicChips.map(chip => `
+            <div class="topic-chip clickable" data-search="${chip.query}">
+              <span class="chip-dot"></span> ${chip.label}
+            </div>
+          `).join('')}
         </div>
       </section>
     </div>
@@ -184,12 +208,12 @@ export async function renderHomeView(container, router) {
     router.navigate('exams', { tab: 'pyq' });
   });
 
-  // Attach click for all PYQ cards
+  // Attach click for all PYQ cards - Default to 'study' mode (direct answers revealed)
   container.querySelectorAll('[data-action="open-pyq"]').forEach(card => {
     card.addEventListener('click', () => {
       const file = card.getAttribute('data-file');
       const title = card.getAttribute('data-title');
-      router.navigate('reader', { file, title, mode: 'practice' });
+      router.navigate('reader', { file, title, mode: 'study' });
     });
   });
 
@@ -202,6 +226,12 @@ export async function renderHomeView(container, router) {
   document.getElementById('card-start-notes')?.addEventListener('click', () => {
     if (firstNote) {
       router.navigate('notes', { file: firstNote.file, title: firstNote.title });
+    }
+  });
+
+  document.getElementById('card-start-mcq')?.addEventListener('click', () => {
+    if (firstMcq) {
+      router.navigate('reader', { file: firstMcq.file, title: firstMcq.title, mode: 'practice' });
     }
   });
 

@@ -50,7 +50,8 @@ export async function renderReaderView(container, router, params = {}) {
   if (currentPage > totalPages) currentPage = totalPages;
   if (currentPage < 1) currentPage = 1;
 
-  let mode = params.mode || savedProg.mode || 'practice'; // 'study' | 'practice'
+  // Default mode is 'study' (direct answer & solutions revealed)
+  let mode = params.mode || savedProg.mode || 'study'; // 'study' | 'practice'
   const userAnswers = savedProg.answers || {}; // { [qid]: 'A' }
   const explanationsOpen = {}; // { [qid]: true/false }
 
@@ -85,17 +86,17 @@ export async function renderReaderView(container, router, params = {}) {
             </button>
             <div class="reader-title-box">
               <h1 class="reader-paper-title">${paperData.title}</h1>
-              <span class="reader-paper-sub">${totalQuestions} Questions · Page ${currentPage} of ${totalPages}</span>
+              <span class="reader-paper-sub">${totalQuestions} Questions · Page ${currentPage} of ${totalPages} (Q${startIndex + 1}–Q${endIndex})</span>
             </div>
           </div>
 
           <!-- Dual Mode Toggle (Study vs Practice) -->
           <div class="mode-toggle-switch">
-            <button type="button" class="mode-btn ${mode === 'study' ? 'active' : ''}" data-mode="study">
-              📖 Study
+            <button type="button" class="mode-btn ${mode === 'study' ? 'active' : ''}" data-mode="study" title="Directly show correct answers and explanations">
+              📖 Study Mode
             </button>
-            <button type="button" class="mode-btn ${mode === 'practice' ? 'active' : ''}" data-mode="practice">
-              🎯 Practice
+            <button type="button" class="mode-btn ${mode === 'practice' ? 'active' : ''}" data-mode="practice" title="Interactive self-test mode">
+              🎯 Practice Mode
             </button>
           </div>
         </header>
@@ -109,14 +110,14 @@ export async function renderReaderView(container, router, params = {}) {
               const pEnd = Math.min((i + 1) * QUESTIONS_PER_PAGE, totalQuestions);
               return `
                 <button type="button" class="page-pill ${pNum === currentPage ? 'active' : ''}" data-page="${pNum}">
-                  Page ${pNum} <span class="range">(${pStart}–${pEnd})</span>
+                  P${pNum} <span class="range">(${pStart}–${pEnd})</span>
                 </button>
               `;
             }).join('')}
           </div>
         </section>
 
-        <!-- Live Score Banner in Practice Mode -->
+        <!-- Live Score Banner in Practice Mode / Study Mode Header Banner -->
         ${mode === 'practice' ? `
           <div class="reader-score-banner">
             <div class="score-pill-left">
@@ -131,7 +132,8 @@ export async function renderReaderView(container, router, params = {}) {
           </div>
         ` : `
           <div class="reader-study-hint">
-            💡 <strong>Study Mode Active:</strong> Correct options &amp; detailed statutory explanations are displayed upfront for rapid concept revision.
+            <div class="study-hint-badge">✓ DIRECT ANSWER MODE</div>
+            <div class="study-hint-text">Correct answers are highlighted in <strong>green</strong> with full legal explanations below. Switch to <strong>Practice Mode</strong> anytime to test yourself.</div>
           </div>
         `}
 
@@ -140,7 +142,10 @@ export async function renderReaderView(container, router, params = {}) {
           ${pageQuestions.map((q, idx) => {
             const actualIndex = startIndex + idx;
             const uAns = userAnswers[q.id] || null;
-            const isExpOpen = !!explanationsOpen[q.id];
+            // In study mode, showExplanation is true by default unless explicitly toggled off
+            const isExpOpen = (mode === 'study')
+              ? (explanationsOpen[q.id] !== false)
+              : (explanationsOpen[q.id] === true);
 
             return renderQuestionCard(q, actualIndex, {
               mode,
@@ -275,11 +280,19 @@ export async function renderReaderView(container, router, params = {}) {
       });
     }
 
-    // 6. Toggle Solution button in Practice mode
+    // 6. Toggle Solution button
     container.querySelectorAll('[data-action="toggle-explanation"]').forEach(btn => {
       btn.addEventListener('click', () => {
         const qId = btn.getAttribute('data-qid');
-        explanationsOpen[qId] = !explanationsOpen[qId];
+        if (mode === 'study') {
+          // In study mode, default was open (true) unless set to false
+          const currentlyOpen = explanationsOpen[qId] !== false;
+          explanationsOpen[qId] = !currentlyOpen;
+        } else {
+          // In practice mode, default was closed (false) unless set to true
+          const currentlyOpen = explanationsOpen[qId] === true;
+          explanationsOpen[qId] = !currentlyOpen;
+        }
         renderView();
       });
     });

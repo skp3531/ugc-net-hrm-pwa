@@ -121,8 +121,9 @@ function renderQuestionBody(question) {
   let html = '';
 
   // Main Lead text
-  if (question.text) {
-    html += `<div class="q-lead-text">${escapeHtml(question.text)}</div>`;
+  const leadText = question.text || question.question || '';
+  if (leadText) {
+    html += `<div class="q-lead-text">${escapeHtml(leadText)}</div>`;
   }
 
   // 1. Assertion & Reason Format
@@ -222,7 +223,7 @@ function renderOptions(question, mode, userAnswer) {
     let isChecked = (userAnswer === key);
 
     if (mode === 'study') {
-      // Study mode: Always highlight correct answer
+      // Study mode: Always highlight correct answer directly with green card & badge!
       if (key === correctAnswer) {
         stateClass = 'is-correct default-highlight';
       }
@@ -240,18 +241,25 @@ function renderOptions(question, mode, userAnswer) {
       }
     }
 
+    const isHighlightCorrect = stateClass.includes('is-correct');
+    const isHighlightWrong = stateClass.includes('is-wrong');
+
     return `
       <div class="option-row ${stateClass}" data-key="${key}" data-qid="${question.id}">
         <span class="option-bullet">${key}</span>
         <span class="option-label-text">${escapeHtml(text)}</span>
-        ${mode !== 'mock' && stateClass.includes('is-correct') ? '<span class="status-icon correct-icon">✓</span>' : ''}
-        ${mode !== 'mock' && stateClass.includes('is-wrong') ? '<span class="status-icon wrong-icon">✕</span>' : ''}
+        ${mode !== 'mock' && isHighlightCorrect ? '<span class="status-icon correct-icon">✓ Correct Answer</span>' : ''}
+        ${mode !== 'mock' && isHighlightWrong ? '<span class="status-icon wrong-icon">✕ Incorrect</span>' : ''}
       </div>
     `;
   }).join('');
 }
 
 function renderPracticeActionBar(question, mode, userAnswer, showExplanation) {
+  if (mode === 'study') {
+    return '';
+  }
+
   if (mode !== 'practice') return '';
 
   const isAnswered = !!userAnswer;
@@ -274,21 +282,26 @@ function renderPracticeActionBar(question, mode, userAnswer, showExplanation) {
 }
 
 function renderExplanationPanel(question, mode, userAnswer, showExplanation) {
-  // In Study mode: Always open
+  // In Study mode: Always open by default!
   // In Practice mode: Shown if answered and user toggled showExplanation
   // In Mock mode: Hidden during test
-  const shouldShow = (mode === 'study') || (mode === 'practice' && showExplanation);
+  if (mode === 'mock') return '';
 
-  if (!shouldShow) return '';
+  const isHidden = (mode === 'practice' && !showExplanation) || (mode === 'study' && showExplanation === false);
 
   return `
-    <div class="explanation-panel animate-fade-in" id="explanation-${question.id}">
+    <div class="explanation-toggle-bar">
+      <button type="button" class="btn-toggle-solution" data-action="toggle-explanation" data-qid="${question.id}">
+        ${isHidden ? '💡 Show Solution & Legal Notes' : '▲ Hide Solution'}
+      </button>
+    </div>
+    <div class="explanation-panel ${isHidden ? 'hidden' : ''} animate-fade-in" id="explanation-${question.id}">
       <div class="explanation-header">
-        <span class="exp-badge">Official Solution & Legal Notes</span>
-        <span class="exp-correct-tag">Correct Option: <strong>${question.answer}</strong></span>
+        <span class="exp-badge">Official Solution &amp; Statutory Notes</span>
+        <span class="exp-correct-tag">Correct Option: <strong>Option ${question.answer}</strong></span>
       </div>
       <div class="explanation-body">
-        <p>${escapeHtml(question.explanation || 'No detailed explanation provided.').replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br/>')}</p>
+        <p>${escapeHtml(question.explanation || question.solution || 'No detailed explanation provided.').replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br/>')}</p>
       </div>
     </div>
   `;

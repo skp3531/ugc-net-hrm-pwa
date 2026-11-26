@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "appName": "Pariksha PWA - UGC NET HRM & Competitive Exams",
   "updatedAt": "2026-11-26",
   "defaultExam": "ugc-net",
@@ -20,13 +20,23 @@
           "paper": "Paper II (Subject Core)",
           "description": "Comprehensive prep covering Human Resource Management, Organizational Behaviour, Industrial Relations, Labour Laws, and Labour Welfare.",
           "stats": {
-            "pyqCount": 2,
-            "mcqCount": 1,
+            "pyqCount": 3,
+            "mcqCount": 2,
             "mockCount": 1,
-            "notesCount": 1
+            "notesCount": 2
           },
           "categories": {
             "pyq": [
+              {
+                "id": "pyq-dec-2024",
+                "title": "UGC NET Dec 2024 Solved Paper",
+                "subtitle": "Paper II: Labour Welfare / HRM (Code 55) - Official Solved Paper (All 100 Questions)",
+                "totalQuestions": 100,
+                "durationMinutes": 120,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/pyq-dec-2024.json"
+              },
               {
                 "id": "pyq-dec-2025",
                 "title": "UGC NET Dec 2025 Solved Paper",
@@ -58,6 +68,16 @@
                 "marksPerQuestion": 2,
                 "negativeMarks": 0,
                 "file": "data/ugc-net/hrm-code-55/mcq-labour-laws.json"
+              },
+              {
+                "id": "powergrid-raw",
+                "title": "powergrid-raw",
+                "subtitle": "6 High-Yield Exam Questions",
+                "totalQuestions": 6,
+                "durationMinutes": 12,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/powergrid/powergrid-raw.json"
               }
             ],
             "mock": [
@@ -83,6 +103,80 @@
                 "negativeMarks": 0,
                 "file": "data/ugc-net/hrm-code-55/notes-labour-codes.json",
                 "readTime": "15 min read"
+              },
+              {
+                "id": "notes-powergrid-standards",
+                "title": "POWERGRID Master Study Note & Technical Standards",
+                "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances (CEA Regulations 2010)",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/powergrid/notes-powergrid-standards.json",
+                "readTime": "20 min read"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "powergrid",
+      "name": "POWERGRID",
+      "fullName": "POWERGRID Promotion / Departmental Exam",
+      "icon": "⚡",
+      "badge": "PSU Exam",
+      "accentColor": "#0284c7",
+      "subjects": [
+        {
+          "id": "powergrid-notes",
+          "name": "Technical Standards & Corporate Profile",
+          "code": "PGCIL-STD",
+          "paper": "Departmental / Promotion Exam",
+          "description": "POWERGRID Master Study Note & Technical Standards: Corporate milestones, HVDC/GIS/VSC systems, ESG, CEA clearances & practice questions.",
+          "stats": {
+            "pyqCount": 0,
+            "mcqCount": 1,
+            "mockCount": 1,
+            "notesCount": 1
+          },
+          "categories": {
+            "pyq": [],
+            "mcq": [
+              {
+                "id": "mcq-powergrid-standards",
+                "title": "POWERGRID Technical & Corporate Standards Practice",
+                "subtitle": "Departmental Practice Questions with Detailed Explanations & Citations",
+                "totalQuestions": 6,
+                "durationMinutes": 12,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/powergrid/mcq-powergrid-standards.json"
+              }
+            ],
+            "mock": [
+              {
+                "id": "mock-powergrid-standards",
+                "title": "POWERGRID Departmental Promotion CBT Mock",
+                "subtitle": "Computer Based Test (CBT) Simulator - Time Bound 15 Mins",
+                "totalQuestions": 6,
+                "durationMinutes": 15,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/powergrid/mock-powergrid-standards.json"
+              }
+            ],
+            "notes": [
+              {
+                "id": "notes-powergrid-standards",
+                "title": "POWERGRID Master Study Note & Technical Standards",
+                "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/powergrid/notes-powergrid-standards.json",
+                "readTime": "20 min read"
               }
             ]
           }

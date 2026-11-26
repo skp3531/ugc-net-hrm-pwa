@@ -48,7 +48,7 @@ function walkDir(dir) {
     const stat = fs.statSync(fullPath);
     if (stat && stat.isDirectory()) {
       results = results.concat(walkDir(fullPath));
-    } else if (file.endsWith('.json') && file !== 'catalog.json') {
+    } else if (file.endsWith('.json') && file !== 'catalog.json' && !file.includes('raw')) {
       results.push(fullPath);
     }
   }

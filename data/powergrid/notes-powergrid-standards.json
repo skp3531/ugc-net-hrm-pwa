@@ -1,0 +1,212 @@
+{
+  "id": "notes-powergrid-standards",
+  "title": "POWERGRID Master Study Note & Technical Standards",
+  "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances (CEA Regulations 2010)",
+  "exam": "POWERGRID",
+  "subject": "Technical Standards & Corporate Profile",
+  "author": "Pariksha Prep Editorial Team",
+  "lastUpdated": "2026-11-26",
+  "sections": [
+    {
+      "id": "sec-pg-01",
+      "title": "1. Corporate Profile, Governance & Key Statistics",
+      "badge": "Corporate Profile",
+      "content": "Power Grid Corporation of India Limited (POWERGRID), a Maharatna Public Sector Enterprise under the Ministry of Power, is India's principal transmission utility. It transmits approximately 45-50% of the total power generated in India across its nationwide transmission network.",
+      "tables": [
+        {
+          "caption": "Corporate Milestones & Accreditations",
+          "headers": ["Milestone / Recognition", "Official Date / Year", "Significance"],
+          "rows": [
+            ["Incorporation (as NPTC)", "23 October 1989", "National Power Transmission Corporation incorporated under the Companies Act"],
+            ["Certificate of Commencement", "8 November 1990", "Statutory authorization to commence commercial operations"],
+            ["Renamed as POWERGRID", "23 October 1992", "Adopted the brand identity: Power Grid Corporation of India Limited"],
+            ["Mini Ratna Category-I & CTU", "1998", "Conferred Mini Ratna Category-I status and statutory Central Transmission Utility status"],
+            ["Public Listing (IPO)", "2007", "Listed equity shares on NSE and BSE"],
+            ["Navratna Status", "2008", "Recognized as a premier Navratna central enterprise"],
+            ["Maharatna Status", "23 October 2019", "Conferred Maharatna status on 30th Raising Day; 3rd largest CPSE by gross block"],
+            ["MoU Performance Rating", "1993-94 to Present", "Consistently rated 'Excellent' every single year by Ministry of Power"]
+          ]
+        },
+        {
+          "caption": "Board of Directors & Top Leadership",
+          "headers": ["Name of Dignitary", "Designation / Portfolio"],
+          "rows": [
+            ["Shri Vamsi Rama Mohan Burra", "Chairman & Managing Director (CMD)"],
+            ["Dr. Yatindra Dwivedi", "Director (Personnel)"],
+            ["Shri Naveen Srivastava", "Director (Operations)"],
+            ["Shri Amol Babulal Taori", "Director (Finance)"],
+            ["Shri Akhilesh Pathak", "Director (Projects)"],
+            ["Dr. Saibaba Darbamulla", "Government Nominee Director"],
+            ["Shri Anupam Kumar", "Government Nominee Director"]
+          ]
+        },
+        {
+          "caption": "Key Physical & Operational Statistics (As on 31 October 2026)",
+          "headers": ["Business Vertical", "Operational Metric", "Statistical Achievement"],
+          "rows": [
+            ["Transmission Network", "Transmission Lines", "1,87,893 ckm"],
+            ["Transmission Network", "Total Substations", "294 substations"],
+            ["Transmission Network", "System Availability", "99.61% (Industry benchmark)"],
+            ["Transmission Network", "Transformation Capacity", "6,61,116 MVA"],
+            ["Consultancy Services", "Domestic Clients", "150+ leading utilities & developers"],
+            ["Consultancy Services", "Global Footprint", "25+ countries served across Asia, Africa & Middle East"],
+            ["Consultancy Services", "International Clients", "25+ overseas power utilities"],
+            ["Telecom (POWERTEL)", "Optical Fibre Network", "~1,00,000 km along transmission towers"],
+            ["Telecom (POWERTEL)", "Points of Presence (PoPs)", "3,000+ pan-India POPs"],
+            ["Telecom (POWERTEL)", "Cities Covered", "500 cities"],
+            ["Telecom (POWERTEL)", "Backbone Availability", "> 99.9% uptime"],
+            ["Telecom (POWERTEL)", "Data Centre Infrastructure", "1,000 server racks capacity, 14 MW load capacity"]
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Incorporation: 23 October 1989 (as NPTC); Renamed as POWERGRID on 23 October 1992.",
+        "Maharatna Status: Conferred on 23 October 2019 (30th Raising Day), ranking as the 3rd largest CPSE in India by gross block.",
+        "MoU Record: Consistently rated 'Excellent' by the Ministry of Power uninterrupted since FY 1993-94.",
+        "Grid Scale: Over 1.87 lakh circuit kilometres (ckm), 294 substations, 6.61 lakh MVA capacity, with a stellar 99.61% system availability."
+      ]
+    },
+    {
+      "id": "sec-pg-02",
+      "title": "2. Technological Firsts, HVDC, GIS & VSC Technology",
+      "badge": "Technology & HVDC",
+      "content": "POWERGRID has pioneered cutting-edge ultra-high-voltage (UHV), HVDC, and GIS transmission technologies in India, from Asia's first long-distance HVDC bipole to India's first 1200 kV test station and Voltage Source Converter (VSC) HVDC systems.",
+      "tables": [
+        {
+          "caption": "Chronicle of Technological Firsts & Engineering Milestones (1989 – 2026)",
+          "headers": ["Year", "Pioneering Milestone & Project Details"],
+          "rows": [
+            ["1989", "First Back-to-Back (B2B) HVDC terminal in India commissioned at Vindhyachal."],
+            ["1990", "First long-distance HVDC line in Asia: ±500 kV Rihand–Dadri bipole transmission system."],
+            ["1997", "First 220 kV Gas Insulated Substation (GIS) at Kayamkulam, Kerala (handed over to NTPC in 2007); 1,000 MW Chandrapur HVDC Back-to-Back."],
+            ["2007", "First 400 kV GIS in India at Maharanibagh, Delhi; First 765 kV AIS at Seoni (MP) along with the 765 kV Sipat–Seoni line."],
+            ["2012", "India's first 1,200 kV National Test Station dedicated at Bina, Madhya Pradesh (commercial power flow initiated on 8 May 2016)."],
+            ["2013", "'One Nation, One Grid, One Frequency' realized with the commissioning of the 765 kV Raichur–Solapur single-circuit line, synchronously interconnecting the Southern Grid with the National Grid."],
+            ["2015", "National Transmission Asset Management Centre (NTAMC) inaugurated at Manesar; World's longest multi-terminal ±800 kV HVDC link (Biswanath Chariali–Alipurduar–Agra, ~1,800 km)."],
+            ["2015-16", "First 'Make in India' indigenously manufactured 400 kV GIS commissioned at Betul (MP) and Navsari (Gujarat)."],
+            ["2020", "India's first 400 kV Digital Substation commissioned at Malerkotla, Punjab; First indigenous 400 kV Optical Current Transformer developed jointly with BHEL; 11 Renewable Energy Management Centres (REMCs) completed."],
+            ["2021", "POWERGRID Infrastructure Investment Trust (PGInvIT) launched (₹7,734.99 cr); First VSC-HVDC line commissioned (±320 kV Pugalur–North Thrissur); World's first 420 kV Natural Ester Oil Reactor commissioned at Maithon; 250th remote substation integrated (Khetri)."],
+            ["2023", "Record 6.6 GW power transfer achieved via ±800 kV Raigarh–Pugalur HVDC bipole; CCEA approved 13 GW Ladakh Green Energy Corridor Phase-II ISTS (₹20,773.70 cr with 40% Central Financial Assistance, target FY 2029-30)."],
+            ["2024", "Won first Tariff-Based Competitive Bidding (TBCB) HVDC project; Hon'ble PM dedicated ₹900 cr Rajasthan Renewable Energy Zone projects; Joined Project Monitoring Information System (PMIS, launched Dec 2024)."],
+            ["2025", "Secured first standalone Battery Energy Storage System (BESS, 150 MW / 300 MWh); World's largest 765/400/220 kV Digital Substation; 85 MW pilot solar PV commissioned; 50% internal RE electricity goal achieved."],
+            ["2026", "Commissioned Asia's first 315 MVA 400/220 kV synthetic ester oil power transformer; ±800 kV Barmer-II–South Kalamb HVDC system; Acquired Kakinada I Transmission Ltd for Green Hydrogen evacuation; Kurnool/Ananthpuram REZ transmission awarded."]
+          ]
+        },
+        {
+          "caption": "Technological Comparison: VSC-HVDC vs Conventional LCC-HVDC",
+          "headers": ["Technical Parameter", "Voltage Source Converter (VSC-HVDC)", "Line-Commutated Converter (LCC-HVDC)"],
+          "rows": [
+            ["Semiconductor Device", "IGBT (Insulated Gate Bipolar Transistor) - fully turn-on & turn-off controllable", "Thyristor - turn-on controllable only, relies on external circuit for turn-off"],
+            ["Commutation Mechanism", "Self-commutated (operates independently of AC system voltage)", "Line-commutated (requires healthy AC line voltage for commutation)"],
+            ["Reactive Power Handling", "Dynamic & independent control; can supply or absorb VARs without capacitor banks", "Consumes large amounts of reactive power (40-50% of active power rating)"],
+            ["AC Network Strength", "Can connect to extremely weak or passive (black-out) AC networks", "Requires strong AC systems (high Short Circuit Ratio / SCR > 2.5)"],
+            ["Commutation Failure", "Immune to classical commutation failure during AC grid disturbances", "Highly susceptible to commutation failure during nearby AC faults"],
+            ["Power Flow Reversal", "Reverses direction of DC current without altering DC voltage polarity (ideal for XLPE cables)", "Must reverse DC voltage polarity to reverse power direction"],
+            ["Harmonic Filtration & Footprint", "Higher switching frequencies result in minimal harmonics; footprint reduced by 50-70%", "Requires bulky harmonic AC and DC filter yards and large capacitor banks"],
+            ["Black-Start Capability", "Inherent black-start capability to energize collapsed AC grids", "No black-start capability without local synchronous generation"]
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Why VSC-HVDC for Kerala (Pugalur–Thrissur): Compact converter footprint (severe land scarcity in Kerala), seamless underground XLPE cable routing, black-start support, and independent voltage/VAR support for the deficit Southern network.",
+        "National Grid Synchronisation: 765 kV Raichur–Solapur line in 2013 unified the Indian Grid into 'One Nation, One Grid, One Frequency'.",
+        "Multi-Terminal UHVDC: Biswanath Chariali–Alipurduar–Agra is the world's longest multi-terminal ±800 kV HVDC transmission system (~1,800 km).",
+        "Green Dielectrics: Pioneered 420 kV Natural Ester Oil Reactor at Maithon (2021) and Asia's first 315 MVA Synthetic Ester Oil Transformer (2026)."
+      ]
+    },
+    {
+      "id": "sec-pg-03",
+      "title": "3. Financials, ESG Roadmap, Management Systems & Awards",
+      "badge": "Finance & ESG",
+      "content": "POWERGRID maintains an exceptionally robust balance sheet and is leading the public sector in Environmental, Social, and Governance (ESG) performance, transitioning to clean operations under the Six Capitals Integrated Reporting framework.",
+      "tables": [
+        {
+          "caption": "Financial Performance Overview (FY 2025-26 & Q2 FY 2026-27)",
+          "headers": ["Financial Indicator", "Period / Scope", "Amount / Value"],
+          "rows": [
+            ["Gross Total Revenue", "FY 2025-26 Full Year", "₹46,732.87 Crore"],
+            ["EBITDA", "FY 2025-26 Full Year", "₹39,677 Crore"],
+            ["Capital Expenditure (Capex)", "FY 2025-26 Full Year", "₹39,967 Crore"],
+            ["Earnings Per Share (EPS)", "FY 2025-26 Full Year", "₹17.13 per share"],
+            ["Total Dividend Paid", "FY 2025-26 Full Year", "₹8,371 Crore"],
+            ["Standalone Profit After Tax (PAT)", "Q2 FY 2026-27", "₹3,819 Crore"],
+            ["Standalone Total Income", "Q2 FY 2026-27", "₹11,900 Crore"],
+            ["Consolidated Profit After Tax (PAT)", "Q2 FY 2026-27", "₹3,866 Crore"],
+            ["Consolidated Total Income", "Q2 FY 2026-27", "₹12,055 Crore"]
+          ]
+        },
+        {
+          "caption": "Sustainability & ESG Milestones Roadmap",
+          "headers": ["ESG Commitment", "Target Timeline", "Current Achievement Status"],
+          "rows": [
+            ["50% Internal Electricity from RE", "December 2025", "Achieved by Dec 2025 (via rooftop solar, RE parks & captive procurement)"],
+            ["Zero Waste to Landfill", "2030", ">90% waste diverted from landfills via recycling and systematic reuse"],
+            ["Net Water Positive", "2030", ">50% water withdrawal replenished through rainwater harvesting & treatment"],
+            ["Net Zero Greenhouse Emissions", "2047", "~20% YoY reduction in emissions intensity; aligned with India's centenary"]
+          ]
+        },
+        {
+          "caption": "Integrated Management System (IMS) & International Certifications",
+          "headers": ["Standard / Specification", "Domain / Certification Scope", "Significance"],
+          "rows": [
+            ["PAS 99:2012", "Integrated Management System (IMS)", "Certified by British Standards Institution (BSI) for integrated governance"],
+            ["ISO 9001:2015", "Quality Management System (QMS)", "Process excellence in engineering, procurement, and asset management"],
+            ["ISO 14001:2015", "Environmental Management System (EMS)", "Environmental stewardship, biodiversity protection, and green corridors"],
+            ["ISO 45001:2018", "Occupational Health & Safety (OH&S)", "Workplace safety standards during transmission line and substation construction"],
+            ["ISO/IEC 27001:2022", "Information Security Management System (ISMS)", "Cybersecurity posture across corporate IT, NTAMC, and SCADA infrastructure"],
+            ["ISO 50001:2018", "Energy Management System (EnMS)", "Energy efficiency optimization at substations and regional offices"],
+            ["ISO 55001:2014", "Asset Management System (AMS)", "Lifecycle management of high-voltage transmission assets and equipment"],
+            ["ISO 22301", "Business Continuity Management System (BCMS)", "Disaster resilience and uninterrupted grid operation during emergencies"],
+            ["ISO 37001:2016", "Anti-Bribery Management System (ABMS)", "Zero tolerance for corrupt practices and robust procurement governance"],
+            ["IEC 61850", "Substation Automation & Communication", "Global standard for digital substation communications and interoperability"]
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Six Capitals Framework: Reports value creation under Financial, Manufactured, Intellectual, Human, Social & Relationship, and Natural Capitals.",
+        "Target Years: Net Water Positive by 2030, Zero Waste to Landfill by 2030, and Net Zero Emissions by 2047.",
+        "Asset Management Benchmark: ISO 55001:2014 ensures world-class maintenance protocols for high-voltage assets.",
+        "Key Accolades: PMIS Recognition of Partner Company Award ('Innovation in Exit Pathways'), S&P Global Energy Awards 2026 Finalist, TERI-UNDP 5th Water Sustainability Award, and IAM Global Asset Management McKeown Award."
+      ]
+    },
+    {
+      "id": "sec-pg-04",
+      "title": "4. Transmission Line Clearances (CEA Regulations, 2010)",
+      "badge": "Clearances & Safety",
+      "content": "Statutory minimum safety clearances for overhead transmission lines are governed by the Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010. Strict adherence is mandatory to prevent electrical flashovers, ensure public safety, and maintain grid reliability.",
+      "tables": [
+        {
+          "caption": "Statutory Transmission Line Clearances & Right of Way (CEA Regulations, 2010)",
+          "headers": ["Voltage Level", "RoW Width (m)", "Ground Clearance (m)", "Midspan Clearance (m)", "Building Clearance (Vert / Horiz mm)", "Highway Clearance (m)", "River Clearance (Nav / Non-Nav mm)"],
+          "rows": [
+            ["66 kV", "18 m", "6.10 m", "—", "4,000 mm / 2,300 mm", "—", "—"],
+            ["132 kV", "27 m", "6.10 m", "—", "4,600 mm / 2,900 mm", "—", "—"],
+            ["220 kV", "35 m", "7.015 m", "8.5 m", "5,500 mm / 3,800 mm", "12.52 m", "—"],
+            ["±320 kV HVDC", "44 m", "8.5 m", "8.5 m", "—", "—", "—"],
+            ["400 kV", "52 m (S/C)\n46 m (D/C)", "8.84 m\n(Tree: 5.5 m)", "9.0 m", "7,300 mm / 5,600 mm", "14.0 m", "21,900 mm (Navigable)\n6,400 mm (Non-Navigable)"],
+            ["±500 kV HVDC", "52 m", "12.5 m\n(Tree: 7.4 m)", "9.0 m", "9,100 mm / 7,400 mm", "17.25 m", "24,030 mm (Navigable)\n6,750 mm (Non-Navigable)"],
+            ["765 kV", "64 m (S/C Delta)\n85 m (S/C Horiz)\n67 m (D/C)", "18.0 m\n(Tree: 9.0 m)", "9.0 m", "10,600 mm / 8,900 mm", "18.8 m", "25,550 mm (Navigable)\n9,400 mm (Non-Navigable)"],
+            ["±800 kV HVDC", "69 m", "18.0 m", "12.0 m (Pole)\n6.1 m (DMR)", "12,400 mm / 10,700 mm", "22.75 m", "27,700 mm (Navigable)\n11,000 mm (Non-Navigable)"],
+            ["1,200 kV AC", "89 m (S/C)", "24.0 m", "18.0 m", "14,500 mm / 12,800 mm", "30.0 m", "29,900 mm (Navigable)\n11,000 mm (Non-Navigable)"]
+          ]
+        },
+        {
+          "caption": "Railway Crossing Overhead Clearances (Overhead Equipment / OHE)",
+          "headers": ["Voltage Level", "Normal OHE Minimum Height (m)", "High Rise OHE Minimum Height (m)", "Minimum Clearance between Traction & Crossing Conductors (m)"],
+          "rows": [
+            ["Above 132 kV & up to 220 kV", "—", "18.46 m", "4.58 m"],
+            ["Above 220 kV & up to 400 kV", "18.26 m", "20.26 m", "5.49 m"],
+            ["Above 400 kV & up to 500 kV", "19.16 m", "21.16 m", "7.94 m"],
+            ["Above 500 kV & up to 800 kV", "21.86 m", "23.86 m", "7.94 m"]
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "400 kV RoW: 52 m for Single Circuit (S/C) and 46 m for Double Circuit (D/C); Ground clearance = 8.84 m.",
+        "765 kV RoW: 64 m for S/C Delta configuration, 85 m for S/C Horizontal configuration, and 67 m for D/C; Ground clearance = 18.0 m.",
+        "1200 kV RoW: 89 m for Single Circuit; Ground clearance = 24.0 m; Mid-span clearance = 18.0 m.",
+        "Railway High-Rise OHE Clearances: 20.26 m for 400 kV crossing; 23.86 m for up to 800 kV crossings."
+      ]
+    }
+  ]
+}

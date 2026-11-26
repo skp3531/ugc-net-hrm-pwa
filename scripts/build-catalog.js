@@ -94,14 +94,19 @@ for (const filePath of jsonFiles) {
     if (!exam) {
       exam = {
         id: examId,
-        name: examId.toUpperCase().replace('-', ' '),
-        fullName: `${examId.toUpperCase()} Competitive Examination`,
-        icon: '📚',
-        badge: 'CBT Exam',
-        accentColor: '#4f46e5',
+        name: examId === 'gate' ? 'Electrical Prep' : examId.toUpperCase().replace('-', ' '),
+        fullName: examId === 'gate' ? 'Electrical Engineering Preparation (GATE / ESE / PSUs)' : `${examId.toUpperCase()} Competitive Examination`,
+        icon: examId === 'gate' ? '⚡' : '📚',
+        badge: examId === 'gate' ? 'Electrical Prep' : 'CBT Exam',
+        accentColor: examId === 'gate' ? '#e11d48' : '#4f46e5',
         subjects: []
       };
       catalog.exams.push(exam);
+    } else if (examId === 'gate') {
+      exam.name = 'Electrical Prep';
+      exam.fullName = 'Electrical Engineering Preparation (GATE / ESE / PSUs)';
+      exam.badge = 'Electrical Prep';
+      exam.icon = '⚡';
     }
 
     // Ensure Subject exists

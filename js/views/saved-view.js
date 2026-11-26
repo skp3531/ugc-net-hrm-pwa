@@ -7,7 +7,7 @@
  */
 
 import { state, MISTAKE_STATUS } from '../state.js';
-import { renderQuestionCard } from '../utils/renderer.js';
+import { renderQuestionCard, triggerMathTypeset } from '../utils/renderer.js';
 import { escapeHtml, formatDateShort, debounce } from '../utils/helpers.js';
 
 export function renderSavedView(container, router, params = {}) {
@@ -57,6 +57,7 @@ export function renderSavedView(container, router, params = {}) {
     `;
 
     attachEventHandlers();
+    triggerMathTypeset(container);
   }
 
   function getStatusBadge(status) {

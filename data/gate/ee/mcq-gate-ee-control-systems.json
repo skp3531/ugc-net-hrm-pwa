@@ -1,0 +1,144 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-control-systems",
+  "title": "GATE EE: Control Systems Practice",
+  "subtitle": "Bode Plots, Time Response, State Space Controllability & Observability",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 4,
+  "durationMinutes": 15,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q13",
+      "num": 13,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Control Systems",
+      "topic": "Time Response - First-Order System Rise Time",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Control Systems",
+        "Control Systems",
+        "Time Response",
+        "Rise Time",
+        "Step Response"
+      ],
+      "text": "The Laplace transform of the step response of a system is given by\n$$Y(s) = \\frac{100}{s(s+100)}$$\nThe rise time is defined as the time taken for the response to go from $0.1$ to $0.9$ of its final value. The settling time is defined as the time taken for the response to reach $0.98$ of its final value.\nFor this system, the rise time ($T_r$), settling time ($T_s$), and time constant ($T_c$), all expressed in seconds, are",
+      "question_images": [],
+      "options": {
+        "A": "$T_r = 0.022$, $T_s = 0.04$, $T_c = 0.01$",
+        "B": "$T_r = 0.22$, $T_s = 0.404$, $T_c = 0.01$",
+        "C": "$T_r = 2.2$, $T_s = 4.04$, $T_c = 1.01$",
+        "D": "$T_r = 22$, $T_s = 40.4$, $T_c = 10.1$"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "$$Y(s) = \\frac{100}{s(s+100)} = \\frac{1}{s} - \\frac{1}{s+100}$$\n$$y(t) = 1 - e^{-100t}$$\nTime constant:\n$$T_c = \\frac{1}{100} = 0.01\\text{ sec}$$\nRise time ($0.1$ to $0.9$):\n$$T_r = \\frac{\\ln(9)}{100} = \\frac{2.197}{100} \\approx 0.022\\text{ sec}$$\nSettling time ($98\\%$):\n$$T_s = \\frac{\\ln(50)}{100} = \\frac{3.912}{100} \\approx 0.04\\text{ sec}$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q29",
+      "num": 29,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Control Systems",
+      "topic": "Frequency Response - Asymptotic Bode Magnitude Plot",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Control Systems",
+        "Control Systems",
+        "Bode Plot",
+        "Frequency Response",
+        "Transfer Function"
+      ],
+      "text": "The asymptotic Bode magnitude plot of a system is shown.\nWhich one of the following options best represents the transfer function of the system?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{\\frac{s}{\\omega_0}}$",
+        "B": "$G(s) = \\frac{\\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}$",
+        "C": "$G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{1 - \\frac{s}{\\omega_0}}$",
+        "D": "$G(s) = \\frac{1 - \\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}$"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "The plot has a slope of $-20\\text{ dB/decade}$ for $\\omega < \\omega_0$ (indicating a pole at origin) and $0\\text{ dB}$ for $\\omega \\ge \\omega_0$ (indicating a corner zero at $\\omega = \\omega_0$), giving $G(s) = \\frac{1 + s/\\omega_0}{s/\\omega_0}$.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q52",
+      "num": 52,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Control Systems",
+      "topic": "State Space Analysis - Observability & Controllability",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Control Systems",
+        "Control Systems",
+        "State Space",
+        "Observability",
+        "Controllability Matrix"
+      ],
+      "text": "A system is characterized by the following state equation and output equation ($u$: input, $x$: state vector, $y$: output)\n$$\\dot{x} = \\begin{bmatrix} a & b \\\\ -a & 0 \\end{bmatrix} x + \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix} u, \\quad y = \\begin{bmatrix} 1 & 2 \\end{bmatrix} x$$\nWhat are the values of $a$ and $b$ for which the poles of the transfer function are at $-2 + j3$ and $-2 - j3$?",
+      "question_images": [],
+      "options": {
+        "A": "$a = 4,\\ b = 3.25$",
+        "B": "$a = -4,\\ b = 3.25$",
+        "C": "$a = 4,\\ b = -3.25$",
+        "D": "$a = -4,\\ b = -3.25$"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$q(s) = |sI - A| = 0$$\n$$q(s) = s^2 - as + ab = 0$$\nFrom the given poles $-2 \\pm j3$:\n$$q(s) = s^2 + 4s + 13 = 0$$\nComparing coefficients:\n$$a = -4, \\quad b = \\frac{13}{-4} = -3.25$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q53",
+      "num": 53,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Control Systems",
+      "topic": "State Space Analysis - Transfer Function Derivation",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Control Systems",
+        "Control Systems",
+        "State Space",
+        "Transfer Function",
+        "Matrix Inversion"
+      ],
+      "text": "A system is represented in state-space form as follows: ($u$: input, $x$: state vector, $y$: output)\n$$\\dot{x} = \\begin{bmatrix} 1 & 2 \\\\ -3 & 0 \\end{bmatrix} x + \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix} u, \\quad y = \\begin{bmatrix} 1 & 2 \\end{bmatrix} x$$\nConsider the new state vector $z = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix} x$.\nWhat is the state-space representation of the system in terms of the new state vector $z$?",
+      "question_images": [],
+      "options": {
+        "A": "$\\dot{z} = \\begin{bmatrix} -1 & 4 \\\\ -1 & -2 \\end{bmatrix} z + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix} u,\\ y = \\begin{bmatrix} 2 & 3 \\end{bmatrix} z$",
+        "B": "$\\dot{z} = \\begin{bmatrix} 2 & 3 \\\\ 0 & 3 \\end{bmatrix} z + \\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix} u,\\ y = \\begin{bmatrix} 2 & 3 \\end{bmatrix} z$",
+        "C": "$\\dot{z} = \\begin{bmatrix} 4 & 9 \\\\ -2 & -3 \\end{bmatrix} z + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix} u,\\ y = \\begin{bmatrix} 2 & 3 \\end{bmatrix} z$",
+        "D": "$\\dot{z} = \\begin{bmatrix} 2 & 1 \\\\ -4 & 1 \\end{bmatrix} z + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix} u,\\ y = \\begin{bmatrix} 4 & -1 \\end{bmatrix} z$"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "New state: $z = Tx = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix} x \\Rightarrow T^{-1} = \\begin{bmatrix} 0 & -1 \\\\ 1 & 2 \\end{bmatrix}$.\n$$A' = TAT^{-1} = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix} \\begin{bmatrix} 2 & 3 \\\\ 0 & 3 \\end{bmatrix} = \\begin{bmatrix} 4 & 9 \\\\ -2 & -3 \\end{bmatrix}$$\n$$B' = TB = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}$$\n$$C' = CT^{-1} = \\begin{bmatrix} 1 & 2 \\end{bmatrix} \\begin{bmatrix} 0 & -1 \\\\ 1 & 2 \\end{bmatrix} = \\begin{bmatrix} 2 & 3 \\end{bmatrix}$$\n$$\\dot{z} = \\begin{bmatrix} 4 & 9 \\\\ -2 & -3 \\end{bmatrix} z + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix} u, \\quad y = \\begin{bmatrix} 2 & 3 \\end{bmatrix} z$$",
+      "solution_images": []
+    }
+  ]
+}

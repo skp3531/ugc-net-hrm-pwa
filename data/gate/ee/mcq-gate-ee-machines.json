@@ -1,0 +1,218 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-machines",
+  "title": "GATE EE: Electrical Machines Subject Practice",
+  "subtitle": "Transformers, Induction & Synchronous Machines with Detailed Solutions",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 6,
+  "durationMinutes": 18,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q17",
+      "num": 17,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Transformers - Autotransformer Rating & kVA",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Transformers",
+        "Autotransformer",
+        "Power Rating"
+      ],
+      "text": "A $15\\text{ kVA}$, $1100\\text{ V}/220\\text{ V}$, single-phase two-winding transformer is configured as a $1.32\\text{ kV}/1.1\\text{ kV}$ autotransformer. What will be the rating of the autotransformer?",
+      "question_images": [],
+      "options": {
+        "A": "$60\\text{ kVA}$",
+        "B": "$75\\text{ kVA}$",
+        "C": "$90\\text{ kVA}$",
+        "D": "$100\\text{ kVA}$"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "KVA Rating: $V_1 I_1$\n$$1320 \\times 68.182 = 90\\text{ kVA}$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q21",
+      "num": 21,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Induction Machines - Double Squirrel-Cage Rotor",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Induction Machines",
+        "Squirrel Cage",
+        "Rotor Design"
+      ],
+      "text": "Which one of the following options is correct regarding the typical double-squirrel-cage structure used in induction motors?",
+      "question_images": [],
+      "options": {
+        "A": "At starting, a larger portion of the rotor current flows in the outer cage",
+        "B": "At starting, a larger portion of the rotor current flows in the inner cage",
+        "C": "At rated speed, most of the rotor current flows in the outer cage",
+        "D": "The purpose of the double-squirrel-cage structure is to lower the effective rotor resistance at starting"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "At starting, rotor frequency is high, so the inner cage (deep bars) has high leakage reactance. Therefore, a larger portion of the rotor current flows in the outer cage (high resistance, low reactance).",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q31",
+      "num": 31,
+      "type": "msq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Transformers - Frequency Scaling & Core Losses",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Transformers",
+        "Core Losses",
+        "Hysteresis & Eddy Current"
+      ],
+      "text": "A $220\\text{ V}/12\\text{ V}$ single-phase transformer is designed for use in India and rated $100\\text{ VA}$ at $50\\text{ Hz}$. Later, this unit is shipped to the USA where it is used as a $110\\text{ V}/6\\text{ V}$ transformer at $60\\text{ Hz}$. Which of the following statements is/are correct?",
+      "question_images": [],
+      "options": {
+        "A": "No-load current drawn would be smaller for operation in the USA compared to that in India",
+        "B": "For the same load current, the losses would be higher in the USA compared to that in India",
+        "C": "The peak magnetic flux density in the core would be higher while operating in the USA compared to that in India",
+        "D": "The eddy current losses in the core would be approximately 44% higher while operating in the USA compared to that in India"
+      },
+      "option_images": {},
+      "answer": [
+        "A"
+      ],
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.0,
+      "explanation": "$$I_0 = I_c + I_m$$\n$$I_c \\propto \\text{Iron loss}$$\n$$I_m \\propto B_m \\propto \\frac{V\\downarrow}{f\\uparrow} \\Rightarrow B_m \\downarrow$$\nAs iron loss reduces, $I_c \\downarrow$.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q38",
+      "num": 38,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Transformers - 3-Phase Bank Vector Groups",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Transformers",
+        "Three-Phase",
+        "Vector Groups"
+      ],
+      "text": "Three single-phase $11\\text{ kV}/3.3\\text{ kV}$ transformers are connected to form a three-phase transformer bank with connections as shown.\nConsidering ABC phase sequence, the vector group of the transformer is:",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "Dd0",
+        "B": "Dd4",
+        "C": "Dd6",
+        "D": "Dd10"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "From the phasor diagram and clock representation of the HV and LV delta connections, the LV phase leads the HV phase by $+60^\\circ$ (10 o'clock position), so the vector group is $Dd10$.",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q41",
+      "num": 41,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Transformers - Complex Transformation Ratio & Phase Shift",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Transformers",
+        "Phase Angle",
+        "Complex Turns Ratio"
+      ],
+      "text": "A three-phase two-winding transformer has a voltage transformation ratio $\\frac{V_P}{V_S} = 0.866 + j0.5$, where $V_P$ is the primary side voltage in p.u., and $V_S$ is the secondary side voltage in p.u. $I_P$ and $I_S$ represent the currents injected into the primary and secondary sides of the transformer, respectively. The admittance corresponding to the leakage impedance of the transformer referred to the secondary is $y_t$ p.u. Neglect the magnetizing branch.\nThe $Y$ bus representation of this transformation is",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} \\frac{y_t}{0.866+j0.5} & \\frac{y_t}{0.866+j0.5} \\\\ -\\frac{y_t}{0.866+j0.5} & \\frac{y_t}{0.866+j0.5} \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+        "B": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -y_t \\\\ -y_t & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+        "C": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -\\frac{y_t}{0.866+j0.5} \\\\ -\\frac{y_t}{0.866+j0.5} & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+        "D": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -\\frac{y_t}{0.866-j0.5} \\\\ -\\frac{y_t}{0.866+j0.5} & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$I_S = \\left(V_S - \\frac{V_P}{a}\\right)y = -\\frac{y}{a}V_P + y V_S$$\n$$\\frac{V_P}{V_S} = \\left(\\frac{-I_S}{I_P}\\right)^* = a \\Rightarrow \\frac{-I_S}{I_P} = a^*$$\n$$I_P = \\frac{-I_S}{a^*} = \\frac{-1}{a^*}\\left(V_S - \\frac{V_P}{a}\\right)y = \\frac{y}{|a|^2}V_P - \\frac{y}{a^*}V_S = y V_P - \\frac{y}{a^*} V_S \\quad (\\because |a|=1)$$\n$$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y & -\\frac{y}{a^*} \\\\ -\\frac{y}{a} & y \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q59",
+      "num": 59,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electrical Machines",
+      "topic": "Induction Machines - Rotor Copper Loss & Slip",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electrical Machines",
+        "Electrical Machines",
+        "Induction Machines",
+        "Slip",
+        "Rotor Copper Loss"
+      ],
+      "text": "A balanced three-phase supply is given to a $30\\text{ kW}$, 4-pole, $400\\text{ V}$, $50\\text{ Hz}$, wound rotor induction motor with Y-connected stator and rotor windings. The motor is driving a constant torque load. With shorted slip rings, the machine runs at $1476\\text{ rpm}$.\nWhen an external non-inductive resistance of $0.27\\ \\Omega$ per phase is connected in series in the rotor circuit, the steady-state speed drops to $1404\\text{ rpm}$.\nNeglecting rotational losses, the actual per phase rotor winding resistance is ______ $\\Omega$. (Round off to two decimal places)",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "0.09",
+      "nat_data": {
+        "display": "0.09",
+        "val": 0.09,
+        "min": 0.09,
+        "max": 0.09
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "$$P = 4, \\quad f = 50, \\quad N_s = \\frac{120f}{P} = \\frac{120 \\times 50}{4} = 1500\\text{ rpm}$$\n$$S_1 = \\frac{N_s - N_1}{N_s} = \\frac{1500 - 1476}{1500} = 0.016$$\n$$S_2 = \\frac{N_s - N_2}{N_s} = \\frac{1500 - 1404}{1500} = 0.064$$\nGiven constant torque ($T \\propto \\frac{S}{R_2} \\Rightarrow S \\propto R_2$):\n$$\\frac{S_2}{S_1} = \\frac{R_2 + R_{\\text{ext}}}{R_2} \\Rightarrow \\frac{0.064}{0.016} = \\frac{R_2 + 0.27}{R_2}$$\n$$\\therefore R_2 = 0.09\\ \\Omega/\\text{ph}$$",
+      "solution_images": []
+    }
+  ]
+}

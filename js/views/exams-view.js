@@ -105,8 +105,10 @@ export async function renderExamsView(container, router, params = {}) {
   container.querySelectorAll('.exam-select-pill').forEach(pill => {
     pill.addEventListener('click', () => {
       const eId = pill.getAttribute('data-exam-id');
-      state.setActiveSubject(eId, currentSubject?.id);
-      renderExamsView(container, router, { examId: eId, tab: activeTab });
+      const targetExam = exams.find(e => e.id === eId);
+      const targetSub = targetExam?.subjects?.[0]?.id || '';
+      state.setActiveSubject(eId, targetSub);
+      renderExamsView(container, router, { examId: eId, subjectId: targetSub, tab: activeTab });
     });
   });
 

@@ -4,7 +4,7 @@
  */
 
 import { dataLoader } from '../data-loader.js';
-import { renderQuestionCard } from '../utils/renderer.js';
+import { renderQuestionCard, triggerMathTypeset } from '../utils/renderer.js';
 import { escapeHtml } from '../utils/helpers.js';
 
 export async function renderSearchView(container, router, params = {}) {
@@ -108,6 +108,7 @@ export async function renderSearchView(container, router, params = {}) {
     `;
 
     attachEventHandlers();
+    triggerMathTypeset(container);
   }
 
   function attachEventHandlers() {

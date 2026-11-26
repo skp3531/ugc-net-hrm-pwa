@@ -4,6 +4,7 @@
  */
 
 import { state } from './state.js';
+import { dataLoader } from './data-loader.js';
 import { pwaManager } from './utils/pwa.js';
 import { renderHomeView } from './views/home-view.js';
 import { renderExamsView } from './views/exams-view.js';
@@ -53,9 +54,12 @@ class AppRouter {
     }
 
     // 7. Subscribe to state updates (e.g. badge counters)
-    state.subscribe((event) => {
+    state.subscribe((event, data) => {
       if (['mistakes_updated', 'bookmarks_updated'].includes(event)) {
         this.updateNavBadges();
+      }
+      if (event === 'exam_changed' && data?.examId) {
+        this.updateTopBarExamBadge(data.examId);
       }
     });
     this.updateNavBadges();
@@ -74,6 +78,41 @@ class AppRouter {
     document.getElementById('btn-top-search')?.addEventListener('click', () => {
       this.navigate('search');
     });
+
+    // Top Bar Exam Switcher Dropdown
+    const examSelect = document.getElementById('top-exam-select');
+    if (examSelect) {
+      examSelect.value = state.settings.activeExam || 'gate';
+      examSelect.addEventListener('change', async (e) => {
+        const examId = e.target.value;
+        const catalog = await dataLoader.loadCatalog();
+        const selectedExam = catalog.exams.find(ex => ex.id === examId);
+        const subId = selectedExam?.subjects?.[0]?.id || '';
+        state.setActiveSubject(examId, subId);
+        this.updateTopBarExamBadge(examId);
+        this.handleHashChange();
+      });
+    }
+
+    // Top Bar Brand Click navigates Home
+    document.getElementById('top-bar-brand')?.addEventListener('click', () => {
+      this.navigate('home');
+    });
+
+    this.updateTopBarExamBadge(state.settings.activeExam || 'gate');
+  }
+
+  updateTopBarExamBadge(examId) {
+    const badge = document.getElementById('top-bar-exam-badge');
+    const examSelect = document.getElementById('top-exam-select');
+    if (badge) {
+      if (examId === 'gate') badge.textContent = 'Electrical Prep';
+      else if (examId === 'powergrid') badge.textContent = 'POWERGRID';
+      else badge.textContent = 'UGC NET 55';
+    }
+    if (examSelect && examSelect.value !== examId) {
+      examSelect.value = examId;
+    }
   }
 
   updateThemeIcon() {

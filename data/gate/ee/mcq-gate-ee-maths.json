@@ -1,0 +1,378 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-maths",
+  "title": "GATE EE: Engineering Mathematics Practice",
+  "subtitle": "Linear Algebra, Calculus, Differential Equations, Complex Variables & Probability",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 11,
+  "durationMinutes": 33,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q14",
+      "num": 14,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations - Cauchy-Euler Equations",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Differential Equations",
+        "Cauchy-Euler",
+        "ODE"
+      ],
+      "text": "Consider the following differential equation:\n$$t^2 \\frac{d^2 y}{dt^2} + 7t \\frac{dy}{dt} + 8ty = 10\\sin(t)$$\nWhich one of the following options is correct?",
+      "question_images": [],
+      "options": {
+        "A": "It is a linear differential equation",
+        "B": "It is a nonlinear differential equation",
+        "C": "It is a time-invariant differential equation",
+        "D": "It is a second-order partial differential equation"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "$$t^2 y''(t) + 7t \\cdot y'(t) + y(t) = \\sin t$$\n$\\rightarrow$ System is linear because it is following superposition law.\n$\\rightarrow$ System is time-variant because coefficient is function of time.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q30",
+      "num": 30,
+      "type": "msq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra - Matrix Eigenvalues & Eigenvectors",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Linear Algebra",
+        "Eigenvalues",
+        "Eigenvectors"
+      ],
+      "text": "Two $n \\times n$ matrices $A$ and $B$ have a common eigenvalue $2$, and the same corresponding nonzero eigenvector. Which of the following options is/are correct?\n(Note: $I$ is the $n \\times n$ identity matrix.)",
+      "question_images": [],
+      "options": {
+        "A": "$\\text{Determinant}(A - 2I) = 0$",
+        "B": "$\\text{Determinant}(B - 2I) = 0$",
+        "C": "$\\text{Determinant}(A + B - 2I) = 0$",
+        "D": "$\\text{Determinant}(A + B - 4I) = 0$"
+      },
+      "option_images": {},
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.0,
+      "explanation": "Given, $\\lambda_A = 2$, $\\lambda_B = 2$.\nThen $|A - 2I| = 0$ by characteristic equation, and $|B - 2I| = 0$ by characteristic equation.\n$$\\lambda \\text{ of } (A + B - 4I) = \\lambda_A + \\lambda_B - 4 = 2 + 2 - 4 = 0$$\n$$\\Rightarrow |A + B - 4I| = 0$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q32",
+      "num": 32,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Vector Calculus - Gauss Divergence Theorem",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Vector Calculus",
+        "Surface Integral",
+        "Divergence Theorem"
+      ],
+      "text": "Given that $\\vec{F}(x, y, z) = \\sin(y)\\hat{x} + \\cos(x)\\hat{y} + 5\\hat{z}$, the integral $\\iint_S \\vec{F}(x, y, z) \\cdot \\vec{ds}$ over the unit sphere $S$ centered at the origin evaluates to ______. (Round off to one decimal place)",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "0",
+      "nat_data": {
+        "display": "0",
+        "val": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "marks": 1,
+      "negativeMarks": 0.0,
+      "explanation": "$$\\oiint_{S: x^2 + y^2 + z^2 = 1} \\vec{F} \\cdot \\vec{dA} = \\iiint_V (\\vec{\\nabla} \\cdot \\vec{F})\\, dV \\quad (\\text{by div theorem})$$\n$$= \\iiint_V \\left(\\frac{\\partial}{\\partial x}(\\sin y) + \\frac{\\partial}{\\partial y}(\\cos x) + \\frac{\\partial}{\\partial z}(5)\\right) dV = 0.0$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q35",
+      "num": 35,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra - Skew-Symmetric Matrices",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Linear Algebra",
+        "Skew-Symmetric",
+        "Quadratic Forms"
+      ],
+      "text": "$A$ is an $m \\times m$ skew-symmetric matrix with real-valued entries, and $x$ is an $m$-dimensional column vector with real-valued entries such that $x^T x = 1$. The quantity $x^T A x$ evaluates to ______. (Answer in integer)",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "0",
+      "nat_data": {
+        "display": "0",
+        "val": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "marks": 1,
+      "negativeMarks": 0.0,
+      "explanation": "$$A^T = -A$$\n$$A = \\begin{bmatrix} 0 & -a & -b \\\\ a & 0 & -c \\\\ b & c & 0 \\end{bmatrix}$$\n$$X^T A X = \\begin{bmatrix} x_1 & x_2 & x_3 \\end{bmatrix} \\begin{bmatrix} 0 & -a & -b \\\\ a & 0 & -c \\\\ b & c & 0 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = 0$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q49",
+      "num": 49,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra - Linear Independence & Span",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Linear Algebra",
+        "Linear Independence",
+        "Vector Spaces"
+      ],
+      "text": "Which one of the following statements is ALWAYS correct about a collection of $p$ column vectors, each having $n$ real-valued entries?",
+      "question_images": [],
+      "options": {
+        "A": "If $p > n$, then the column vectors must be linearly dependent",
+        "B": "If $p > n$, then the column vectors must be linearly independent",
+        "C": "If $p = n$, then the column vectors must be orthogonal",
+        "D": "If $p < n$, then the column vectors must be linearly independent"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$A = [a_{ij}]_{n \\times p}$$\nIf $p > n$, then the number of columns is more than the dimension.\n$\\therefore$ Some column vectors must be linearly dependent.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q50",
+      "num": 50,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations - Second-Order Homogeneous ODE",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Differential Equations",
+        "Initial Value Problem",
+        "ODE"
+      ],
+      "text": "Consider the second-order differential equation\n$$\\frac{d^2 y}{dx^2} + \\frac{dy}{dx} + y = 0$$\nwith initial conditions $y(0) = 1,\\ \\left.\\frac{dy}{dx}\\right|_{x=0} = 1$.\nThe solution is given by",
+      "question_images": [],
+      "options": {
+        "A": "$y(x) = \\exp\\left(-\\frac{x}{2}\\right)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+        "B": "$y(x) = \\exp\\left(-\\frac{x}{2}\\right)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+        "C": "$y(x) = \\exp\\left(-\\frac{x}{2}\\right)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+        "D": "$y(x) = \\exp\\left(-\\frac{x}{2}\\right)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$y'' + y' + y = 0, \\quad y(0) = 1, \\quad y'(0) = 1$$\n$$\\Rightarrow y = Y_{CF}$$\nCharacteristic equation: $f(m) = m^2 + m + 1 = 0$\n$$m = \\frac{-1 \\pm \\sqrt{1 - 4}}{2} = \\frac{-1}{2} \\pm i\\frac{\\sqrt{3}}{2}$$\n$$\\therefore y = y_{CF} = e^{-x/2}\\left[C_1\\cos\\frac{\\sqrt{3}}{2}x + C_2\\sin\\frac{\\sqrt{3}}{2}x\\right]$$\nPut $x = 0, y = 1 \\Rightarrow C_1 = 1$.\n$$y' = e^{-x/2}\\left[-\\frac{\\sqrt{3}}{2}C_1\\sin\\frac{\\sqrt{3}}{2}x + \\frac{\\sqrt{3}}{2}C_2\\cos\\frac{\\sqrt{3}}{2}x\\right] - \\frac{e^{-x/2}}{2}\\left[C_1\\cos\\frac{\\sqrt{3}}{2}x + C_2\\sin\\frac{\\sqrt{3}}{2}x\\right]$$\nPut $x = 0, y' = 1$:\n$$1 = \\frac{\\sqrt{3}}{2}C_2 - \\frac{C_1}{2} \\Rightarrow C_2 = \\frac{3}{2} \\times \\frac{2}{\\sqrt{3}} = \\sqrt{3}$$\n$$\\therefore y = e^{-x/2}\\left[\\cos\\frac{\\sqrt{3}}{2}x + \\sqrt{3}\\sin\\frac{\\sqrt{3}}{2}x\\right]$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q55",
+      "num": 55,
+      "type": "msq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra - Orthogonal Matrices & Determinants",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Linear Algebra",
+        "Orthogonal Matrix",
+        "Determinants"
+      ],
+      "text": "Consider an $n \\times n$ orthogonal matrix $A$ with real entries and each column having unit Euclidean norm. Which of the following statements is/are correct?",
+      "question_images": [],
+      "options": {
+        "A": "The value of the determinant of $A$ is either $+1$ or $-1$.",
+        "B": "The eigenvalues of $A$ have modulus $1$.",
+        "C": "$\\|Ax\\| = \\|x\\|$, for all $x \\in \\mathbb{R}^n$, where $\\|x\\|$ denotes the Euclidean norm of $x$, and $(Ax)^T(Ay) \\neq x^T y$, for all distinct $x, y \\in \\mathbb{R}^n$.",
+        "D": "$\\|Ax\\| = \\|x\\|$, for all $x \\in \\mathbb{R}^n$, where $\\|x\\|$ denotes the Euclidean norm of $x$, and $(Ax)^T(Ay) = x^T y$, for all distinct $x, y \\in \\mathbb{R}^n$."
+      },
+      "option_images": {},
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "$A_{n \\times n}$ is an orthogonal matrix.\n(a) $|A| = \\pm 1 \\Rightarrow$ (a) is true, and $A^{-1}$ exists with $A^{-1} = A^T$.\n(b) $A^{-1} = A^T \\Rightarrow \\frac{1}{\\lambda} = \\lambda \\Rightarrow \\lambda^2 = 1 \\Rightarrow |\\lambda| = 1 \\Rightarrow$ (b) is true.\n(d) $(Ax)^T(Ay) = x^T(A^T A)y = x^T I y = x^T y$ ($\\because A^T A = I$), and $\\|Ax\\| = \\|x\\|$. $\\therefore$ (d) is true.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q56",
+      "num": 56,
+      "type": "msq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra - System of Linear Equations & Rank",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Linear Algebra",
+        "Rank of Matrix",
+        "Consistent Systems"
+      ],
+      "text": "Consider the system of linear equations: $Ax = b$, where $A$ is an $n \\times n$ matrix, and $x$ and $b$ are $n$-dimensional column vectors.\nSuppose this system of equations has a unique solution. Which of the following statements is/are correct?",
+      "question_images": [],
+      "options": {
+        "A": "$A^{-1}$ exists",
+        "B": "The system of equations $A^m x = b$ also has a unique solution for $m = 1, 2, 3, \\dots$",
+        "C": "$\\text{rank}(A) = \\text{rank}(A^m)$, for $m = 1, 2, 3, \\dots$",
+        "D": "$\\text{rank}(A) < \\text{rank}([A \\mid b])$, where $[A \\mid b]$ denotes the augmented matrix."
+      },
+      "option_images": {},
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Given, $Ax = b$ has unique solution $\\Rightarrow |A| \\neq 0 \\Rightarrow A^{-1}$ exists. Option (a) is true.\nWe know that $\\rho(A) = \\rho(A^m)$ ($\\because |A| \\neq 0$).\n$\\Rightarrow A^m x = b$ will also hold the same condition of rank as $Ax = b$, so $A^m x = b$ has unique solution.\n$\\therefore$ Options (b) and (c) are also true.\nIf $\\rho(A) < \\rho([A|b])$, then the system cannot have a unique solution.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q62",
+      "num": 62,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Complex Variables - Cauchy Residue Theorem",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Complex Variables",
+        "Contour Integration",
+        "Residue Theorem"
+      ],
+      "text": "The magnitude of the contour integral\n$$\\int_C \\frac{(z+1)^2}{(z-i)(z-2)}\\, dz$$\nover the contour $C: |z - 2 - i| = \\frac{3}{2}$ is ______. [Round off to two decimal places]\nNote: $z$ is a complex variable and $i = \\sqrt{-1}$.",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "25.3 (25.00 to 25.60)",
+      "nat_data": {
+        "display": "25.3 (25.00 to 25.60)",
+        "val": 25.3,
+        "min": 25.0,
+        "max": 25.6
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Contour $C: |z - 2 - i| = \\frac{3}{2}$.\n$z = i$ lies outside $C$, but $z = 2$ lies inside $C$.\n$\\therefore$ By Cauchy's Residue Theorem (CRT):\n$$\\oint_C f(z)\\, dz = 2\\pi i(\\text{Res}_{z=2}) = 2\\pi i\\left(\\frac{(2+1)^2}{2-i}\\right)$$\n$$\\text{Magnitude} = \\frac{2\\pi \\times 9}{\\sqrt{2^2 + 1^2}} = 25.3$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q64",
+      "num": 64,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics - Covariance & Expectation",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Probability & Statistics",
+        "Covariance",
+        "Correlation"
+      ],
+      "text": "Let $X$ and $Y$ be two real-valued random variables with $E(X) = 1$, $E(Y) = 2$, $E(X^2) = 4$, $E(Y^2) = 9$, and $E(XY) = 0.9$, where $E$ denotes the expectation operator.\nThe value of $\\alpha$ that minimizes $E((X - \\alpha Y)^2)$ is ______. (Round off to one decimal place)",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "0.1",
+      "nat_data": {
+        "display": "0.1",
+        "val": 0.1,
+        "min": 0.1,
+        "max": 0.1
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "$$E(X - \\alpha Y)^2 = E(X^2 + \\alpha^2 Y^2 - 2\\alpha XY) = E(X^2) + \\alpha^2 E(Y^2) - 2\\alpha E(XY)$$\n$$= 4 + 9\\alpha^2 - 2\\alpha(0.9) = 9\\alpha^2 - 1.8\\alpha + 4$$\nMinimum at its stationary point:\n$$\\alpha = \\frac{1.8}{2(9)} = \\frac{1}{10} = 0.1$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q65",
+      "num": 65,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus - Definite Integral Evaluation",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Engineering Mathematics",
+        "Engineering Mathematics",
+        "Calculus",
+        "Definite Integrals",
+        "Symmetry"
+      ],
+      "text": "The integral\n$$\\frac{1}{\\pi} \\int_0^{\\infty} \\frac{x^{2026}}{(1 + x^{2026})(1 + x^2)}\\, dx$$\nevaluates to ______. (Round off to two decimal places)",
+      "question_images": [],
+      "options": {},
+      "option_images": {},
+      "answer": "0.25",
+      "nat_data": {
+        "display": "0.25",
+        "val": 0.25,
+        "min": 0.25,
+        "max": 0.25
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Put $x = \\frac{1}{t} \\Rightarrow dx = -\\frac{1}{t^2}\\, dt$ (written as $x \\to 1/x$):\n$$I = \\frac{1}{\\pi} \\int_0^{\\infty} \\frac{\\frac{1}{x^{2026}}}{\\left(1 + \\frac{1}{x^{2026}}\\right)\\left(1 + \\frac{1}{x^2}\\right)} \\cdot \\frac{1}{x^2}\\, dx = \\frac{1}{\\pi} \\int_0^{\\infty} \\frac{1}{(1 + x^{2026})(1 + x^2)}\\, dx$$\nAdding both expressions:\n$$I + I = \\frac{1}{\\pi} \\int_0^{\\infty} \\frac{x^{2026} + 1}{(1 + x^{2026})(1 + x^2)}\\, dx$$\n$$2I = \\frac{1}{\\pi} \\int_0^{\\infty} \\frac{1}{1 + x^2}\\, dx = \\frac{1}{\\pi} \\cdot \\frac{\\pi}{2} = \\frac{1}{2}$$\n$$I = \\frac{1}{4} = 0.25$$",
+      "solution_images": []
+    }
+  ]
+}

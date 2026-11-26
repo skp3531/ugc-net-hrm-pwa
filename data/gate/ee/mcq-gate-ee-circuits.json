@@ -1,0 +1,297 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-circuits",
+  "title": "GATE EE: Electric Circuits & Measurements Practice",
+  "subtitle": "Network Theorems, Transient Analysis, Two-Port Networks & Bridges",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 8,
+  "durationMinutes": 24,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q23",
+      "num": 23,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Circuit Analysis - Linear & Non-Linear Elements",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Network Theory",
+        "Linear Elements",
+        "Dependent Sources"
+      ],
+      "text": "A circuit with ideal elements is shown.\nWhich one of the following options correctly identifies all the linear elements in the circuit?",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARoAAACLCAMAAACJIKbaAAAAwFBMVEX+/v4fGhdsaGbd3dzi4uGurazJyMcyLSt+fHqamJdhXlyQjYxHQ0C8u7pZVlNBPTqgnpyxsK+NiolFQT49OTYsJyRxbmxST0xUUU5kYV8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABOA3meAAAEA0lEQVR42u3ciZKiMBQFUF52CIva3bP8/48OOwGjQsa2A95b1WZqnDjl4WWhFZIEQRAEQRAEuR9R5/VdE7EDGmpiQnqe2q466E1K2kHREE9EEWRTsuYxD2Jlefw03eGzIQeRZAsURKNt/DSmPXwFiYB6k/VcY0gFDeMifhptQoe+7GYpHvK/KtrBNNwdPqbD6q0Iq5l6Bo9fhreHrwip77beQkzHGTzunKieL2zQAtVyCjoF1ar5nz3Ra8Ka+SKX4dNFGVI2op2m9jDfIAiCIBGcZ4Jg2uhf5lsNiExbGk1yOw3dada9QJ2+jZcmVZmWm2loelw0j0luJEIazh0cWnvMZ81qGqId2TQ0Dk4Yzeqx0f4bZzDR2ERo09GMOAE0s3e4UmZsE7eNlKbHoWTthDFrVtP0D/0PjT+vnpEle5zPkabG+fyiFV1Y/2Z8jXnUcUYz9e2euNVPPb8irHiYbKI5ZzolsSIzDFo0DzoOpTNWkPN3t/pa+XwauWFAnatmslld08Ng8tTPmj2Rj+Z29f8ozbn6kJu2beSbg2ndKrUnmhpGbdzR3qJZt11czDXR0kwwWzb7oVub+eLtrFDx0WQOzHaaeUPrTxau9zfR0ZgPFXbmvaDZ0H15avkQ9IdoFony8/k4aBLQgAY0oAENaEADGtCABjSgAQ1oQAMa0IAGNKABDWhAAxrQgAY0oAENaH6chktZGlmA5urVdHVJ6/yib/j65J5plM6K4XudstIKNKMMnbkTSQo0Q80oPovaed08jYbTQobzgvjb0AjZr0Ke5/SZX0Xqt6Hp7xniu/9Lmo0gzh+z9Hg01vrGgmhvN2B9teAMJ4em0AejEYxyQ75vZTYXTArydalGmDSr0nSA2uH1pnevtCtz1Qh41pfm3lTeO01JM46hrNJZNkw8f451mXI3bJLC865MXq9EvqEmneubnAHFs2PRWH1vHs6bG+Mo2Z8mSfWApjgUzZ0bkAkybUmRlWU9rgzZ7k5gMxrubHAyfiia7mZ3ivnnKNsKNYJcNCymHTLywr35e6wB1e1e/LVjWrCibH8tY0/TWcJvP83RVqi6NCyV92ajxoSEe5tJ8sqoo9Ekyti7Z4Zl/ewpT0wtJPulfLiYcnixfkY2ex49IaeXZE9lXTKqqa6+coT2VY0W70YjZb9oF9PazMy1jGHJu9F413WdLmUuuz7xfuKvsoReLOBGC9AMNrMx9WvnMs/9RIHps2q3wkoZuux+f/fUD1s4Y5o+v6hku4f5lk8vM3x6eXNYgQY0oAENaEADGtCABjSgAQ1oQAMa0IAGNKABDWhAAxrQgAY0oAENaEADGtCABjSgAQ1oQPMSmpwdIvk3HGJxkCQIgiAIgiDvk39bECKDwD5KkQAAAABJRU5ErkJggg=="
+      ],
+      "options": {
+        "A": "R only",
+        "B": "R, L, and C only",
+        "C": "D only",
+        "D": "L, C and D only"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Ideal resistor ($R$), inductor ($L$), and capacitor ($C$) are linear elements, whereas diode ($D$) is a nonlinear element.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q24",
+      "num": 24,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Network Theorems - Thevenin Equivalent Parameters",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Thevenin Theorem",
+        "Network Theorems",
+        "Equivalent Circuits"
+      ],
+      "text": "For the circuit shown, which one of the following options correctly identifies the Thevenin's equivalent parameters between nodes Y and Z?",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASkAAAERCAMAAAAQbqFwAAAAwFBMVEX+/v4fGhfd3dzk5ONsaGaurawzLivKychZVlOQjYx+e3q8u7pHQ0CgnpyNiolhXlxRTkubmZixsK9BPTpFQT5xbmwsKCVUUE48NzVjYF6Bf32joZ+wr64AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACaVl+tAAANFUlEQVR42u3d6YKbOBIAYJVOEOAjdiczu/v+z7lIAgw2hwAJDKn60U4y07L5rKtkIxGCgYGBgYGBgYHxXaG0VuUD1VzYv/PMPQik6UYqi0IKwoCnUFii3PykwNCmG5AZLcITQgpp6xjQ8qfOkaYnuCSQEpK5eiTTChDjPUTJYmSYkyrA/BOy9PRUpj6BaKQIKJKn6NIDZYY+0K+KxBPsz3tCS+V0zB+reQOYv2F0g4HkZRAm88QOerZPt9UMoyslbJiaVDQtjuKsEwMDAwMDA6OeLNyfYEJTtBh14qAzauLySDCPGY57WZWauMMdRQYiuSnaCnXjaNKfIt/oW9wuqNITQtKPkLjg2RNSfUopiS4fcfmhPXHFXt2rSmGl6gtwMh89Fc6q3uecfywM3N+bH67lvQW9mhqlQCv1N0mx+XEvpZTN+EwzhOZP1ztbFAeBsp8dzIs/Q3XqxpfEQT5PZQuyEHYN2k+dWcrN0O/vg9+NolTvLOEjFl7ymaX4pQ/qolHq45egL+9besVnliL3R89agkCpvhw54PrUuaXel/LUioW8k0uRi2xNp4RcseJ5dqnyN6XOlIn747nmc6zTS5nP+xKT8T0v67449RdIBQqUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQimUQqkYUtps88Oyorq3tt4GQBU8VSGkuC2/EG43IaaWlf8FUqk54oJBnrhzCVh1yQmn5iZltloqMeVT4Lk7SkPwZeXvLsVyaa7AnFvkTr2opBJ3XTC6ax5z9Y+a6jIgRaUtX2pj05LyKv+rpERK6isR9sWXUkwmBNwRIXz8TBXza+ZcreE6VTZqU4Q50yaFSkpB6lm+uzi3iZjYv5+qr4RVUgbKXX1Zz8avxOAymY+2PlOsLVpUUgbKs/yqhDJkoGNw1ktlLylprih3zSKZaB2Sl/8L85PKnJS01cmz/FdnqsiXSDWniJXvtqlg5o03L3Cizovy/1bEQyprWl/5G9S7/CoKEORLpJLEHR9m+6kCmGKEpyRLGCsmKhUUZFrKHuLG6x69rEje5bsJBQQ7q2u1lDKnHYp67MtzUXahvOxvASZK5jnxkRKQcndOkjCHJmnv8u34CZp8hZSbGabV0ZmmKMYF5+V7XpQ/p+pUOinlytfV6QeqLFDxzLd886sy4FFd+2UzzbGI8bIZGfKMyt2kXIWJKpW66RQ/ep2KnyGH3YIW1xKGndsPKDU2E2Odaca6WQL0PYSU6n+GbWzNwKkgIbGkYPZ1fKuUgqwFFUIK+h6CSbUKhc5D/OCyBUUfKwZR6LuAuZdR5r3p7GfwfooUVhzuIiDvLuDo0FJzqLLRBaS1z2BSn8UHfyvIXws21VLXinAv3D6QzkOgaBXa/IN9+Me7CLEUKiE5byX0AJflVaqB+ZSa864XIx2hsyHvZn7PYM9QoIuhyh/qlUPCP2vW7j98WrXML3S72/R/Bs/34gELF/KqUY931gvTFVRdm2VdFfj0htD3MF1jcxH0vJJ1VKuHcZg5bvg/AwMWVmoNVd9kKrjU0llbLkhgqRVU7xewYBIN0y18mZQuR67QUmuoVqcbflJktpQ90Sy41Kq+6jvXEpikUaR2pIokldhZWgSp/ajiSBVulhZDajeqKFL1YYJRpPaiiiJVLyHEkdqJKoYUrxdIIkmVAys7hZRoFpZiSe1CFV6KvdaVokntQRVeKn/xxJPagSq4lG4teEeU2p4Kgl8A2UZqc6rAUi6L2URqa6rAUklnrTmu1MZUYaWK7lpzZKltqYJKvR+JHltqU6qgUu8fhEaX2pIqpBR//5g3vtSGVAGlxMfXFTeQ2o4qnBT7vJ1hC6nNqMJJ5Z8sm0htRRVMKu352s42UhtRQbBXS3aT2oYqlJSkO0ptQhVIKun9xsxmUu3vxXy3VNH/jZntpDagCiLFBir/hlLxqYJIDX2dc0up6FQhpPjQl1U3lYpNFUAqG7zpalupyFTrpdjwTdkbS8WlWi+VD3NsLRWVarVUOnLzweZSManWSqmx/QC2l4pItVZK0u+Sike1UioZvXN7D6kuVbi7VldKFeO3r+8i1VBRDfDvVYKm+0uxiRR+HylHpZ6PO7VxeTzF3lJTN6XtJGWo9OMXbSK7PveQejV9PnXL3V5SRP2+0U7oZGup7AmP6x+QXIxlMbtL8TcoSn8StqEU0/Dj6rT6dZVqemup3Vrfg36E5ttJKXlpPXP2e/qp95J6mvfzpqhoV621C8j+UhRU9126TbZ9ATtWKS2v5QThFfeVlcr71i0mf71X6Ekqsdmd8J3Qwr68B/x0Xi6sl/K6mkR/tv2bCFV60JDK1akf6Ly5P2ITqvuryT+a7kpJr9I3hmJgX1vJpCUN1fxeN8lPPnurk/qRWf2ne5DSwwa90t5QPDqTkeo8u3pUf82eU6Xv0KGLDym1Smrehbw/+6WqVkND725M5l19n3b+cg0i4xtUKSLu72+Te5+ubLzwXbDgHcp17JcL2aD58V/9bf+qvq2XMsN01gdFHzOX+Niiy+FqttR+fdVd90GNDdRZUq9i1duriCQpcs7mXwwXb91jLcX8O8N6NaveoJzoXOs8jdv8Gih6FSPph2BuS/Bayu6pTrRUs3sTcal7J9HpBR5sunFXpdN6t+ZmK3e7FhFy1886Lq1KlXnM/czSLXPbGpVSTFBSbenkHmb1I8qNJw/5q5MmDz/9R+kZ6JYUFaRwL62ALDzVZ+al5ORWzG7HamF2bM2qqpXA/HG8qklX6Ex7B4eTz9IZIy8pUfIkUP1Nh5dS8Eal4L9Tv+FeBmhTyWm1gZnbMX/e2MSr5gdS3j1WMnrbdSNlNwOvqhiFGD2VAtGtUZlUPlCk2jLLbXDL6tc2Z9JTpTMPTVudgEiIdzfVlrJvlXLNTgONIEXY89oMPepqep8xqqJ5u0DbDTJZbrouqZcM5He76HPpzFSmFsfeCm+klOS2ZyjMfeoLuqnqoJLMlseyqth6fG86noe+KyX0Q17c0DtIlb36ytK0ROIZS0Q54DMtFkx5Lj1JwryU6dVPmWE5N+MBK7u92adnMAtdQG5qQgLSXWf1MV/xuhYmNOdaNPvMDlLJ10Z1pvZBYfY1T0lr97p5OYfOO1BCKr8UoEfKtDnzXxhbMDMV0mxZWdZMM16ZEwe0KyG3bUWmI8IDr7i1RTIjry2T63+cnZplsjX4qtuTzc2UWOuxfh0LdnGWwhzsYleeQZgJI6s2uwdbsxiZTzWnD/Hp0xl93i5ClSFuE5sqxk1jzIEJhbTVyJ6dUL0Y0wp5Mt5uxXIq78tJzJNQs6t/2fgVmdnygktZIs5tY6ukzDlFE30nk4vmJDDnetJkaelxpKrWx6suy03NmJgaHhZSzWiEVC4vPYpUZk95EaY3b/qmPJ1OuJdSeb/vkkZ8G5ZIEckVl2YaTfPkNSr6zDHSmK0vSeO27QVSLAXzXQPKQTfDndeO17Op5lyI+KJOKkCmM4+qupL/eU4QlkkxQs5D5TXXyxa2PUFOQeX9pQTdTqmrJWfGwX0jqVpVTWVf6d8qtaRb95DK2ggUMrvkbEYecP+gBtMt8bVSC6h8Pmhv9zbVknNWn1lH3Ibv/enWF0staIB+WUwXoJwL2xly0SSmSe/w/M1Ss6kmpT6zGLOSahNRd7Kfzbr6062vlpo9As7OYuySs+3Aq2dKc5fYH01qJtWU1EcW45acq/y07shkcUSpeVQwM4uplpzL3LT+hMycRTlQyrdLzaKCmVlMveRsVrGLRo8fVGoOFczMYl5Lzu07nshRpWZQQeAs5mhS/lRjUqtvCziClDcVeGYx55XypYKASy0HlfJcpxyWSgryt0h5UYF/FnNiKR8q8M5iTi3lQTUkJdXfJTVNBSv6uFNJTV5yv5QIc+b6oaSmqCDSBOGAUhNUECOLOajUOBXEyGKOKjVKBTGymMNKjVFBtE7qkFIjVBAjizmw1DAVxMhijiw1SAUxsphDSw1RQYws5thSA1RvUjzoTSwHleqnghhZzNGleqkg0gTh2FJ937PoSOWBb0o8rhRJkjGpYFnMCaQ+qSBGFnMGqQ+q1j1e4c9COLTUOxXEyGLOIfVG1UgVEe7GP7hUlwpiZDFnkepQQYws5jRSbSqIkcWcR6pFBTGymBNJvaggRhZzJqmGCmJkMaeSqqkgRhZzLqmKCmJkMSeTclQQI4s5m5SlghhZzOmkSioBl4Sg1GSw33HvgD2PlN1r+sGjRX4uqf+weEFO0/rk995//nW1qkADDAwMjOMPfK+fOPyNhr3fmtttPuMf5X1sqcLc0W+kkhw1xsLsC5GbnbhVnP1sTyUlgJZKOUeMKSnJy95KYT4zEZqbjTRAYJWaTPns1hCQY5WalLK7lMsoG7mfTcpNqFACAwMDAwMDA+Ms8X9uElEy82RLwQAAAABJRU5ErkJggg=="
+      ],
+      "options": {
+        "A": "$V_{TH} = 100\\text{ V},\\ R_{TH} = 10\\text{ k}\\Omega$",
+        "B": "$V_{TH} = 140\\text{ V},\\ R_{TH} = 0\\text{ k}\\Omega$",
+        "C": "$V_{TH} = 100\\text{ V},\\ R_{TH} = 0\\text{ k}\\Omega$",
+        "D": "$V_{TH} = 140\\text{ V},\\ R_{TH} = 10\\text{ k}\\Omega$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Case-1 ($V_{th}$):\nBy KVL:\n$$-120 + V_{th} - 20 = 0 \\Rightarrow V_{th} = 140\\text{ V}$$\nCase-2 ($R_{th}$):\nShorting independent voltage sources gives:\n$$R_{th} = 0\\ \\Omega$$",
+      "solution_images": [
+        "data:image/png;base64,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",
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q25",
+      "num": 25,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Network Theorems - Reciprocity Theorem",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Reciprocity Theorem",
+        "Network Theorems",
+        "Two-Port"
+      ],
+      "text": "Refer to the four circuits shown.\nWhich one of the following options for $k_1, k_2, k_3,$ and $k_4$ makes all of them realizable?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$k_1 = 1,\\ k_4 = -\\frac{1}{3},$ for all values of $k_2$ and $k_3$",
+        "B": "$k_2 = -2,\\ k_3 = +\\frac{1}{3},$ for all values of $k_1$ and $k_4$",
+        "C": "$k_1 = 2,\\ k_2 = 0.5,\\ k_3 = -\\frac{2}{3},\\ k_4 = -3$",
+        "D": "$k_1 = 2,\\ k_2 = -0.5,\\ k_3 = -\\frac{2}{3},\\ k_4 = +3$"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Applying KVL:\n$$V_D = V_X = k_1 V_D$$\n$$(1 - k_1) V_D = 0$$\nFor any $V_D$: $k_1 = 1$.\nApplying KCL:\n$$I_D + I_X = 0$$\n$$I_D + 3k_4 I_D = 0$$\n$$1 + 3k_4 = 0 \\Rightarrow k_4 = -\\frac{1}{3}$$\nOn $k_2$ and $k_3$ there is no restriction.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q42",
+      "num": 42,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Measurements - AC Power & Wattmeter Reading",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Electrical Measurements",
+        "Wattmeter",
+        "Reactive Power"
+      ],
+      "text": "An electrical component has voltage drop $v = V_m\\sin(\\omega t)$, when the current through it is $i = I_m\\sin(\\omega t - \\theta)$. What is the average power dissipated over a half cycle corresponding to $\\omega$?",
+      "question_images": [],
+      "options": {
+        "A": "$0$",
+        "B": "$V_m I_m \\cos\\theta$",
+        "C": "$\\frac{V_m I_m}{2} \\cos\\theta$",
+        "D": "$\\frac{V_m I_m}{4} \\cos\\theta$"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "Given, $V = V_m\\sin(\\omega t)$, $i = I_m\\sin(\\omega t - \\theta)$.\nInstantaneous power:\n$$P = VI = V_m I_m \\sin(\\omega t)\\sin(\\omega t - \\theta)$$\nUsing identity $\\sin A \\sin B = \\frac{1}{2}[\\cos(A-B) - \\cos(A+B)]$:\n$$P = \\frac{V_m I_m}{2}[\\cos\\theta - \\cos(2\\omega t - \\theta)]$$\nNow average over half cycle ($0 \\to \\pi$): Average of $\\cos(2\\omega t - \\theta)$ over half cycle $= 0$.\nSo only constant term remains:\n$$P_{\\text{avg}} = \\frac{V_m I_m}{2}\\cos\\theta$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q43",
+      "num": 43,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Transient Analysis - First-Order RL Network Response",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Transient Analysis",
+        "RL Circuits",
+        "Step Response"
+      ],
+      "text": "The electrical network shown has an independent voltage source ($10\\text{ V}$) and a current source ($1\\,u(t)\\text{ mA}$).\nThe voltage across the capacitor at time instants (in seconds) $t = 0^+$, $t = 0.50$, and $t = \\infty$, respectively, is:",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$8.00\\text{ V},\\ 28.00\\text{ V},\\ 26.36\\text{ V}$",
+        "B": "$8.00\\text{ V},\\ 26.36\\text{ V},\\ 28.00\\text{ V}$",
+        "C": "$10.00\\text{ V},\\ 26.36\\text{ V},\\ 28.00\\text{ V}$",
+        "D": "$10.00\\text{ V},\\ 26.36\\text{ V},\\ 28.00\\text{ V}$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "At $t = 0^-$:\n$$V_C(0^-) = 10 \\times \\frac{100}{100+25} = 10 \\times \\frac{4}{5} = 8\\text{ V}$$\nAt $t = 0^+$: $V_C(0^+) = 8\\text{ V}$.\nAt $t = \\infty$:\n$$\\frac{V_C(\\infty) - 10}{25 \\times 10^3} + \\frac{V_C(\\infty) - 100}{100 \\times 10^3} = 0 \\Rightarrow \\frac{4V_C(\\infty) - 40 + V_C(\\infty) - 100}{100 \\times 10^3} = 0 \\Rightarrow V_C(\\infty) = \\frac{140}{5} = 28\\text{ V}$$\nTime constant:\n$$R = \\frac{100 \\times 25}{125} = 20\\text{ k}\\Omega, \\quad \\tau = RC = 20 \\times 10^3 \\times 10 \\times 10^{-6} = 200\\text{ ms}$$\n$$V_C(t) = [V_C(0^+) - V_C(\\infty)]e^{-t/RC} + V_C(\\infty) = (8 - 28)e^{-5t} + 28$$\nAt $t = 0.5$:\n$$V_C(0.5) = (8 - 28)e^{-5(0.5)} + 28 = 26.36\\text{ V}$$",
+      "solution_images": [
+        "data:image/png;base64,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",
+        "data:image/png;base64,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",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPkAAAB0CAMAAABwv2SkAAAAwFBMVEX+/v6urawfGhdtaWfl5eRaV1TKycg0LyzW1dVHQ0CQjYx/fHu9vLugnpwsJyVRTUsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABFRDfVAAADdElEQVR42u2bDZPiIAyGIQnf9O7//9sDSqvuuTt6Yq8Ob2ZqXd0meQIESqpSEAgEAoHMLJHOJPpAch5hTA/yWIMc5CAHOchBDnKQgxzkIAc5yEEO8hEe+2nJyc5ELub3xpt4mYncEZGsMeDME5HLZe/QKHGzkbfMZg0zzdTbLZFpb0I9ZMLc3k6vKPxU8kyxdP1gZL42x+oV5CAHOchBDnKQgxzk75V6h3ke8iHePEH+srVR5DLEm08kV4eR78+hnYJ8lDePWzpFZjoOe2jPGkV+aG4bYm5gm38Y/NhxPhRx3xqzOstTfV5i20CPwVx9uDjiUHfdjs7tm+9i9TdVrOwoyb4wENOVWbdIDvHvOH9rauFUvzRepXS98uOiVV8npiGtda0mt51Myy7vcbehW4ghi3bxnorgbUiqtK/IukJon3pa2h/pmXyq67dUL96CXg7NPf4DyW+0iNO1YJVTcVf2uOvVwtLKlvnuM+G59kil987RWl6l9cIeuQfd1Z16jV5Z5ldqbUTCm1NOJY8Fztk97tWX0pZurWCRua8qRqUduaWTS3nXkZnkiVlNFzM6fCUPms2b59jqZfDFpNnjXl6ts4rWqqW777w4UVZ6/xCyXCO4/qsJzyweKqjfo76Rl8OqtzQ6XZPXgylcyKth1dMWpbuKtvJWGxJCLrVTTQqWlsczXO3Yq13d2phjo46s3iE33mzkxJcsQ41AN6hId5/PqE3cntwI6xXiiuNezKK88yJPrORii3sSbnbY6RB47zaDc7v6Sl78VZT3uGeyBV3Eh6yWIPfKWCYwcy4ZPtk1qfuC7onZqWiK948nd12kJtl+iYnFZplNtxl8JPmtmpa6rfNLusR9qeM8aceGy/Dv+ep2kOvmsF/s7n55kRINLjM0s/3nNRPJQXcsNbjFTb9Ug1vcK4doWwgWVWFkVDZ9ZJ2KOxbcsZz9jgW7UT/PoP+d/LBGp1P19k/chvu0DLdaOkuNZfUmH5jcTlNdOvpX2GOMjctwx5GjlgpykIMc5CAHOchBvp5FROYkj8EanpJccy8JTEeetEpxJnL9qz9FYIxLM43zyy/1SMTE2cibmr0ANktvd33/zIeib65fYfdxXkb5S+BYw4Ec5CAHOchBDnKQgxzkIAc5yEE+HTnr12WIkqrnSHLRZxJREAgEAoFAZpU/D4MUNNoANCIAAAAASUVORK5CYII="
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q44",
+      "num": 44,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Network Theory - Linear Two-Terminal Networks",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Network Theory",
+        "V-I Characteristics",
+        "Linear Networks"
+      ],
+      "text": "The terminal voltage and current of a linear electrical network shown in Figure (a) are given in the table:\n- Terminal voltage ($v_t$) = $18\\text{ V}$, Terminal current ($i_t$) = $-0.5\\text{ A}$\n- Terminal voltage ($v_t$) = $30\\text{ V}$, Terminal current ($i_t$) = $0.5\\text{ A}$\n- Terminal voltage ($v_t$) = $36\\text{ V}$, Terminal current ($i_t$) = $1.0\\text{ A}$\nThe correct choice for the parameters ($I_N, R_N$) of the Norton equivalent circuit shown in Figure (b) is:",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$I_N = 3.0\\text{ A},\\ R_N = 24.0\\ \\Omega$",
+        "B": "$I_N = 12.0\\text{ A},\\ R_N = 2.0\\ \\Omega$",
+        "C": "$I_N = 2.0\\text{ A},\\ R_N = 12.0\\ \\Omega$",
+        "D": "$I_N = 2.0\\text{ A},\\ R_N = 24.0\\ \\Omega$"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$0.5 = \\frac{30 - V_{th}}{R_{th}} \\Rightarrow 0.5 R_{th} = 30 - V_{th}$$\n$$\\frac{36 - V_{th}}{R_{th}} = 1 \\Rightarrow 36 - V_{th} = R_{th}$$\nSubstituting $R_{th}$:\n$$0.5(36 - V_{th}) = 30 - V_{th} \\Rightarrow 18 - 0.5 V_{th} = 30 - V_{th} \\Rightarrow V_{th} = \\frac{12}{0.5} = 24\\text{ V}$$\n$$R_{th} = 36 - 24 = 12\\ \\Omega$$\n$$I_N = \\frac{24}{12} = 2\\text{ A}$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q57",
+      "num": 57,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Measurements - Wheatstone Bridge Thevenin Resistance",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Electrical Measurements",
+        "Wheatstone Bridge",
+        "Bridge Sensitivity"
+      ],
+      "text": "The resistance values of the Wheatstone bridge shown are: $P = 2000\\ \\Omega$, $Q = 500\\ \\Omega$, $R = 3000\\ \\Omega$. The battery voltage $E = 50\\text{ V}$. The battery has an internal resistance of $1\\ \\Omega$ and the Galvanometer ($G$) has a resistance of $50\\ \\Omega$.\nThe value of the resistance $S$ for balanced condition is ______ $\\Omega$. [Answer in integer]",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {},
+      "option_images": {},
+      "answer": "750 (750 to 750)",
+      "nat_data": {
+        "display": "750 (750 to 750)",
+        "val": 750.0,
+        "min": 750.0,
+        "max": 750.0
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Balanced condition:\n$$\\frac{P}{Q} = \\frac{R}{S} \\Rightarrow P \\cdot S = R \\cdot Q$$\n$$S = \\frac{3000 \\times 500}{2000} = 750\\ \\Omega$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q60",
+      "num": 60,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Electric Circuits",
+      "topic": "Two-Port Networks - Maximum Power Transfer",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Electric Circuits",
+        "Electric Circuits",
+        "Two-Port Networks",
+        "Maximum Power Transfer",
+        "Thevenin Resistance"
+      ],
+      "text": "Consider the two-port network shown. For maximum power transfer to the resistive load ($R_L$), the value of $R_L$ should be ______ $\\Omega$. (Round off to two decimal places)",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {},
+      "option_images": {},
+      "answer": "2.85 (2.81 to 2.91)",
+      "nat_data": {
+        "display": "2.85 (2.81 to 2.91)",
+        "val": 2.85,
+        "min": 2.81,
+        "max": 2.91
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Shorting the $10\\text{ V}$ voltage source shorts out the $5\\ \\Omega$ resistor:\n$$R_{th} = \\frac{10 \\times 4}{10 + 4} = \\frac{40}{14} = 2.857\\ \\Omega$$",
+      "solution_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPEAAABwCAMAAAD4+WZGAAAAwFBMVEX+/v4fGhfi4uFtaWevrq3a2dnLyslHQ0CQjYw0LyxaV1R/fHugnpy9vLsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB47ZB0AAADEElEQVR42u2ciZarIAyGCWEX3/91L4t2apdbR0AZmv+cktEeI18TRBGGMRKJRCKRSFl8cDyjojE4L9uojXN+WF6pEUTA1IyDTMAWYwlm4ASG8BGBepriDgR+Z8ZUZMNALDBtQdopYuRHJk5x1nFLr8RqcOJbjH1uzg7Y2MQ6EPvUjpmJ0XVaDtw7RWLjAnXMY+64sGx2csZRgZUDFwKsHarMHxRaMQCywbV2RjxoLUkkEqnPzhg2ht2bLyCGjRkVGN6aYYnhXGK4+Pf8IYZc/ph2J9zlnTfSK9TwiabZ+eQe5AlaamXcGNHoZDJoBzEeH5D4eOiG8/YT/Cf3hChKarkrxm2JHzP7Q1MuIWawsyG3Jn5nWhGzLyLe2zu1JH7qjD91yeKMUc7GxO/NmMTb54evIP6liJiIiZiIiZiIiZiIiZiIiZiIBySuPvgszhhjLyAGqD3iLgHav1jA4sG0qtXpmhiqx7iGx8+HHyTuErfheHX9Fszq4L54D1SVGKoTQ/UfDWpnNVTPaij20oa42ysXaxXjP9M7tYsx5+w2+3A26GW9GPN5QsEvJn6um75tcjtxJp0r9TgvqwtUnKGtrLmU+EUokK9TTi3kek6F6WwzMYc0Ad8fXGtQlXhTQ1yn2MplrYuGMpcotosMwF3cjh9riBasyMnojxA/elQTz3+Zldh2duUysW55Px6OyZ3HuEpqyRmRk9tcTvzcnPPKDwNzirks8ehRGBAqZ080zvKriR+SkKXVa7Hdca7nuKZLqQKPSgRiEyGDowBrPTvWQTW7cinDJMp1ZESkzkocTOjb8ABfv1CpvJ54s2taHXlE9CwUqH7t8n6HXzwkTzyWPcS483vqNr1Tbw9PTa/VXT4kn9s7dTAScuI9V68tud19dYcJ3YBYVieeeyVe6ieqE4tuiXMVK9evd+I/8m6RiImYiImYiPsnZkRMxERMxERMxERMxERMxGX30NevPz6VuIc15lcQ75iXqfGo7PFD30gXeMz/HmNPkPkg2k88ilq9ju0embEvQ2YkEolEIpE61j/rJBPkWBK5ygAAAABJRU5ErkJggg=="
+      ]
+    }
+  ]
+}

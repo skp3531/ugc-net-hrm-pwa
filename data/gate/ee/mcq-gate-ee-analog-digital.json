@@ -1,0 +1,156 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-analog-digital",
+  "title": "GATE EE: Analog & Digital Electronics Practice",
+  "subtitle": "Op-Amps, Linear Regulators, Boolean Logic & MOSFET Gates",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 4,
+  "durationMinutes": 15,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q33",
+      "num": 33,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Analog Electronics",
+      "topic": "Voltage Regulators - Series Pass Zener-BJT Regulator",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Analog Electronics",
+        "Analog Electronics",
+        "Voltage Regulators",
+        "Zener Diode",
+        "BJT"
+      ],
+      "text": "In the linear regulator circuit shown, the base to emitter voltage $V_{BE}$ of the BJT is $0.6\\text{ V}$. The Zener diode clamps the base voltage to $5.4\\text{ V}$. Ignore the biasing current of the Zener diode and BJT. The maximum possible efficiency of the regulator circuit is ______ % (Round off to one decimal place)",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {},
+      "option_images": {},
+      "answer": "47.5 (47.5 to 48.0)",
+      "nat_data": {
+        "display": "47.5 (47.5 to 48.0)",
+        "val": 47.5,
+        "min": 47.5,
+        "max": 48.0
+      },
+      "marks": 1,
+      "negativeMarks": 0.0,
+      "explanation": "$$\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}}$$\n$$P_{\\text{out}} = V_0 \\times I_0 = (V_Z - V_{BE}) \\times I_0 = (5.4 - 0.6) \\times 100\\text{ mA} = 4.8 \\times 100\\text{ mA} = 480\\text{ mW}$$\n$$I_1 = \\frac{10 - 5.4}{5\\text{k}} = 0.92\\text{ mA}$$\n$$I_i = I_C + I_1 = 100\\text{ mA} + 0.92\\text{ mA} = 100.92\\text{ mA}$$\n$$P_{\\text{in}} = V_{\\text{in}} \\times I_i = 10 \\times 100.92\\text{ mA} = 1009.2\\text{ mW}$$\n$$\\eta = \\frac{480}{1009.2} \\times 100\\% = 47.5\\%$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q37",
+      "num": 37,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Analog Electronics",
+      "topic": "Operational Amplifiers - Finite Open-Loop Gain",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Analog Electronics",
+        "Analog Electronics",
+        "Op-Amps",
+        "Finite Gain",
+        "Inverting Amplifier"
+      ],
+      "text": "In the circuit shown, the open loop gain of the operational amplifier is $A_0 = 105$.\nWhat is the voltage gain of the circuit? (Round off to two decimal places)",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASkAAAC7CAMAAAAOnphMAAAAwFBMVEX+/v4fGhfd3dzj4+JsaGaurazKycg0LyxaV1RHQ0B/fHuQjYygnpy8u7qamJdhXlxAPDlRTUqBf31GQT8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGoZsOAAAJu0lEQVR42u2di7qjKAyAieGOnpndff93XQLYetde9NSafPPpnNZe/AshhJAIwcLCwsLCwsJyYtE1Hau6yX/o8ijmMzZeKmRKhAJkPNYgwQphjYUETkiVgUE8axOYk1BApBC0qAAbwMisQwrBicRRMamgZSQVKQkBSgHBwUIqGFSQOyO1NxYiRYiEUZ46YoYjVQQlQkvKMKcOKadkh5ShcwWlE7KiKqQaIgWqNvfeZ6xLJ+JmDY9+hRRCRYgIWNNqdIyjoI/jHgpTCzYUCqnYamoTtbZxdbEIokZXgBBFCzoyqWgCJANKy3RSsimPxl7naxlFIx2ZFAsLC8s5BGD+xNInBb0Tk9pECm4nBjMBCuZOLENSwKSyVLggEUlLCvIRWnpLL8PqC0EpWBZxg5X/taeV132hK1SprR1Q9E7LPVBemtTwJJjU7Pi3XalfltTsiUkxqWdIiWlSgkmNSS2cmNSLwqSYFJNiUkyKSTEpJsWk7hfQYrtu19Vrnx70ikmNnk/Rnt4UUjpFbFAEDJPqiwdDpNztKkNNLDjufaOnMYfjhba/BQpXNIpJTdx0ijdztctzYup4enVp5rKkBCknyAFULogUH8ukZknZPOw1BkvcMJMak0ojXssH7Hpk9XXblDPStF0ulG0hTGogOjWlKtziOXEDBZ7N8GyGSTEpJvWhpDy5EuQ/6VgxqQXJQVF/NB25TW24feTex6SYFJNiUkyKSTEpJsWkmBSTYlKfImmbfv5fWSjwznsXmNRQnGtJlS+dUowIY5nUQO4hFvSlKXlUWtcsJyZ1E4S6zZkRv7Q1aNu1cs+ketKADCYHpMjaWhQ+51+pRlmQLt/7sKQji1+aUtUInbudHwU+Xb733UMupPW0Oq5o5TeYhjX64P6NaGN34pc2Hl2ljUBTVYZJ9cU4f88q2UCTMkXhxAZGttF1G2ZBmUqbsqoysbYyS2q8L41nM3OkhqyY1DypPismNUeqGrD60tlMPw2S6J42k6qqHqpLkJrfZb1MqsfqK0lt34++RqrTBb+V1Dhh1HOk7qyuQWo2w8gGUi2rk5JaTGqE07lY6N/wyp+f2beoqj6rk5ICuSDdbEhimBdpcK2dfY9qiArOSWrD6DdOgwTbk9wRqZJM6nFWJyM1kQbpgZsdtKnHWJ2KlHgxGeAEqe2szkhqlGdSvEJqYLV/KakZX8qDpLY1q7ORmj+9QGoTqwdIlaIH1v4eqck0SO8gtc4K/1uzvTDcFomSu1/vl7t/99yjS6RWWOF61YLOFZaYOSm+lFQxtabN+3/pqX+X5hCqk/PT21Ks5UtJlQnOpPylp/4uTSL+6ZAiSnvW1/p1Ugv977HeF1W62rMS0ifrKaGVWtnUXal7oRpQg/wL7pSkfqoXTPVt4nJxLaQxMC21vXccPIoU6L1BCZ/sBOV87IZSoNTvze/8e6Tg7fnRUxNyKOqQSL313mD/bO5E6id9zp99Od1/eiXfTeqevHzvNqVjT9D6AE7RAFVC1o0TIZLC92LaGdZE79v1A9FTvKA0XgoJ7wPVMZN3JvVHHwNqh+/fs3N2/O5De+pcnIagHkYFj8iI00cWoEsTbNEMvtwI1KOo4Lk29fB634ESkmNrOHHsgPrR97vYmdQTa8gHSnJDjHwRnd8Zfu43si+pm4L6TFJp7mPqOVDRzvFaP47qcVIdRf6hhTLjXCiYuZ9Z92znHUn1BrwPJeVqAapMiX6rTT0fk3ekeEnpRVXPvdyzpDrukJ1IvRDneahKT0W/Y5tC0UyR+tFHkBInIIVAdoKSaPJujiGpnk21E6nBI59a+jh9rUgK7vd3KCnxSuT+L/TBPqm5UIFdSAkmdQlS3aCvjhHNpNY8IXvOZs5OajJQjkltQfWgf+pKpF7z5B1Hav5izOvLTaoIsTmd4zOo4HmP7XGk5Cgzww1UyoqtwNA+e7mfz/k+7D2zOHMYKQ1mJjd4Y1K1kfi0AhTrSelfZ/XUysxhpJzsljBI5WpkRge1lcX/BiqeUBzB6vFXHkRK9SN9UJG0zYcSziR3rlH6gCrTcOCrHidlwkIBkRspq3R8TwUXJhXASkv9KyfsLyXPZYdUk6Ljc2ua1f0DBZeOVX7HapwougRkqTORQvCxs0VlbWWJdMWuNSCLnkKolN9QOqodI+j1DoyhFQYDo3A04/OPciZSMqkoo7pz1kHvE87qeBlCXdlNoYs+LcwShzggUBDtKOtYnT5qnIzsg0lVeeiXUscbmlh4zinEYg+lnBfWbFLo6FJCH5njjGkdVNrcfGswujG2lHmZaKCfrdFb4yC2rLdZAUSKltYjMtJsuZth5C1BIpUNIutjorbZGUgJ887YwWyBJRVHDaclhUmD0V802k600FOQciq4t5IqwyYBy++cR4bWPmumTJNDST1cnaB9XQj4VlLeJc1Nw1zWdj1SwXr/y6RMZ/70a64XSHnaak0zRhONkGpEinaZf4Tl+dsep1S9U6b4H+1KlcoeKeGMYFKnms0wqV8VrPDSpAL5o/w6g9qExht9YVIg4xTZrn5a8jdEbdxclhSW+tI4NMmGl+Vt2uAuSyqP2b4LIC0tFIdUqiqpNTblb7mrkfbcPT/54wWdXADFFV6KSC9UXfO07RbczP17X7tGSmV0yRcN+2wZhWc2zsBLu21Cnpi2pEJ6ebPwJk6qGtrqwMWvkFzpWEzIhjqcV87kWvDhS0g5QwbxfQUh10O2fuHjmrzroBN8mYoAyDTK1WBNI40zlfARlTZfk9IypJQa3tbtsG9XfLpZlZNjuBd82bGh6FgJ6ZVVwgY67t6q9n3RTR3HO7EmtOvC5Nuo3ZpCb2izLBorZ7UQaXkvdlzIOohU1ixJtcgS792OZpGYWSgf3a7IYD/862sla5akWlpSrRYPdlts6VlJPb/LlEjRoof0rSKS8hyknlM4r5FSIGm0KsPhtsiLs5J6XnSanHTyalRKsHyde+qpBnWqncRMioXlKQfVlpVBfb8CG6WvSSovEC66CCow0OZbtFZjvWdesw9Wo1qsJb+LliwWq8xBnk3W1wOVS3KNgwQwT5Bunpnc6toCcMZcj5SipIzajD1YedJ988xkaK2T2F5wYE5Oc7e44oIpV0VpXuXkrkcqNhKcSo+L90lYalPFbyrTfDLA9aZIyR+K/RvPyxSdtSx6Ol+ihYqoaoeIVyOVVTltNK9oVUeR6TRKlyud9qU6i5NORUtBmss1qtrkAVCjUdKT10VWdmQtKWOzE4dchkrcFiQuKXVIpSMo8FGyn2ZJQl1IGSa1YoE6HYwwqoFOPnSWSd3uA4pKqoAoK8bBwsLCwsLCwnK4/A93fDmN+sXoAwAAAABJRU5ErkJggg=="
+      ],
+      "options": {},
+      "option_images": {},
+      "answer": "-16.66",
+      "nat_data": {
+        "display": "-16.66",
+        "val": -16.66,
+        "min": -16.66,
+        "max": -16.66
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "Given, $A_{OL} = 105$, $V_0 = A_{CL} V_{\\text{in}}$, where:\n$$A_{CL} = \\frac{-\\frac{R_F}{R_1}}{1 + \\frac{1}{A_{OL}}\\left(1 + \\frac{R_F}{R_1}\\right)} = \\frac{-\\frac{100\\text{k}}{5\\text{k}}}{1 + \\frac{1}{105}\\left(1 + \\frac{100\\text{k}}{5\\text{k}}\\right)} = \\frac{-20}{1 + \\frac{1}{105}(21)} = \\frac{-20}{1 + 0.2} = \\frac{-20}{1.2} = -16.66$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q45",
+      "num": 45,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Digital Electronics",
+      "topic": "Combinational Logic - Boolean Simplification",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Digital Electronics",
+        "Digital Electronics",
+        "Boolean Algebra",
+        "Logic Gates",
+        "K-Maps"
+      ],
+      "text": "The digital circuit shown has 3 inputs ($x, y,$ and $z$).\nThe simplified logical expression for the output (OUT) is:",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$\\overline{x}\\overline{y}\\overline{z}$",
+        "B": "$0$",
+        "C": "$\\overline{x}(y + z)$",
+        "D": "$1$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "NOR Gate output: $\\overline{x + y + z} = \\overline{x}\\overline{y}\\overline{z}$\nNOT Gate output: $\\overline{x}$\nLower AND/OR branch output: $\\overline{x}y + \\overline{x}z$\nFinal AND Gate output:\n$$Y = \\overline{x}\\overline{y}\\overline{z} \\cdot (\\overline{x}y + \\overline{x}z) = 0$$",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q46",
+      "num": 46,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Digital Electronics",
+      "topic": "MOSFET Logic - Pass-Transistor & Transmission Gates",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Digital Electronics",
+        "Digital Electronics",
+        "MOSFET Circuits",
+        "Switch Logic",
+        "CMOS"
+      ],
+      "text": "The MOSFET switches shown in the circuit are ideal.\nWhich of the following is the correct option for Boolean logical expression of the output (OUT), and the maximum possible power ($P$) consumed by the circuit?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$\\text{OUT} = \\overline{AB + \\overline{C}},\\ P = 5\\text{ mW}$",
+        "B": "$\\text{OUT} = \\overline{(A+B)\\overline{C}},\\ P = 5\\text{ mW}$",
+        "C": "$\\text{OUT} = \\overline{AB\\overline{C}},\\ P = 7.5\\text{ mW}$",
+        "D": "$\\text{OUT} = \\overline{AB}C,\\ P = 7.5\\text{ mW}$"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "For output:\n$$\\text{OUT} = \\overline{AB + \\overline{C}} = \\overline{AB} \\cdot C$$\nMaximum power:\n$$P = \\frac{5^2}{10\\text{k}} + \\frac{5^2}{5\\text{k}} = 7.5\\text{ mW}$$",
+      "solution_images": []
+    }
+  ]
+}

@@ -108,3 +108,37 @@ export function getLast30Dates() {
   }
   return dates;
 }
+
+/**
+ * Safely renders LaTeX mathematical expressions within a DOM element using KaTeX.
+ * Handles auto-render with inline and display math delimiters.
+ */
+export function renderMathInElementSafe(element) {
+  if (!element) return;
+  const render = () => {
+    if (typeof window !== 'undefined' && window.renderMathInElement) {
+      try {
+        window.renderMathInElement(element, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false },
+            { left: '\\[', right: '\\]', display: true },
+            { left: '\\(', right: '\\)', display: false }
+          ],
+          throwOnError: false,
+          errorColor: '#ef4444'
+        });
+      } catch (err) {
+        console.warn('KaTeX auto-render warning:', err);
+      }
+    }
+  };
+
+  if (typeof window !== 'undefined' && window.renderMathInElement) {
+    render();
+  } else {
+    // Retry shortly in case defer script is finishing load
+    setTimeout(render, 300);
+    setTimeout(render, 1000);
+  }
+}

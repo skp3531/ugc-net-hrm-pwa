@@ -8,7 +8,7 @@
  */
 
 import { state } from '../state.js';
-import { renderQuestionCard } from '../utils/renderer.js';
+import { renderQuestionCard, triggerMathTypeset } from '../utils/renderer.js';
 
 export function renderResultView(container, router, params = {}) {
   // Can pass resultData directly or load latest from history
@@ -255,6 +255,7 @@ export function renderResultView(container, router, params = {}) {
     `;
 
     attachHandlers();
+    triggerMathTypeset(container);
   }
 
   function attachHandlers() {

@@ -1,0 +1,356 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-general-aptitude",
+  "title": "GATE EE: General Aptitude Practice",
+  "subtitle": "Verbal Ability, Quantitative Aptitude, Spatial Reasoning & Logic Puzzles",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 10,
+  "durationMinutes": 30,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q01",
+      "num": 1,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability - Parts of Speech",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Verbal Ability",
+        "Grammar",
+        "Syntax"
+      ],
+      "text": "'The shopkeeper sells lemons.'\nIn this sentence, the word 'lemons' is the",
+      "question_images": [],
+      "options": {
+        "A": "object",
+        "B": "subject",
+        "C": "predicate",
+        "D": "verb"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "A shopkeeper (Subject) sells (Verb) lemons (Object).",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q02",
+      "num": 2,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude - Shape Overlap",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Spatial Aptitude",
+        "Geometry",
+        "Venn Diagrams"
+      ],
+      "text": "The figure below is supposed to show three non-overlapping shapes - one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by '?' and completes the oval and the two triangles?",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAL0AAABqCAMAAADeMqCVAAAAwFBMVEX+/v4fGhfj4+IrJiMjHhs5NTKsqqlKRkTJyMeJhoQmIR5jX11bV1W7urmXlZNsaWfW1dVRTUqBf31zcG4zLyxVUk98eXiQjYwjHyBFQT+Bf4CgnpwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABILvyAAADAklEQVR42u2c25LbIAyGLYExPjt2mt227/+ezabZnW4Tc5CBoBn+i9xF/lCIEEK4qjIRvi/Xz/lXxVOqnqb3GSuuGie+7EVFRUVFgdQ2nOElsIYHtgvxjyu8QMbwAIozPLQs4Zu/8DCwhIe7as7wAKzhO2QMD93CGJ5dyPwOD2sQo/ih9PCHQiZqpbb+9GWr3tQScwxY/wcPglqrGAQIeFDXQT3rSPBPnkexMzVgUgeNwiTw/nnaaEa/S4pNR4cH8HsGruCsTkyx4b1CJg4d+KmNCw+bu4VegreEignvHjInIEmeIsK7Bh2sOyDq8AbOAO9Gr+CIpmjwTp5p5SF6EEsceIAxPvx19us48A4h83QY3ntd+ZK2mO29cyOaMAY8/LQYEGHgSaFH2836pdR0NTHgzfQDhNMlArzxF1UyIL0cg8Mbgw5CWHnBy6MrYR+Yfg0Ob8jTsINXOd8V3lANDO1693xfy+MOCQ7vWgTwgN+tBk7h6TunsOOTV+1WA0V4eqclyy8pVKn+s27/W8+MdieOjfASet90fCdkrjHgzxgYfi8Q9DHobQcGhI1QQnpLmk+A38nT4tCr4FvQhUZfj+gvY4k0oD/s9MELxZaR+1QDt/T0FvmETMWEHiiVlMzpKya+3wmZKxPfa5Lzc6HfWUI2HvQ9KUdOTi/89gxDXvQnv6wbWdOba2m50O9XA2cOvh8pNeRs6CfKyUty+sH/AAXzoe+9q4GGwlY29MZCxSRzp0fCqWM29LZCxSyz9r3t1PbZbj8femth/cnkT04/io7a6PI4+ev0jbRLC5J4LNC+nv4jgM9PBuD0ze8jr1/VxPzQ2OfaTq0beZD+DeD8tgQegLM9XD/bSEn0v2Fo6C0j/3JMtaT1Bqrb3CO1bDXXB2ET5tIFtp9ByLedWitFaveb7+VWDBWEbgNIegMFQ970ugWhlPRvEPaOoE55d2mxH1/lKzwzhq8GzvAjcH5JwnxhDH9d5DnTV5o1Pet3g1xgZkw/AOuJr8prZYqKioqKDuoPKLIghcEqaIcAAAAASUVORK5CYII="
+      ],
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S"
+      },
+      "option_images": {
+        "A": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIUAAAB+CAMAAAA9USLUAAAAwFBMVEX+/v4fGhfj4+I6NTKcmpiurawjHhsrJiPKyMiGhIK7ubgmIR5KRkTX1tZcWVZsaWdQTEl8eXignpw0LyxjX11zcG6Bf32QjYwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5MtKUAAACNUlEQVR42u2b2W6DMBBFvS+sIUnb///TKkRNUYPBeJmh0px3ogPxXNtjYIwgCOIoIoxeQT0R4R9s1A56RcLKBZZH0gcllNm71r7fgpA8ARt8Fm5XgstSFjz4/0ZcW8xiCElYQIvWBSw6DmghAxJ3Dmmh1yW8AbUIlEfskyxj4UN5JQ2chd0IYiWB8sLozRmh97YFsLjsTk39Bze1LUTMHOnGqhY7/8dyrHb1LC5HVg16dazmW9ijqxcl2+IWxh1fRr0VTa6F8WnruX5cFk2mRarEXDRDIYsciWXRZFnkSsyL0kfR5FhYx0oglOXJFuYiWClWfinSQrOqRFkMgqFbeFadXQsAh20LywfNGKJFy7vPRjAw7OOeX+E6zzuDghRY6x1QK4UgCACaU0jwM2iMW11QMDbboGCz0WMi7LAt1Dwpj8gWzy2PUejDInU/XY5XFx51hPrkFkdJZGK7p3ydFtxWp8b3clOLFeVjQjeyWp3ijlDxt5GHEuXqrd8xocV3Wo+42rDAifLVQ1TwKPeHzvgA4nvJHbdOUaK8Kdm8LxXfSFFe8Dyl/LCAXWyo2j38xPjGWGykvz1TO77Bo9zvNtIhFhsRL8FMuHX6M0Kr7xubWuewhxgyX/CCqVOQKO/bSI2qUa4gj2Mzh0XtWV7EwwiCIAiCIIj/xPPLGuxjXNfxSX91/Ir8MOY19Y2fwWLi7gQWHf6zEP10c+gW1wn9jQvNz7DZIotfrsg1OjNufPtGEARRnG9hqBVYC5cscAAAAABJRU5ErkJggg==",
+        "B": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACyCAMAAACnbtfRAAAAwFBMVEX+/v4fGhfj4+I6NTIjHhuamJcqJSOrqqnKychjX13W1dW8u7pKRkRcWFYmIR4zLitQTEptammGhIJ6d3ZzcG6QjYyBf30jHyCgnpyxr7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD3MxITAAADY0lEQVR42u2c65biIAyACaWAvdpWZ9z3f9H1rrMrSigBzm6+31PPd5jEQFIUgmEYJgfymdZcqE/sNhdqeokt3BmrI+BEWXIZQCCJXVqMjCaWmTAysKWV0SgZNZPmkAKcDWUQG8BCGMQdWkaXkdhXNlQujcbLKKpv4jlgZciCuAqRAS1LCZkTVfZaQB3Eu1AZiiDWEGxjc9cC0iA2sIIusky/RgaWIhL7FjYmdy34QRNRpl5loqFrsteCs0e1a2X+kDl5GILSZJEeA+jeNIKGHUqEzgNTC44etaU+vXnUgmPCfLXUHh61YIAqkcf7WkCVMNjEPidMYo9zLRgSJi6mFiRJGI9acEyYOavHNWTSJe5HFlOGB8MwDMP8a1wHZB5/4ubNdnj7hPeh16w5BTkflmPQidst4zEDcPYEZVAHYHBumH1GWJFlwPVxs0ov8+X4tNaraxlXZnAkhPXroMaV6R2f5fl4VBklV7U24sq4usCzHpLLKPdB2E6g0sq8n6rYLqnMxwNgW6lUMj6jdlm/84kn4ztNbtzhHE1GIU7pjSOcY8lgp3C2J5QJGDS1naKRCRvB/RnOcWTCx4HyOZyjyKwbTTa7WzjHkFk/Jr2G83oZVUVpvbVdDJlok3VZNytlqiQdST+ZWohSZGYhypBR2ghRhIzSOytEATIa0g985PByMplpsCCN2TyojbGSBwsMwzBMUlZs2uwYW+Y7+MlZQXSZNvDB05E5tswUto2U+l1jPDhmppCnzPsufSi/Qt4BXxSNjMGvzGOfHD1m0LltNVDJVNhsqhWQyXwjt9tbBXQyU0BGk8mgFqZNfEnvQwEoRUb+1TPNJ/PqlfdcMkb5zyap2ahszTTPRkkWGZu1zfghozPKbBWUIiN17m6wuwDklFlUMTKyy3KH8tOWLtPV+tdbutwyG4+3GGT+jE4t43n3NYnMrMqR6Xxvm9LLIG4xkstg7r1ST58WzIVg2qkc8r0MWhnkpVfilcEhGIZhGIZhmP8Aa6Zp3xahIqfOyOYwjrYAme4ycJcj5N8YH24/htPG/sWgAPr7HCz+RAwN3F+LKOD/9FiPfsy+MtN9PQqIGXNzaCD/V80xpS9fMP0kRAk2+0bafl9IOdiPcGhEISwA494WImPPiwOjKAZpBMMwTLn8BnpSIzTF1WcFAAAAAElFTkSuQmCC",
+        "C": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIEAAAB9CAMAAACyLvAAAAAAwFBMVEX+/v4fGhfj4+Kcmpg6NTIjHhutrKsrJiPJyMdtaWdLR0WGhILX1tYmIR5bWFV5dnS8urmgnpwzLyxQTEljX12Bf32QjYxFQT9zcG4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5aSqHAAACoUlEQVR42u2a2XKrMAxAbeMFzJ6m7f3/Ly1JpwkhBix50X3weWknM9GcgCxkGcYKhcL/hthHO6h+EY/v/33iSfcuYOQKwz2pHwE4COMwkBxB/7wGoO8bweIbfPp/S3040wBlYJ8Ban+BlkUz6OtVBA7PnXADuY4g8SmAN9DrCK3XHbD75QBj8BKh7j0ERhbVYJNRHgKaxTXYhJCIMhRk0G9/0FkiSMHiGphtiONEUNezBxPUQL0va0QZCjBwRZTwMhRg4FrXLbwM4Q2cIWsFeRIFGrjXFTYFEAY7d9UdY2LxDfbSqkKmANhgN6+790SwgsU3OFhYkCcR2uDwqtqNQMWiG6jhMMprIpiaxTZQsjuO8pIIUrDYBkafhoGWIYhBb3wKiwWWIW8DZdrOK0zl/yQCGChuveN1BlaG1gYX15XvuRla0M85aYiPWOSf+9Xlv++r1gL+UywmBVwbeHSMarOLyE9nOlYoFAp/JUFQG0hDreDe0mXkNtYbSQ3+nY1rkmN2pgv5ZvQK3SVFQrumnVl5dMtXurWI7tcjFUR1NOvKwcssiSQb5eHIMWsa7E7cEjOhhlgxabY7von2JuzP/dKV5B4/S4tD5Tn/zVCS14y0aQCdqIW2R8r3KCIVnwHD/YjtkdeJUNr2yMVHHoMp5JgpCgPsYCzXWszZLHQ97HwyT0nOW57PJtNqpE2DDHu5yeN8Im2z0IQeEaUrybtvrsQuyX7vcSXcy2nPM/t0zYLFv7eQay2mLs+1wr8+kqckr2kSrQUArFAoFAqFQiFdh/6l9dyMmvC1CzFwLaaBz3QKza3zFfxCaXDv1Btig5nXpHdhtg1l87sYXCivwP0uLHlIew1uw5OB2ICN/IvOYLgngSVLBdEszPe/ZS9YKBSC+QEifRfx7HgFnAAAAABJRU5ErkJggg==",
+        "D": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIsAAAB/CAMAAADoxMHCAAAAwFBMVEX+/v4fGhfj4+Kuraw6NTIjHhsrJiPKyMiHhYOZl5VbWFYmIR5KR0W7ubhQTEltaWjW1dVzcG6Bf300Lyyxr7BjX118eXeQjYygnpwjHyCBf4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB47FO2AAAC0klEQVR42u2a2XKjMBBFaa1IgAHvmf//0MHxZMZTCWjpFulU6T74ycuxuK1epKapqqqq+qESQe2GYjWEJPdaFQNsWCJQ9mI5ABuWVrNhGaJQdmERACgW6RbJRZPYxbcbLP9CsAPwR4kCak2HYlH/v60DdbT5NNMMmozlIQ39gNh3R0qWd2Fwhp6WZdEFYR6nNCkLaIWwjnCrTs5hWWg8JrCmlcDKY1kCa8ZVEOMXgZXLsqhFFjSekAVgwOapno5Ft+j88BpYKBbQI0Hm/BtYOJZl76NI5EtgaQIWGphnikCzgCHrFASaBQ6lS7EEFoJoImMBPfFhobMMAQs4RizAieXIiAU4sbSMWBQjFmDEYgSjdbGMWCQjlpYRy4URy3oVc01fsnOpdTE62dcKx7KakcRSVqcG/JstE0cyo8DxZxTLag/pM2piN5bZd3Nq4rMqko+m5xQyzb9nX4TFfbwhxb/jLwzL6jhG5RToPcq723ZJ7eneBIJldVlsVk/XF+kD5teeLtq/AsHSRp4FiB1yY7OVALANZlo/vV5HSYKZRBLLxg94gplECstWO/J5DW1Jlq0OYOoSdiI8y2Yz4igGJNEs232RopipxbKo7RUnmalFzr2vgcnkyscsPYsJnQfMyZk0k0Ufgt9oSAZ8ESzhplVokplwkCVmKCZpZsIBlrjxnN96wgMFS2di/1NmJRjNolX0H5o6mgH11yzGtAnR6IhOez6zdOATb1iE7B/r31cWA8Y7m14ehneouMf9cX3mcMm+b2IjLprsdaVu/vYDlogEUOC0Mj8B7HgmF0wAmftvvjy6E6cTkwPCiASwq38dxMuVDiMZr6mpqqqqqqqqqqr6U0VZwYTkdrreemBRqcnTez/CYmVO98frnQOLgJGPcU/g7wMT74qx8OWpVJ4bnPg8qStwoHha199YePfhW8tiWZoextHfuSQBIZqqqqoqtvoNu7sdjNy8YOAAAAAASUVORK5CYII="
+      },
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Figure P fits the missing portion indicated by '?' and completes the oval and the two triangles.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q03",
+      "num": 3,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude - Quadratic Intersections",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Quantitative Aptitude",
+        "Algebra",
+        "Parabolas"
+      ],
+      "text": "At how many points will the curves $y = x^2$ and $y = -x^2 - 2x - 1$ intersect in the real $(x, y)$ plane?",
+      "question_images": [],
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "No intersection points.\n$y = x^2$ (Always positive)\n$y = -x^2 - 2x - 5$ (Always negative)",
+      "solution_images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q04",
+      "num": 4,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability - Conditional Clauses",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Verbal Ability",
+        "Grammar",
+        "Conditionals"
+      ],
+      "text": "'If Anish had scored hundred runs in today's match, he would have been made the captain of his team. He would have then become the youngest captain in his team's history. Unfortunately, he got out without scoring any runs. Hence, there won't be any change in the captaincy for now.'\nBased on the paragraph above, which one of the following statements is true?",
+      "question_images": [],
+      "options": {
+        "A": "Anish made hundred runs but was denied captaincy.",
+        "B": "Anish was the captain of his team before the game today.",
+        "C": "The current captain is older than Anish.",
+        "D": "Anish is the youngest player in his team."
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "As in question it is mentioned.\nHe would have become the youngest captain, so the current captain is older than Anish.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q05",
+      "num": 5,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude - 2D Rotation",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Spatial Aptitude",
+        "Spatial Reasoning",
+        "Rotation"
+      ],
+      "text": "Which one of the following figures P, Q, R, or S, correctly shows the $45^\\circ$ clockwise-rotated version of figure (I)?",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAACQCAMAAAA8wbXZAAAAwFBMVEX+/v4fGhdtaWdaV1Svrq3n5+ZHQ0CgnpzLysl/fHu9vLuQjYw0LyzX1tYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADoxV2xAAABIklEQVR42u3Z2Q6DIBCF4WERt/b9X7e4xLaJMWCZSuJ/Lrxy/CQFnFARQkjxmDVJN33fm1KJhFSRtJ/DZyaVIiFdL+1XJz3suBQJ6cZSzrI7fB0kpOqknC6syFJFQqpaOtdunen3soKEVI10Zo1q9HtISFdJP/Rmmf1eklSks0S6r3TiHJZ/G5CQfji2zerNkJCqkThbRkJKry7S75U7LEZCulAihBBCCCG3j+t67/0YGnWoFQlmkMEpQ12IF2vigNyoK4V2liZTt/fuptEskhivKfnZWCRnNaX+8Zas6pyw9kNS/aFs+JfUr0azjU93RjjTTddeU2rMUxobE5dV3ChUN6NtZxgeunvEc5sGwetK0q7zoNXeYeOUWz4XVgghF+UFaVYQcjZy2UQAAAAASUVORK5CYII="
+      ],
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S"
+      },
+      "option_images": {
+        "A": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIIAAACdCAMAAABPXVCBAAAAwFBMVEX+/v4fGhdtaWfi4uFaV1Sgnpyvrq00LyxHQ0B/fHuQjYy9vLvLysnX1tYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCsuNjAAADAklEQVR42u2b23IjMQhEadvJ3v//d9fZF884SDSSEK4NPKRSnoo5o5FaDaOIVFRUVCwOIJ8gmwHpCEA2A5DNAGQzFEERPCF84dVQDMVQDMXwKgyPJId02MnwSHJIB2xkeCQ5pAM2MjySHNIBGxkOSZTfdjCAjqg665RCzfsZYe2QPN2keucawTqGT8Osjr1GsIpBedDq04cqWGFOVZt/gZKJLsPpo94ghY2DVueHKEWTQUMKUit0B/70YMIUU2Wg1XNLBUdK5l6GiEaQjyGmHeZhUOfsVgZ1zo46VdF3hgE37RuPJ39KO9Xedd+sGHeq7eu+iTnjVFvXfctTlTda8/TrPpGyEo8w+KT6/A1d2aUZZgj0SehlmCPQl6KPYZZAFyQPA8anImlfxbKvXtfQZbBHyyi+phmY52UUX5MM3Iwxiq8pBlp7Bmavd9u3Vg1bfM000awaU/vbcAZiCQYzUCIQx8AShDLQQkgxGD0MvnrS+rSUVBudHL560vq01HZh9LP46klzvy7DJeJ/tg0hhK/pMGATLSGEs+kw0FPte2VYMAxDyymQBI3awzPHjZ6qTdCYhL014eqpMgSNpdhTBkdPlSNoCFJfHmm3whG0RouqaE3P1q5dzT4tW9ebzrW/JY8W1c27NjTR1ad19XhkwAcufkWEkUJ9ac+1uaj7GRYydKTN9h1LGLoC3//6RQzWnjvTIx0ncIjtWoa+LCPyRAEoLxl7ogCEo44+UQCzrog/UWDJ8lyfdsUL05ETBWsZ+BMFAe9kwFT4llOdZ+BPFAS9mwLfpxWJYXBYVYlhMFaphIbhHLacM2t0mqNejRqS6S2UAmfGixx2lGL4qgxIZ4CzqRopkXvPvlLeevcE3Hz2dapNuwVB0odBtv87XbvzkLJFnvxD0jYNqqH5n29PItkMItkMkhzpABUVFRUVrxu/b/ed6obbW+5uef/xA+/ZCIJviQiX7/8QLpkIH8l/4k8qwq8LLlfJHoXcuNzSEfINbD7C9R14uyYz3KP2qYqKpfEXFPsQpBhtSL0AAAAASUVORK5CYII=",
+        "B": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIIAAACfCAMAAAAClfGKAAAAwFBMVEX+/v4fGhfo6OdaV1Q0LyygnpzLysnX1tZtaWd/fHuQjYxHQ0Cvrq29vLsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADqP4TrAAADKElEQVR42u2b63IbMQiFdbLre/L+r9tMm9h1g8RBQsIzhR+ZTXYifSux6AB2KWlpaWnOBsQTIJ4gmAEIZ0A4AxDNkARJ8BoEfyEkQzIkQzL89wyQrpYyPCZ5ulrI8Jjkn6tlDI9JflwtYnhMIlwtYQBrovd6KxRxXgHBd0WeH1J8coHAkeHHMotrLxC4MQgbLe6+QODFAHGfpT9OU7doMoju5/6WthhE95sQKeoMovtNiVY1BtH9JkVMg/tNi9raeHTUXsrgX4SxMriHSDPDhIPCyOBwXHYp1fZtmB+4R6m2bhu3pFup1m8bHVN8qzDEYHw928qsi8EYpJRgqynVtrywKxRaqTbnGyFoxTzt3JakZl/0oZUqdMHdG/9opVqRlmO70PAvWt2aj+wmQ8/CddRAGgx9BJ4MvQR+DP0Ebgz2JEdLvswMdM7UPiMcGIicqXVSOjBQOVNdLzgwkDlTTTU5xig1Z+Kdt+5qNVlACghJQVOxulbJIXOmZ0dtD4nW2itKVbwl/toesrlVSnYu3qhkksaMn5WJtc1v/zt1div/yYZE8DBcdl5GCNghOU/rI+CGVLPzMkLADElk52WEQB+SLLTyCns8kaq5H8egSBhjUs1kKai3jAZr8vIiE7qsLeWMBRZ7llwJ1Z0FFuINaapbXj/YSx2s8PAsuirnMhNd3NuCvPjyYdDO3JEaaT+BJlUxi0ETy5jXm+JKjmLF260ZAUL+inV/x4YI6LxiXm9K7Y12K1WvZoQ2sfuHGpT6zYrelFbFWtGb0mp5K3pTWkXTqlT9QmZ312E0ZPJlpikMSqQoZTrDJJnY1cF0lYluEXO5JUMyFIQzwFhUnRkiyxxt4qStlzgg386f9wogCIH+4OlShmVSocqwUCoo5fj1sel1pEKJsxf4NucLfKf1Fb7Zu9z90tLS0tLM9hY8/8eGM3AJxNj20+fP045jFMEBfx7/DXvYgb19XVzxHuSIOHy7BC4xCO93hDecYxBO94lP+AgTkPf1iHott++duG1hgfErIFzDCD4Zbrhdr/u5hNoBW/Apcdg2YL8cj7EYx8v++6xIS0sbtV9CrxFuE/1dNQAAAABJRU5ErkJggg==",
+        "C": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIgAAACeCAMAAADe67LmAAAAwFBMVEX+/v4fGhdtaWevrq3o6Oc0LyygnpzLysl/fHuQjYxHQ0BaV1S9vLvX1tYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQkUDZAAADE0lEQVR42u2byXrqMAyFdRIIdHr/1y3d0ACaYlu276206NdFHf8Y+WhKidLS/ophFg5gFo4pSIA5SIA5SIA5SJIjOf4Fjj1I3t0kSZIkSZIWifJu0xEae99qtynQn+S+1W5ToD/JfavdpkB/kt+tmN86ksBrwUXgfid2dwYk4ngePzF7Cq/nEfBFPZ88+21wHI1JXj2A9QqOoykJ54msdyJY+PlNVecMutAaCeucYdIik7BggSInkbBfVajcWs5Jfr0Nzn/Y3dHrEusk9BCox5EQK/z9SYgV/v4kxAp/5fYlJIEZs0e4A0kOCncYyWHhbklSJ9xCNGjmnLpwQ09Fio5Hyn+4coJdQ23ERM7EXoRbWkMt5FXLCZ+eLK+h+oCjZ6cPZ62todoQDOOhYG6WUOTpSQlKYol+X8s49NPpyaGR9OWQSXpziCiWo7rLOVOEC0j0i+v4xEbVDKeI6FJmnr2jj+Aj0cXd9AJXZ8VDooc70x+dvSabBMeNrLTggO7ri4xnCvlHWemlLYL+zEe/qC695EXQn/nsxtWll75IfKbW6CwsvfRFplyybljUEPaGF7jDS1l/Yj4O1HDQ/8sB+FOF0PMwcwlVY4ub4XxK4iMxMqXy8p/Eok4O+zJJTUOEyDsN4ESWakdIQi7hbTsIJFX9ETOsHBfEFvNEd0OoNYkr9ehAos8yUR6u6jkOTBtadvTcCbveqmhG4ihhXq5941GNv6h7+vPmQyN/mavm10GdX6Hc7vcGhTtlRn8Su6oNnQ8Iao9+kzTS1R79Jmlkl96RkzRT9yvLuToS4z5TvMndsUDnNMY5ZtMqnKT90CxGbWkSkjGWJEli3+Gx/84x+FVjvQ0xgGTwq8Zqyjzm5fhub5wdJ+mbisgkvVMRiaR/KkJWm3OosA+OMDQLxyDntALOcBKaxKYBSUtLS0tL+0t22db1umzraTjJJ96/ThvOEyQly+3HG9Y5QDZc5gA5T/HVrFe80RQgeJ8ig15urnqdA4Q+8DkHyOmM4Yr2hY8fgcV5MMlludmNYVuWjHdpaWmD7RsTlhE/Obj/aQAAAABJRU5ErkJggg==",
+        "D": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIEAAACeCAMAAAAi/pksAAAAwFBMVEX+/v4fGhdtaWevrq3n5+Y0LyxHQ0B/fHtaV1SgnpzLysnX1taQjYy9vLsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC7ElsTAAADE0lEQVR42u2a21bjMAxFdZI0pS38/+/SBWuVoci6OLLFzEgPPECLd2xdjuQQlZX9E4Z0ACAdIBcBSEYAkhGQTYBsggIogF9A8BsQqBAKoRD+awT8lKeYmpoei3ytBsxEeCzytRowE+GxyB+rYSYCmNWAiQiw2qhuSn1yBiB0Q74/IvvcDEAgwvMesxvPAEQhMIfMHjwDEITAehn7u1EaDhIC63nh8SkgsJ43IEM0EVjPG5KkoJw7ieliIII1Y87oUNh1g4uFGyF+yONEGDHociGMGfY5EEJLNHoQ5P/TKU8NyVb6c/d5aDXZitDtkz8iqxPBF5dcqiOrJOQRfLkJ/mQLRRr48nPjq1zpEaskuMbKfvBtBOZQ2/oJHYJJ2MDnqBDVElgX7pOE7MmzSYJH6AXQEiGMvo8AANmPdGYPAv/RgwCeSBgEYN+EUQB2BKsXKq2bEk4B7aE6QlJCw4cgCj+pSLRKoxdBFL9yneLlgRdBbAC0Ugk6jtBhbD83HKEVfv0zBXlKJRVrrk1BI3RcCN8VQLtYc60amqHjQHh+llax5tpVCKFjRhAzodl9vMNX8WN2gP6hQhSAMoruvDNxAUhePQmg7dUuACg3OmovI8lcG4AiWhVZ7B77Q+5GpDU0Ql+zbGlguK9Y9YK5b7QqLlkTukcH6gzf3b27ZxdQhmPywQaOs7Qc0zlxO3a7R8fT+rHbPYoobVH3i4dGn04C5WaV9TdEIpAscDzd1JBZpkUSHkNQ5rk2SXgEoUMZ0Mxbno5mKhZBfxMh+p0EuVMy3ceHIqDjPj4UQXMLqYsOQVAnqaH3TKyMlKOTBppcp6e9laTkKKLRCDbNOhJhqudNECKFUAgRITn5LVFGn859S9Sgoief/LBXj0Y2UzMQKAchXpR2TBYmx+MMUeogGCVK/55yQJSMQJSMQLmWDlBWVlZWVlbG2e2yLG+ZAKflul33NQ9gPX38XDO3INsL9tMtmeByV6sv5zUTYVvP+x0i+yxesOVtwWdEJMr2z1BYXhOj8bzR7XVP9IDredkvG5WVlZWF2Ds13hEpJFyAcwAAAABJRU5ErkJggg=="
+      },
+      "answer": "B",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Figure Q correctly shows the $45^\\circ$ clockwise-rotated version of figure (I).",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q06",
+      "num": 6,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability - Synonyms & Vocabulary",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Verbal Ability",
+        "Vocabulary",
+        "Synonyms"
+      ],
+      "text": "Match the words in Column I with their synonyms in Column II.\n\nColumn I:\n(i) Lonely\n(ii) Literal\n(iii) Lousy\n(iv) Lethal\n\nColumn II:\n(p) Verbatim\n(q) Solitary\n(r) Deadly\n(s) Terrible",
+      "question_images": [],
+      "options": {
+        "A": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)",
+        "B": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)",
+        "C": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)",
+        "D": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "Lonely $\\rightarrow$ Solitary\nLiteral $\\rightarrow$ Verbatim\nLousy $\\rightarrow$ Terrible\nLethal $\\rightarrow$ Deadly",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q07",
+      "num": 7,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude - Circle Geometry",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Quantitative Aptitude",
+        "Geometry",
+        "Circles"
+      ],
+      "text": "In the given figure, $\\overline{PQ}$ is the diameter of a circle with center $O$. Two points $R$ and $S$ are chosen on the circle such that $\\angle ROS = 80^\\circ$. When $\\overline{PR}$ and $\\overline{QS}$ are extended, they meet at $T$. The value of $\\angle RTS$ is ______.",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$40^\\circ$",
+        "B": "$50^\\circ$",
+        "C": "$60^\\circ$",
+        "D": "$80^\\circ$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$\\frac{1}{2}(180^\\circ - 80^\\circ) = 50^\\circ$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q08",
+      "num": 8,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Analytical Reasoning - Polygon Number Patterns",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Analytical Ability",
+        "Number Patterns",
+        "Polygons"
+      ],
+      "text": "Based on the relationship between each polygon and the number inside it, the value of 'X' is ______",
+      "question_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVUAAABVCAMAAADOpYeoAAAAwFBMVEX+/v4fGhfn5+ZtaWc0Lyyvrq1aV1RHQ0CQjYzLysmgnpzX1tZ/fHu9vLsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACu12NJAAAEEElEQVR42u2c25LbIAyGEQcfk/d/3YLbmTZtbA76hUkqzc7uDdbCZyEkGTBGRUVFRUUlK6QI8EyjKAUBqIpVgqlilZj9ylXGpSpWkWVKscqs/coVtExpiNUhSOVgpaz8v5F/8+hpPKqEFU421Th8TL8+mup1m6bhF73K7lQ7KsuCbzCrwgnCHdm4VAuY1WMtas8dJY1LtYxYJVYqpEq8cVU+341qcc/qhlCs9Cup1nRMoCnLWOvDiE5Uaw2wtHWxVsY4j84MSLVhBpU9UKGWk7pVG3sPqi1hOHxla/YBvx4cjSo1BvclOUWHkf4uAw9ElZXeI82vsR9/FteHocqtRQH73kq1qxMvUcYsbGCrBq2OqCngE6TKrhZdKhApGVw9MgZVRAnuXAf1odr0vCBVTFnzFGuDdu57GIMqSCmhvCS7IAZP+cajii1UFP1r6lLM6UMV2G9uOn8/VZBuMFVehoSvT9xD9f04mlVzKwdfQxVZKmGH8tTliw5kyWwYG9ihgFfJ0ameTEMCe5QKMmUlytGpVnfaGpt+4i/OiFk5Xb7J05NLHbSTa6iunKudgjG7p2k1ZvO0VPQvM64HUTBPmleWsV59LQJQpWmmKf6dCEh1oTkO3bjZkTc72YVW3DrsorJt4k3P10Z2m2zNa8m3mH42ChuSqjUhUZ3Ty7IPMpY2lKlG5TQ/J6ZnfWmz0rPSErMtbDLXBKCJ6qn6QPbQPfloseZMeVvImCYAby15aWL/9k8FW3Dy722l3YTQQtVkqJrDSNNLe6/8vQPIdni/plpChV66+gwWTdX66PP8thwLC5rqvCQnEBsuuGDVRm8dWMHVa4No+vTq9/Nf1LJUE1Tr3ETzBqW6J6e9HL2OJhtg6Y311lwZK1WaqpkpWv9So6JgtfLO+ZDmaoMHONf/SBwXcjEMCLSuZGHpjX8mxQsn7KG/3PQ/c4lLNVCy/xApeHrAqNpU4n/YQ7czD/8+uGwpWO/OObvGXxto/sdwmnZ7zKxiJfJfrtGJlZTSC2KT90uVlg67LPApu2wdAFDs+0iqojWr4oyWPpUqu/AkZqq5LdDCVI0IALlvARWVQvo+qnSzqWZ2lg9MFb8eAKEyi4XcfyNiVs3nCEHz/zupCu2yAG3/H5kqEgB4qcoG1OJU2dtxUT6AwKYqlPxJUsUjgJvq+QMDUzVgBgLvydxI1YxxQF0AKngpEaeKP6BOeEdt4NvA6qiSgKmiz1sBF9UPp0o3mypr52D3qPiGc6zcs4N3UJW5DIK4O/z49Rr8F5DbqQJPlUDv8Ol2P4CEAwDeuoC9GqnfrQsSpoq7d4U+01al7oLov/e57C12uSVM7NB5n/ushqWKvRlPMrVVqmPeE/gFolCVqoqKioqKiorKt8oPT3UM8zfEThMAAAAASUVORK5CYII="
+      ],
+      "options": {
+        "A": "720",
+        "B": "596",
+        "C": "24",
+        "D": "240"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "No. of sides $= 3 \\Rightarrow 3! = 6$\nNo. of sides $= 4 \\Rightarrow 4! = 24$\nNo. of sides $= 5 \\Rightarrow 5! = 120$\nNo. of sides $= 6 \\Rightarrow 6! = 720$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q09",
+      "num": 9,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Analytical Reasoning - Logic & Combinatorics",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Logical Reasoning",
+        "Combinatorics",
+        "Algorithms"
+      ],
+      "text": "Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:\n- Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.\n- Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.\n- The state of any bulb not meeting the conditions above is left unchanged.\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\nThe number of bulbs which are ON at the end of Step 8 is ______",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "0"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "Step (1): OFF, OFF, ON, ON, ON, OFF, OFF\nStep (2): OFF, ON, ON, OFF, ON, ON, OFF\nStep (3): ON, ON, ON, OFF, ON, ON, ON\nStep (4): ON, OFF, ON, OFF, ON, OFF, ON (printed as ON, OFF, ON, OFF, ON, OFF, OFF)\nNo change possible.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q10",
+      "num": 10,
+      "type": "mcq",
+      "section": "Section A: General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude - Diophantine Equations",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "General Aptitude",
+        "General Aptitude",
+        "Quantitative Aptitude",
+        "Number Theory",
+        "Integers"
+      ],
+      "text": "$P$ and $Q$ are two positive integers such that $P^2 = Q^2 + 13$.\nThe product of the numbers $P$ and $Q$ is ______",
+      "question_images": [],
+      "options": {
+        "A": "13",
+        "B": "26",
+        "C": "39",
+        "D": "42"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$[P^2 - Q^2] = 13$$\n$$(P - Q)(P + Q) = 13 = 1 \\times 13$$\n$$P - Q = 1$$\n$$P + Q = 13$$\n$$P = 7 \\text{ and } Q = 6$$\n$$P \\times Q = 42$$",
+      "solution_images": []
+    }
+  ]
+}

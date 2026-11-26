@@ -1,0 +1,254 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-power-systems",
+  "title": "GATE EE: Power Systems Subject Practice",
+  "subtitle": "Load Flow, Stability, Transmission Lines, Faults & Protection",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 7,
+  "durationMinutes": 21,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q18",
+      "num": 18,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Load Flow - Newton-Raphson Jacobian Dimensions",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Load Flow",
+        "Newton-Raphson",
+        "Jacobian Matrix"
+      ],
+      "text": "Consider a power system with $N$ buses, of which $P$ are generator buses and the remaining $Q$ are load buses (where there is no generation).\nAssume that there are no reactive power-limit violations at the generator buses.\nWhat is the size of the Jacobian matrix in the Newton-Raphson load flow method?",
+      "question_images": [],
+      "options": {
+        "A": "$2N \\times 2N$",
+        "B": "$(2N - 1 - P) \\times (2N - 1 - P)$",
+        "C": "$(2N - Q) \\times (2N - Q)$",
+        "D": "$(P + Q) \\times (P + Q)$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Size of Jacobian $= (2n - m - 1) \\times (2n - m - 1)$\nHere $m$ is voltage specified buses\n$$= (2n - p - 1) \\times (2n - p - 1)$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q19",
+      "num": 19,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Symmetrical Components - Sequence Voltage Phasors",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Symmetrical Components",
+        "Sequence Networks",
+        "Phasors"
+      ],
+      "text": "The initial three-phase voltage phasors ($\\vec{V}_A, \\vec{V}_B, \\text{and } \\vec{V}_C$) at a bus of a power network are as shown in Case-1. Due to a disturbance, the bus voltage phasors changed in phase by a small angle $\\Delta\\theta$, and the magnitudes remained the same as depicted in Case-2.\nWhich one of the following statements is correct about the zero sequence components?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "The zero sequence components in Case-1 and Case-2 have the same phase angle and magnitude",
+        "B": "The magnitude of the zero sequence component in Case-1 is greater than that in Case-2",
+        "C": "The magnitude of the zero sequence component in Case-2 is greater than that in Case-1",
+        "D": "The zero sequence components in Case-1 and Case-2 have the same magnitude but different phase angles."
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "Zero-sequence component:\n$$V_0 = \\frac{1}{3}(V_A + V_B + V_C)$$\nEach phase changes by the same angle $\\Delta\\theta$:\n$$V_A' = V_A e^{j\\Delta\\theta}, \\quad V_B' = V_B e^{j\\Delta\\theta}, \\quad V_C' = V_C e^{j\\Delta\\theta}$$\nSo,\n$$V_0' = \\frac{1}{3}(V_A' + V_B' + V_C') = \\frac{1}{3}e^{j\\Delta\\theta}(V_A + V_B + V_C)$$\nThis means magnitude remains same, phase angle shifts by $\\Delta\\theta$.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q22",
+      "num": 22,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Power System Stability - Equal Area & Synchronous Generator",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Power System Stability",
+        "Synchronous Machines",
+        "Power Angle"
+      ],
+      "text": "The figure shows the single-line diagram of a synchronous generator delivering $P = 50\\text{ MW}$ of power at unity power factor to an infinite bus.\n$I_s$ denotes the stator current phasor. If the field excitation is increased, which one of the following options correctly describes its effect on the stator current, power factor, and load angle of the machine?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "Stator current increases, power factor becomes lagging, load angle remains the same",
+        "B": "Stator current decreases, power factor becomes leading, load angle remains the same",
+        "C": "Stator current increases, power factor becomes lagging, load angle decreases",
+        "D": "Stator current increases, power factor becomes leading, load angle increases"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "$I_S =$ Stator phase current.\nSuppose initially at $A$ i.e. $\\phi_1 = 0$.\nIf $I_f$ increases ($I_f =$ excitation current, $\\delta =$ load angle, $\\phi =$ p.f. angle), then new position is $B$.\nSo, to get or keep $P = 50\\text{ MW}$, point $B$ rotates in such a manner that it will be again on $50\\text{ MW}$ line.\nSo, from $OBO'$ triangle:\nIf $I_{f2} > I_{f1}$, then:\n$I_{s2} > I_{s1} \\Rightarrow$ Stator current increases\n$\\delta_2 < \\delta_1 \\Rightarrow$ Load angle decreases\n$\\Phi_2 > \\Phi_1 \\Rightarrow \\cos\\Phi_2 < \\cos\\Phi_1$ means power factor becomes more lagging.",
+      "solution_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN0AAABnCAMAAACzS7c7AAAAwFBMVEX+/v4eGRfd3dzl5eRtaWeuraxGQ0DKycgzLiugnpyQjYy8u7p/fHtZV1QAAACVlJQuLi5xbmxRTkthXlyBgYFBPTqxsK8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACXtC0xAAAD0ElEQVR42u2ci3KjOgyGLVvy3Unb3XPe/1GPZANt2uwM7SaHy+gfwhAHU3/oYkiojFGpVCqVSvU8JWTRp0ZpS8bYinZ6L2uHKcgGoTOmb80q9w7s8/Z0gEQJPg0PMlEwDnKGjgd9hwzogMG8vMP6vjvBvQMntzmc68PvtnFdo7F/Vv1sNYDG6whoIvGn0jidkEBsd4Ru/OD6ixyfGT4VeXu6AJ2GZCXqMBQzhmGeFDtdZZvZyFQVDTUL8wlAXz1YP7qJgyPxcWpE06CF7cOODYHR3zbWWFJMYidTOgWQTyZnpgvRtGTA0ugiEQhu8syZrjC76z68tVojCbFuMVo2TTcaY0whBZS8ibZ7pPhySzhShqsNvtD1Druge88nDqdMyUgciyX2mKsj7niwzCcNHkGyZrQjQGu4tZ0fWBD2QHd/DJmDjfN5Yf/yadBxokydLkPtMdp3tNw9AxWY540g56GyxXfhmQXu+ytA7pQjXQgdo3Y6260dp9kOOZv6NMFaTkpiOw8QzC4888GuMKaT03F9dPZTX9uRXt6qVCqV6tACUDqlUzqlUzqlUzqlUzqlUzqlewYdDJ2SDt51Pjq40bnoOpId2hXeI0bygW3mW9fRfdnYH90t28S3rie/Mk0bu6Wz9gvemo6hP5fAdrN+t3Rwl27NYWuZwHLaMZ21PzMezGDRHYvOwh4c8+/p7sOtMd73HBO2pAuvEX4F2SrXlXSLY3q7ctrZjO4V/uE//1ZCiWGZ1Hegx9AJU3mV4/1a6ZnyVJaTh7pSXme5Hwz3UXT/jnC7vtW1cQcz2CrH3NYzv51VSp3B1l/XHGdGWByz1D1fRf9wNl8c85lPRW51JfZdxzzWPQLOjnnzMPa6+6X/mw4+w8Gjh9oul0s71t3r97SN7T7hPQmOj3zib41+w3Z0z//GD3+b7ehmwKcl94vdlu6pshdzYrprOzOdpzPT9bALV3tGOvsiFyrOWzin7bpemjsvHZornpeOXl6uJ/bM0+ZMpVM6pVM6lUqlOmpiXG5sE8BSm4TA2I+/UCAenQ6yC/M9kiNzU4XlwHTkqFo2l9DxUpPQOS8lK0qd68kELEvREVuxHIYOYq5SvSE7JAJPsUltA6EDTLH/co2AWWoj9MIVUm0m5sPQZanFIYvQOQk6XpiieGNsr7iCUeJyKctBxrrD0NmPdP3f/wcd9q+Q3RR3dqaT/OPDYejcH+iSPO3j5qwiNUmYLrLhjMV4cLoqJYJc9SPuUojJVO+KFB0pU/Nx6SiiCQh12C6jFAZyPlLjeGzQTlyYQ6VSqVSP0n++ihZ2dzm2wwAAAABJRU5ErkJggg==",
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "id": "gate-2026-ee-q39",
+      "num": 39,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Symmetrical Components - Zero & Positive Sequence Current",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Symmetrical Components",
+        "Sequence Currents",
+        "Unbalanced Faults"
+      ],
+      "text": "In the circuit shown, the phase currents are:\n$$I_A = 572.812 + j50.115\\text{ A}$$\n$$I_B = -254.525 - j459.175\\text{ A}$$\n$$I_C = -207.083 + j444.091\\text{ A}$$\nGiven that the CTs are ideal with no saturation, and the turns ratio of the Main CT is $300:5$ and that of the Auxiliary Transformer ($Yn\\Delta$) is $2:1$ on every phase, the value of $I_{AR}$, rounded off to three decimal places, is",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "$0\\text{ A}$",
+        "B": "$0.653\\angle 17.556^\\circ\\text{ A}$",
+        "C": "$537.24\\angle 4.105^\\circ\\text{ A}$",
+        "D": "$8.954\\angle 4.105^\\circ\\text{ A}$"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$I_a = \\frac{572.812 + j50.115}{60} = 9.583\\angle 5^\\circ$$\n$$I_b = \\frac{-254.525 - j459.175}{60} = 8.75\\angle -119^\\circ$$\n$$I_c = \\frac{-207.083 + j444.091}{60} = 8.166\\angle 115^\\circ$$\n$$I_{a0} = \\frac{I_a + I_b + I_c}{3} = \\frac{1.943\\angle 16.01^\\circ}{3} = 0.65\\angle 16^\\circ$$\nAs the secondary is not having the neutral grounding,\n$$I_{AR} = I_{a1} + I_{a2} = I_a - I_{a0} = 8.94\\angle 4.2^\\circ \\approx 8.954\\angle 4.105^\\circ\\text{ A}$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q40",
+      "num": 40,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Protection & Relays - Reactance Relay Characteristics",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Power System Protection",
+        "Reactance Relay",
+        "Distance Protection"
+      ],
+      "text": "The operating characteristic of a reactance relay is given by $X \\le 1\\ \\Omega$, where $X$ is the reactance calculated by the relay. Its operating characteristic in the admittance plane ($G$-$B$ plane, where $G$ and $B$ denote conductance and susceptance, respectively, expressed in $\\mho$) is given by:",
+      "question_images": [],
+      "options": {
+        "A": "$G^2 + (B + 0.5)^2 \\ge \\frac{1}{4}$",
+        "B": "$B \\ge 1$",
+        "C": "$(G - 1)^2 + (B)^2 \\le \\frac{1}{2}$",
+        "D": "$(G)^2 + (B - 1)^2 \\ge \\frac{1}{2}$"
+      },
+      "option_images": {},
+      "answer": "A",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "$$Z = \\frac{1}{Y} = \\frac{1}{G + jB}$$\n$$R + jX = \\frac{G - jB}{G^2 + B^2}$$\n$$X \\le 1 \\Rightarrow \\frac{-B}{G^2 + B^2} \\le 1$$\n$$G^2 + B^2 + B \\ge 0$$\n$$G^2 + B^2 + 2 \\times B \\times \\frac{1}{2} + \\left(\\frac{1}{2}\\right)^2 - \\left(\\frac{1}{2}\\right)^2 \\ge 0$$\n$$G^2 + \\left(B + \\frac{1}{2}\\right)^2 \\ge \\frac{1}{4}$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q54",
+      "num": 54,
+      "type": "msq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Transmission Lines - Real & Reactive Power Flow",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Transmission Lines",
+        "Power Flow",
+        "Voltage Regulation"
+      ],
+      "text": "For the balanced 3-phase transmission line shown, consider the following cases:\nCase-1: $|V_1| = 1.1\\text{ p.u.},\\ |V_2| = 0.9\\text{ p.u.},\\ Z = 0.75\\angle 0^\\circ\\text{ p.u.}$ and $\\theta_{12} = \\theta_1 - \\theta_2 = 0^\\circ$\nCase-2: $|V_1| = 1.1\\text{ p.u.},\\ |V_2| = 0.9\\text{ p.u.},\\ Z = 0.75\\angle 90^\\circ\\text{ p.u.}$ and $\\theta_{12} = \\theta_1 - \\theta_2 = 90^\\circ$\nWhich of the following statements is/are correct about real power loss and reactive power loss in the line?",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {
+        "A": "Real power loss in Case-1 is more than that in Case-2",
+        "B": "Real power loss in Case-2 is more than that in Case-1",
+        "C": "Reactive power loss in Case-1 is more than that in Case-2",
+        "D": "Reactive power loss in Case-2 is more than that in Case-1"
+      },
+      "option_images": {},
+      "answer": [
+        "A",
+        "D"
+      ],
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "In Case-1: $z = 0.75\\angle 0^\\circ$ (resistive nature). So only real power loss.\nIn Case-2: $z = 0.75\\angle 90^\\circ$ (reactance). So only reactive power loss.",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q58",
+      "num": 58,
+      "type": "nat",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Power Systems",
+      "topic": "Power Generation - Economic Dispatch with Losses",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Power Systems",
+        "Power Systems",
+        "Economic Dispatch",
+        "Incremental Fuel Cost",
+        "Penalty Factor"
+      ],
+      "text": "A system with two generators G1 and G2 (without generator limits) is shown.\nThe total load on the system is $1184\\text{ MW}$. The expression for the cost of generation ($C_1$ and $C_2$) and real power loss ($P_{\\text{loss}}$) are as follows:\n$$C_1(P_{G1}) = 1000 + 50P_{G1} + 0.01(P_{G1})^2\\text{ Rs/MWh}$$\n$$C_2(P_{G2}) = 2000 + 50P_{G2} + 0.001(P_{G2})^2\\text{ Rs/MWh}$$\n$$P_{\\text{Loss}} = 0.001(P_{G2} - 50)^2\\text{ MW}$$\nWhen the generators are operating at their optimal generation, meeting the total load requirement, the real power loss in the system is ______ MW (Round off to one decimal place).\nConsider the Lagrange multiplier $\\lambda = 70.25$ for optimal generation.",
+      "question_images": [
+        "data:image/png;base64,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"
+      ],
+      "options": {},
+      "option_images": {},
+      "answer": "19.9 (19.75 to 20.25)",
+      "nat_data": {
+        "display": "19.9 (19.75 to 20.25)",
+        "val": 19.9,
+        "min": 19.75,
+        "max": 20.25
+      },
+      "marks": 2,
+      "negativeMarks": 0.0,
+      "explanation": "$$IC_1 = 50 + 0.02P_{G1}, \\quad IC_2 = 50 + 0.002P_{G2}$$\n$$\\frac{dP_L}{dP_{G2}} = 0.002(P_{G2} - 50)$$\n$$L_1 = \\frac{1}{1 - 0} = 1, \\quad L_2 = \\frac{1}{1 - \\frac{dP_L}{dP_{G2}}} = \\frac{1}{1.1 - 0.002P_{G2}}$$\n$$(50 + 0.02P_{G1}) = 70.25 \\Rightarrow P_{G1} = 1012.5\\text{ MW}$$\n$$\\frac{50 + 0.002P_{G2}}{1.1 - 0.002P_{G2}} = 70.25 \\Rightarrow P_{G2} = 191.40\\text{ MW}$$\n$$\\text{Loss} = P_{G1} + P_{G2} - P_D = 1012.5 + 191.40 - 1184 = 19.9\\text{ MW}$$",
+      "solution_images": []
+    }
+  ]
+}

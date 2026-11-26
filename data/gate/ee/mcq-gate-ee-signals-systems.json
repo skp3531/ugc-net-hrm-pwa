@@ -1,0 +1,112 @@
+{
+  "examId": "gate",
+  "subjectId": "gate-ee",
+  "paperId": "mcq-gate-ee-signals-systems",
+  "title": "GATE EE: Signals & Systems Practice",
+  "subtitle": "Continuous & Discrete-Time Signals, Z-Transform, Fourier Series & Sampling",
+  "examDate": "2026-02-07",
+  "defaultMarks": 1,
+  "negativeMarks": 0.33,
+  "totalQuestions": 3,
+  "durationMinutes": 15,
+  "questions": [
+    {
+      "id": "gate-2026-ee-q11",
+      "num": 11,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Signals & Systems",
+      "topic": "Discrete-Time Signals - Z-Transform & ROC",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Signals & Systems",
+        "Signals & Systems",
+        "Z-Transform",
+        "Region of Convergence",
+        "Discrete Time"
+      ],
+      "text": "Consider the infinite-length, discrete-time sequence $x[n] = 0.9^{|n|}$, where $n$ is an integer. The region of convergence of its Z-transform $X(z)$ is given by:\n(Note: $z$ is a complex variable)",
+      "question_images": [],
+      "options": {
+        "A": "$|z| > 0.9$",
+        "B": "$|z| < 0.9$",
+        "C": "$0.9 < |z| < \\frac{1}{0.9}$",
+        "D": "$\\{z \\text{ such that } |z| < 0.9\\} \\cup \\{z \\text{ such that } |z| > \\frac{1}{0.9}\\}$"
+      },
+      "option_images": {},
+      "answer": "C",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "$$x(n) = (0.9)^{|n|} = \\begin{cases} (0.9)^{-n}, & n \\le -1 \\\\ (0.9)^n, & n \\ge 0 \\end{cases}$$\n$$= \\underbrace{\\left(\\frac{1}{0.9}\\right)^n u(-n-1)}_{|z| < \\frac{1}{0.9}} + \\underbrace{(0.9)^n u(n)}_{|z| > 0.9}$$\n$$\\text{ROC: } 0.9 < |z| < \\frac{1}{0.9}$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q12",
+      "num": 12,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Signals & Systems",
+      "topic": "Sampling Theorem - Continuous to Discrete Signals",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Signals & Systems",
+        "Signals & Systems",
+        "Sampling",
+        "Nyquist Rate",
+        "Periodic Signals"
+      ],
+      "text": "Let $x_c(t)$ be any continuous-time periodic signal with period $T$. It is sampled uniformly with a sampling period $T_s$ where $T_s \\neq T$, resulting in the discrete sequence $x[n] = x_c(nT_s)$, where $n$ is an integer. Which one of the following statements is correct about $x[n]$?",
+      "question_images": [],
+      "options": {
+        "A": "$x[n]$ will always be periodic with period $\\frac{T}{T_s}$ for all values of $\\frac{T}{T_s}$",
+        "B": "$x[n]$ will always be periodic with period $1$ for all values of $\\frac{T}{T_s}$",
+        "C": "$x[n]$ will always be periodic",
+        "D": "$x[n]$ will be periodic if and only if $\\frac{T}{T_s}$ is a rational number"
+      },
+      "option_images": {},
+      "answer": "D",
+      "nat_data": null,
+      "marks": 1,
+      "negativeMarks": 0.33,
+      "explanation": "$x_c(t) = \\sin\\omega_0 t$, FTP: $T$\nSampling $t = nT_s$:\n$$x(n) = \\sin\\omega_0 nT_s = \\sin(\\omega_0 T_s)n = \\sin\\omega_0' n$$\nFor periodicity of $x(n)$:\n$$\\frac{2\\pi}{\\omega_0'} = \\text{rational number}$$\n$$\\Rightarrow \\frac{2\\pi}{\\omega_0 T_s} = \\text{rational number}$$\n$$\\Rightarrow \\frac{2\\pi}{\\frac{2\\pi}{T} \\cdot T_s} = \\text{rational number}$$\n$$\\Rightarrow \\frac{T}{T_s} = \\text{rational number.}$$",
+      "solution_images": []
+    },
+    {
+      "id": "gate-2026-ee-q36",
+      "num": 36,
+      "type": "mcq",
+      "section": "Section B: Technical (EE & Engg Maths)",
+      "subject": "Signals & Systems",
+      "topic": "Fourier Series - Waveform Symmetry & Coefficients",
+      "tags": [
+        "GATE 2026",
+        "GATE EE",
+        "Signals & Systems",
+        "Signals & Systems",
+        "Fourier Series",
+        "Odd Symmetry",
+        "Harmonics"
+      ],
+      "text": "A time-limited waveform $g(x)$ is specified as follows:\n$$g(x) = \\begin{cases} -k, & -\\pi < x \\le 0 \\\\ +k, & 0 < x \\le \\pi \\\\ 0, & \\text{otherwise} \\end{cases}$$\nA new waveform $f(x)$ is constructed from $g(x)$ as follows:\n$$f(x) = \\sum_{n=-\\infty}^{\\infty} g(x + 2\\pi n), \\text{ for all } x \\in \\mathbb{R}$$\nThe sum of the coefficients of the third harmonics of the sine and cosine terms in the trigonometric Fourier series expansion of $f(x)$ is $\\frac{2}{3\\pi}$. What is the value of $k$?",
+      "question_images": [],
+      "options": {
+        "A": "$1$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{1}{3}$",
+        "D": "$\\frac{1}{4}$"
+      },
+      "option_images": {},
+      "answer": "B",
+      "nat_data": null,
+      "marks": 2,
+      "negativeMarks": 0.66,
+      "explanation": "Since $g(x)$ is an odd signal, it will contain only sine terms, i.e., $a_n = 0$ (where $\\omega_0 = \\frac{2\\pi}{T_0} = \\frac{2\\pi}{2\\pi} = 1$).\n$\\therefore a_3 = 0$, where $a_3$ is the coefficient of the $3^{\\text{rd}}$ harmonic cosine term.\nNow,\n$$b_n = \\frac{2}{T_0} \\int_{-T_0/2}^{T_0/2} g(x) \\cdot \\sin(n\\omega_0 x)\\, dx = \\frac{2}{2\\pi} \\int_{-\\pi}^{\\pi} g(x) \\cdot \\sin(nx)\\, dx = \\frac{1}{\\pi} \\times 2 \\int_0^{\\pi} g(x) \\cdot \\sin(nx)\\, dx$$\n$$\\therefore b_3 = \\frac{2}{\\pi} \\int_0^{\\pi} K \\cdot \\sin(3x)\\, dx = \\frac{2K}{\\pi} \\left(\\frac{-\\cos 3x}{3}\\right)_0^{\\pi} = \\frac{2K}{3\\pi}[-(-1) + 1] = \\frac{4K}{3\\pi}$$\nGiven that $a_3 + b_3 = \\frac{2}{3\\pi}$:\n$$0 + \\frac{4K}{3\\pi} = \\frac{2}{3\\pi} \\Rightarrow K = \\frac{2}{4} = \\frac{1}{2} = 0.5$$",
+      "solution_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARcAAACACAMAAAAWGd2pAAAAwFBMVEX+/v4fGhfi4uFtaWevrq00LyxaV1RHQ0DLysmQjYy9vLt/fHugnpzX1tYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGaMj5AAAC7klEQVR42u3ciW6rMBCFYc94wyzv/7rXAyFqU4K4SWgD+Y+qpmoCiK/2mK12jhBCCCHkg9NdXj0UXxNmj66fXgUTS9T5J8HFkiW20vT5+os09ij5cJeUalsR9aX2oOR8NQkJFzfY7pfoYjCLPNTeFGRy+WiYEG0I8k7CteQ2uEwIQ0VJxUrNOCaFjIv1nVLLiyvead+K9SOrMcby4TB96CtAKyqNy9ZqYss47WJxmq2B5DBXnMzxiw0+IskO6TTOUgMuFr0c6M7Hu+pwWS3IEOCCCy644IILLrjgggsuBBdccMEFF1xwwQUXXHDB5YTR1ay6PLzk49v8xb+6v5+09uilri3p1xqTxrUlo759b9B1l11W6zwuuOCCCy644IILLrjgggsuG128PW/e7ex3PBeV6pKkob18TyOqcferEcdzKdJIeu3+X7/JAVxk4ZslRZGeuvtz1dIXUVyWym70uNxk/K/Tdu/h6HguXZ6KDC43w/TYUjQoLpwH4IILLu/sUqJ94fJjooSUW8XlAvPFJqS7H/nQXLzj0/UlWJoXtJdmXNOftpd5m80gzfCUi07KfqPL8tbGN/20Jn2D+hJ71/nn2ktwXZh2eoOLSpSla2fjm61G55vzjNO+2exis0+Nk58srrb1bgHtaC7XOiWqaaOLTa/Uyb3V9p0TPU17aaXu9FC2uNTPzfNwLa02Bpf6Xk/ikqPNzDZsc9HR8U59qe924s/SXuxR0fFx0S0utaz2d9uL1dzz9KP/Od61K/M+cd5461JiGy7zcP22S7ADp2Gv63bPnh+FnMPfnB/ZUBheeIftJOeNg02qJ4XrL7fdSFyS9jX7f4r7sPPnYn7F7djTuUTJOb/tePT7/ehysqK14qoEXG7S2JF2J7jcpIxb2O/+/VFd/DQVsAy4HOk8ABdccMEFF1xwweW9XNYmDEjrLo9Ob/AuLqtZnV9CHl7yAHu+U0v75OCCCy644IILLrjgggsuuBBCCCGEkN3yD0U3ED9rmAV3AAAAAElFTkSuQmCC"
+      ]
+    }
+  ]
+}

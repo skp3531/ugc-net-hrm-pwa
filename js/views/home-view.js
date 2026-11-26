@@ -67,6 +67,19 @@ export async function renderHomeView(container, router) {
         { label: 'RoW Clearances', query: 'Right of Way' },
         { label: 'ISO 55001 Asset Mgmt', query: 'ISO 55001' }
       ]
+    : exam?.id === 'gate'
+    ? [
+        { label: 'Electromagnetic Theory', query: 'Electromagnetic' },
+        { label: 'Vector Analysis', query: 'Vector' },
+        { label: 'Electrostatics', query: 'Electrostatics' },
+        { label: 'Electrical Machines', query: 'Electrical Machines' },
+        { label: 'Power Systems', query: 'Power Systems' },
+        { label: 'Electric Circuits', query: 'Electric Circuits' },
+        { label: 'Power Electronics', query: 'Power Electronics' },
+        { label: 'Engineering Mathematics', query: 'Engineering Mathematics' },
+        { label: 'Control Systems', query: 'Control Systems' },
+        { label: 'Signals & Systems', query: 'Signals & Systems' }
+      ]
     : [
         { label: 'Factories Act 1948', query: 'Factories Act' },
         { label: '4 Labour Codes 2019-20', query: 'Code on Wages' },
@@ -77,6 +90,23 @@ export async function renderHomeView(container, router) {
 
   container.innerHTML = `
     <div class="view-home animate-fade-in">
+      <!-- Target Examination Switcher Bar (Quick 1-Tap Switch) -->
+      <section class="home-exam-switcher-bar">
+        <div class="exam-switcher-header">
+          <span class="exam-switcher-label">Target Examination:</span>
+          <span class="active-badge" style="font-size: 11px; font-weight: 700; color: #e11d48;">Active: ${exam ? exam.badge : 'GATE 2026'}</span>
+        </div>
+        <div class="exam-switcher-pills">
+          ${catalog.exams.map(e => `
+            <button type="button" class="home-exam-pill ${e.id === activeExamId ? 'active' : ''}" data-exam-id="${e.id}">
+              <span class="pill-icon">${e.icon || '🎓'}</span>
+              <span>${e.name}</span>
+              ${e.id === 'gate' ? '<span class="pill-new-tag">NEW 2026</span>' : ''}
+            </button>
+          `).join('')}
+        </div>
+      </section>
+
       <!-- Top Streak & Gamification Level Banner -->
       <section class="home-gamification-strip">
         <div class="user-level-pill clickable" id="strip-goto-analytics" title="View Gamification & Analytics">
@@ -307,6 +337,24 @@ export async function renderHomeView(container, router) {
   `;
 
   // Attach event handlers
+  container.querySelectorAll('.home-exam-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const examId = btn.getAttribute('data-exam-id');
+      const selectedExam = catalog.exams.find(e => e.id === examId);
+      const subId = selectedExam?.subjects?.[0]?.id || '';
+      state.setActiveSubject(examId, subId);
+      const topSelect = document.getElementById('top-exam-select');
+      if (topSelect) topSelect.value = examId;
+      const topBadge = document.getElementById('top-bar-exam-badge');
+      if (topBadge) {
+        if (examId === 'gate') topBadge.textContent = 'GATE EE 2026';
+        else if (examId === 'powergrid') topBadge.textContent = 'POWERGRID';
+        else topBadge.textContent = 'UGC NET 55';
+      }
+      renderHomeView(container, router);
+    });
+  });
+
   document.getElementById('btn-switch-exam')?.addEventListener('click', () => {
     router.navigate('exams');
   });

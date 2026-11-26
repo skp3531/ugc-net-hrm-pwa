@@ -11,10 +11,16 @@
 
 import { state } from '../state.js';
 import { dataLoader } from '../data-loader.js';
-import { renderQuestionCard } from '../utils/renderer.js';
+import { renderQuestionCard, triggerMathTypeset, checkNatCorrectness } from '../utils/renderer.js';
 
 export async function renderMockView(container, router, params = {}) {
-  const filePath = params.file || 'data/ugc-net/hrm-code-55/mock-test-1.json';
+  let defaultMockFile = 'data/gate/ee/mock-gate-2026-ee.json';
+  if (state.settings.activeExam === 'ugc-net') {
+    defaultMockFile = 'data/ugc-net/hrm-code-55/mock-test-1.json';
+  } else if (state.settings.activeExam === 'powergrid') {
+    defaultMockFile = 'data/powergrid/mock-powergrid-standards.json';
+  }
+  const filePath = params.file || defaultMockFile;
 
   container.innerHTML = `
     <div class="view-loading">
@@ -315,6 +321,7 @@ export async function renderMockView(container, router, params = {}) {
     `;
 
     attachHandlers();
+    triggerMathTypeset(container);
   }
 
   function startTimer() {
@@ -359,16 +366,31 @@ export async function renderMockView(container, router, params = {}) {
   function attachHandlers() {
     const currentQ = questions[currentIndex];
     const currentResp = responses[currentQ.id];
+    const qType = (currentQ.type || '').toLowerCase();
 
-    // 1. Radio Option selection
+    // 1. Option selection (MCQ vs MSQ)
     container.querySelectorAll('.option-row').forEach(row => {
       row.addEventListener('click', () => {
         const key = row.getAttribute('data-key');
-        currentResp.answer = key;
-        currentResp.status = 'answered';
-
-        container.querySelectorAll('.option-row').forEach(r => r.classList.remove('is-selected'));
-        row.classList.add('is-selected');
+        if (qType === 'msq') {
+          let selected = Array.isArray(currentResp.answer)
+            ? [...currentResp.answer]
+            : (currentResp.answer ? [currentResp.answer] : []);
+          if (selected.includes(key)) {
+            selected = selected.filter(k => k !== key);
+          } else {
+            selected.push(key);
+          }
+          selected.sort();
+          currentResp.answer = selected.length > 0 ? selected : null;
+          currentResp.status = selected.length > 0 ? 'answered' : 'not_answered';
+          row.classList.toggle('is-selected', selected.includes(key));
+        } else {
+          currentResp.answer = key;
+          currentResp.status = 'answered';
+          container.querySelectorAll('.option-row').forEach(r => r.classList.remove('is-selected'));
+          row.classList.add('is-selected');
+        }
 
         state.saveActiveMock({
           paperId: mockData.paperId || filePath,
@@ -379,11 +401,29 @@ export async function renderMockView(container, router, params = {}) {
       });
     });
 
+    // NAT Input Field Listener
+    const natInput = container.querySelector(`#nat-input-${currentQ.id}`);
+    if (natInput) {
+      natInput.addEventListener('input', (e) => {
+        const val = e.target.value.trim();
+        currentResp.answer = val.length > 0 ? val : null;
+        currentResp.status = val.length > 0 ? 'answered' : 'not_answered';
+        state.saveActiveMock({
+          paperId: mockData.paperId || filePath,
+          timeRemaining,
+          responses,
+          currentIndex
+        });
+      });
+    }
+
     // 2. Clear Response button
     container.querySelector('#btn-cbt-clear')?.addEventListener('click', () => {
       currentResp.answer = null;
       currentResp.status = 'not_answered';
       container.querySelectorAll('.option-row').forEach(r => r.classList.remove('is-selected'));
+      const nInput = container.querySelector(`#nat-input-${currentQ.id}`);
+      if (nInput) nInput.value = '';
       persistSession();
       renderInterface();
     });
@@ -527,22 +567,42 @@ export async function renderMockView(container, router, params = {}) {
     if (timerInterval) clearInterval(timerInterval);
 
     // Compute marks & metrics
-    const marksPerQ = mockData.defaultMarks || 2;
+    const marksPerQ = mockData.defaultMarks || 1;
     const negMarks = mockData.negativeMarks || 0;
 
     let correctCount = 0;
     let wrongCount = 0;
     let unattemptedCount = 0;
+    let totalMarks = 0;
+    let maxMarks = 0;
     const questionResults = [];
     const topicStats = {};
 
     questions.forEach((q, idx) => {
       const resp = responses[q.id];
       const userAns = resp.answer;
-      const isCorrect = (userAns === q.answer);
-      const isAttempted = !!userAns;
+      const qType = (q.type || '').toLowerCase();
+      const isAttempted = (userAns !== null && userAns !== undefined && String(userAns).length > 0);
 
-      const topic = q.topic || 'General';
+      let isCorrect = false;
+      if (isAttempted) {
+        if (qType === 'nat') {
+          isCorrect = checkNatCorrectness(userAns, q);
+        } else if (qType === 'msq') {
+          const uKeys = Array.isArray(userAns) ? userAns.slice().sort().join(',') : String(userAns).split(',').map(s=>s.trim()).sort().join(',');
+          const aKeys = Array.isArray(q.answer) ? q.answer.slice().sort().join(',') : String(q.answer).trim();
+          isCorrect = (uKeys === aKeys);
+        } else {
+          isCorrect = (userAns === q.answer);
+        }
+      }
+
+      const qMarks = q.marks !== undefined ? q.marks : marksPerQ;
+      const qNeg = (qType === 'msq' || qType === 'nat') ? 0 : (q.negativeMarks !== undefined ? q.negativeMarks : negMarks);
+
+      maxMarks += qMarks;
+
+      const topic = q.subject || q.topic || 'General';
       if (!topicStats[topic]) {
         topicStats[topic] = { total: 0, correct: 0, wrong: 0 };
       }
@@ -552,9 +612,11 @@ export async function renderMockView(container, router, params = {}) {
         if (isCorrect) {
           correctCount++;
           topicStats[topic].correct++;
+          totalMarks += qMarks;
         } else {
           wrongCount++;
           topicStats[topic].wrong++;
+          totalMarks -= qNeg;
         }
 
         // Record in state for global stats & auto-collect mistakes
@@ -562,7 +624,7 @@ export async function renderMockView(container, router, params = {}) {
           isCorrect,
           question: q,
           paperId: mockData.paperId || filePath,
-          selectedOption: userAns
+          selectedOption: Array.isArray(userAns) ? userAns.join(',') : userAns
         });
       } else {
         unattemptedCount++;
@@ -577,8 +639,6 @@ export async function renderMockView(container, router, params = {}) {
       });
     });
 
-    const totalMarks = (correctCount * marksPerQ) - (wrongCount * negMarks);
-    const maxMarks = totalQuestions * marksPerQ;
     const timeTaken = totalSeconds - timeRemaining;
     const accuracy = (correctCount + wrongCount) > 0 ? Math.round((correctCount / (correctCount + wrongCount)) * 100) : 0;
 

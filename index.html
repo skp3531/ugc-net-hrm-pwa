@@ -20,10 +20,28 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/app.css?v=2.0.0" />
-  <link rel="stylesheet" href="css/components.css?v=2.0.0" />
-  <link rel="stylesheet" href="css/nta-mock.css?v=2.0.0" />
-  <link rel="stylesheet" href="css/dark-mode.css?v=2.0.0" />
+  <link rel="stylesheet" href="css/app.css?v=2.2.0" />
+  <link rel="stylesheet" href="css/components.css?v=2.2.0" />
+  <link rel="stylesheet" href="css/nta-mock.css?v=2.2.0" />
+  <link rel="stylesheet" href="css/dark-mode.css?v=2.2.0" />
+
+  <!-- KaTeX & MathJax Mathematical Typography Support (GATE / ESE Engineering Formulas) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
   <!-- PWA Install Banner (Triggers via beforeinstallprompt) -->
@@ -40,14 +58,23 @@
 
   <!-- Sticky Top App Bar -->
   <header class="app-top-bar" id="main-top-bar">
-    <div class="top-bar-brand">
+    <div class="top-bar-brand" id="top-bar-brand" style="cursor: pointer;" title="Pariksha Exam Prep">
       <div class="brand-icon-wrap">
         <img src="icons/favicon.svg" alt="Pariksha Logo" class="brand-logo-img" />
       </div>
       <div>
         <span class="brand-name">PARIKSHA</span>
-        <span class="brand-badge">UGC NET 55</span>
+        <span class="brand-badge" id="top-bar-exam-badge">Electrical Prep</span>
       </div>
+    </div>
+
+    <!-- Quick Exam Switcher Dropdown in Top Bar -->
+    <div class="top-bar-exam-picker">
+      <select id="top-exam-select" class="top-exam-select" aria-label="Select Target Exam" title="Switch Target Exam">
+        <option value="gate" selected>⚡ Electrical Prep (GATE EE)</option>
+        <option value="ugc-net">🎓 UGC NET 55</option>
+        <option value="powergrid">⚡ POWERGRID</option>
+      </select>
     </div>
 
     <div class="top-bar-actions">
@@ -94,6 +121,6 @@
   </nav>
 
   <!-- Application Controller Module -->
-  <script type="module" src="js/app.js?v=2.0.0"></script>
+  <script type="module" src="js/app.js?v=2.2.0"></script>
 </body>
 </html>

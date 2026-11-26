@@ -2,9 +2,193 @@
   "version": "1.0.1",
   "appName": "Pariksha PWA - UGC NET HRM & Competitive Exams",
   "updatedAt": "2026-11-26",
-  "defaultExam": "ugc-net",
-  "defaultSubject": "hrm-code-55",
+  "defaultExam": "gate",
+  "defaultSubject": "gate-ee",
   "exams": [
+    {
+      "id": "gate",
+      "name": "Electrical Prep",
+      "fullName": "Electrical Engineering Preparation (GATE / ESE / PSUs)",
+      "icon": "⚡",
+      "badge": "Electrical Prep",
+      "accentColor": "#e11d48",
+      "subjects": [
+        {
+          "id": "gate-ee",
+          "name": "Electrical Engineering (EE)",
+          "code": "GATE-EE",
+          "paper": "GATE 2026 Forenoon Session",
+          "description": "Complete GATE 2026 Electrical Engineering question bank with official answers, step-by-step LaTeX derivations, circuit schematics, and granular subject-wise practice modules.",
+          "stats": {
+            "pyqCount": 1,
+            "mcqCount": 11,
+            "mockCount": 2,
+            "notesCount": 1
+          },
+          "categories": {
+            "pyq": [
+              {
+                "id": "pyq-gate-2026-ee",
+                "title": "GATE 2026 Electrical Engineering (EE) Solved Paper",
+                "subtitle": "Official Forenoon Session Solved Paper (All 65 Questions with LaTeX Formulas, Diagrams & Full Step-by-Step Solutions)",
+                "totalQuestions": 65,
+                "durationMinutes": 180,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/pyq-gate-2026-ee.json"
+              }
+            ],
+            "mcq": [
+              {
+                "id": "mcq-electromagnetic-theory",
+                "title": "Electromagnetic Theory: Vector Analysis & Electrostatics Practice",
+                "subtitle": "GATE & ESE Objective Practice Questions with Vector Diagrams & Detailed Explanations",
+                "totalQuestions": 15,
+                "durationMinutes": 30,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0.66,
+                "file": "data/gate/ee/mcq-electromagnetic-theory.json"
+              },
+              {
+                "id": "mcq-gate-ee-analog-digital",
+                "title": "GATE EE: Analog & Digital Electronics Practice",
+                "subtitle": "Op-Amps, Linear Regulators, Boolean Logic & MOSFET Gates",
+                "totalQuestions": 4,
+                "durationMinutes": 15,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-analog-digital.json"
+              },
+              {
+                "id": "mcq-gate-ee-circuits",
+                "title": "GATE EE: Electric Circuits & Measurements Practice",
+                "subtitle": "Network Theorems, Transient Analysis, Two-Port Networks & Bridges",
+                "totalQuestions": 8,
+                "durationMinutes": 24,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-circuits.json"
+              },
+              {
+                "id": "mcq-gate-ee-control-systems",
+                "title": "GATE EE: Control Systems Practice",
+                "subtitle": "Bode Plots, Time Response, State Space Controllability & Observability",
+                "totalQuestions": 4,
+                "durationMinutes": 15,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-control-systems.json"
+              },
+              {
+                "id": "mcq-gate-ee-electromagnetics",
+                "title": "GATE EE: Electromagnetic Fields Practice",
+                "subtitle": "Electrostatics, Magnetostatics, Lorentz Force & Faraday's Law",
+                "totalQuestions": 4,
+                "durationMinutes": 15,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-electromagnetics.json"
+              },
+              {
+                "id": "mcq-gate-ee-general-aptitude",
+                "title": "GATE EE: General Aptitude Practice",
+                "subtitle": "Verbal Ability, Quantitative Aptitude, Spatial Reasoning & Logic Puzzles",
+                "totalQuestions": 10,
+                "durationMinutes": 30,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-general-aptitude.json"
+              },
+              {
+                "id": "mcq-gate-ee-machines",
+                "title": "GATE EE: Electrical Machines Subject Practice",
+                "subtitle": "Transformers, Induction & Synchronous Machines with Detailed Solutions",
+                "totalQuestions": 6,
+                "durationMinutes": 18,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-machines.json"
+              },
+              {
+                "id": "mcq-gate-ee-maths",
+                "title": "GATE EE: Engineering Mathematics Practice",
+                "subtitle": "Linear Algebra, Calculus, Differential Equations, Complex Variables & Probability",
+                "totalQuestions": 11,
+                "durationMinutes": 33,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-maths.json"
+              },
+              {
+                "id": "mcq-gate-ee-power-electronics",
+                "title": "GATE EE: Power Electronics & Drives Practice",
+                "subtitle": "Rectifiers, Inverters, DC-DC Boost Converters & Thyristor Commutation",
+                "totalQuestions": 8,
+                "durationMinutes": 24,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-power-electronics.json"
+              },
+              {
+                "id": "mcq-gate-ee-power-systems",
+                "title": "GATE EE: Power Systems Subject Practice",
+                "subtitle": "Load Flow, Stability, Transmission Lines, Faults & Protection",
+                "totalQuestions": 7,
+                "durationMinutes": 21,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-power-systems.json"
+              },
+              {
+                "id": "mcq-gate-ee-signals-systems",
+                "title": "GATE EE: Signals & Systems Practice",
+                "subtitle": "Continuous & Discrete-Time Signals, Z-Transform, Fourier Series & Sampling",
+                "totalQuestions": 3,
+                "durationMinutes": 15,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mcq-gate-ee-signals-systems.json"
+              }
+            ],
+            "mock": [
+              {
+                "id": "mock-electromagnetic-theory",
+                "title": "GATE EE: Electromagnetic Field Theory Full Mock Test",
+                "subtitle": "Computer Based Test (CBT) Simulator - Time Bound 30 Mins · 10 High-Yield Questions",
+                "totalQuestions": 10,
+                "durationMinutes": 30,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0.66,
+                "file": "data/gate/ee/mock-electromagnetic-theory.json"
+              },
+              {
+                "id": "mock-gate-2026-ee",
+                "title": "GATE 2026 Electrical Engineering Full-Length CBT Mock",
+                "subtitle": "Complete 3-Hour 65-Question CBT Exam Simulator with Official Marking Scheme (+1/-0.33, +2/-0.66, MSQ & NAT)",
+                "totalQuestions": 65,
+                "durationMinutes": 180,
+                "marksPerQuestion": 1,
+                "negativeMarks": 0.33,
+                "file": "data/gate/ee/mock-gate-2026-ee.json"
+              }
+            ],
+            "notes": [
+              {
+                "id": "notes-electromagnetic-theory",
+                "title": "Electromagnetic Theory: Vector Analysis & Electrostatics",
+                "subtitle": "MADE EASY Publications · GATE, ESE (IES) & PSUs · Comprehensive Theory, Formulations, SVG Diagrams & 23 Worked Examples",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/gate/ee/notes-electromagnetic-theory.json",
+                "readTime": "35 min read"
+              }
+            ]
+          }
+        }
+      ]
+    },
     {
       "id": "ugc-net",
       "name": "UGC NET",

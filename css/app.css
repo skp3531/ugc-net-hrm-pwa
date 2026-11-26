@@ -421,3 +421,109 @@ body.is-offline::before {
   font-size: 14px;
   padding: 40px 16px;
 }
+
+/* Quick Exam Picker in Top Bar */
+.top-bar-exam-picker {
+  display: flex;
+  align-items: center;
+  margin: 0 8px;
+}
+
+.top-exam-select {
+  height: 32px;
+  padding: 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #e11d48;
+  background: rgba(225, 29, 72, 0.1);
+  border: 1.5px solid #e11d48;
+  border-radius: var(--radius-full);
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.top-exam-select:focus {
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.25);
+}
+
+/* Home Exam Switcher Pills Bar */
+.home-exam-switcher-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.exam-switcher-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exam-switcher-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.exam-switcher-pills {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.home-exam-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--bg-surface-elevated);
+  border: 1.5px solid var(--border-subtle);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.home-exam-pill:hover {
+  border-color: #e11d48;
+  color: var(--text-main);
+  transform: translateY(-1px);
+}
+
+.home-exam-pill.active {
+  background: #e11d48;
+  color: #ffffff;
+  border-color: #e11d48;
+  box-shadow: 0 3px 10px rgba(225, 29, 72, 0.35);
+}
+
+.home-exam-pill.active .pill-new-tag {
+  background: #ffffff;
+  color: #e11d48;
+}
+
+.pill-new-tag {
+  font-size: 9.5px;
+  font-weight: 900;
+  background: #e11d48;
+  color: #ffffff;
+  padding: 1px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}

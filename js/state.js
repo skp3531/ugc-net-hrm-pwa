@@ -74,13 +74,21 @@ class AppState {
     this.settings = this.getStorage(STORAGE_KEYS.SETTINGS, {
       theme: 'light',
       fontSize: 'md',
-      activeExam: 'ugc-net',
-      activeSubject: 'hrm-code-55',
+      activeExam: 'gate',
+      activeSubject: 'gate-ee',
       haptics: true,
       examDate: null,
       weeklyGoal: 50,
       monthlyGoal: 200
     });
+    try {
+      if (!localStorage.getItem('pariksha_exam_v2_gate')) {
+        this.settings.activeExam = 'gate';
+        this.settings.activeSubject = 'gate-ee';
+        localStorage.setItem('pariksha_exam_v2_gate', 'true');
+        this.setStorage(STORAGE_KEYS.SETTINGS, this.settings);
+      }
+    } catch (e) {}
     if (!this.settings.theme || !this.settings.userSetTheme) {
       this.settings.theme = 'light';
     }
@@ -218,8 +226,13 @@ class AppState {
   setActiveSubject(examId, subjectId) {
     this.settings.activeExam = examId;
     this.settings.activeSubject = subjectId;
+    try { localStorage.setItem('pariksha_user_selected_exam', 'true'); } catch (e) {}
     this.setStorage(STORAGE_KEYS.SETTINGS, this.settings);
     this.notify('exam_changed', { examId, subjectId });
+  }
+
+  setExam(examId, subjectId) {
+    return this.setActiveSubject(examId, subjectId);
   }
 
   // ========== Exam Countdown ==========

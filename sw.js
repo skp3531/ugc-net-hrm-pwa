@@ -4,7 +4,7 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v2.0.0';
+const CACHE_VERSION = 'pariksha-v2.2.0';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 
@@ -37,6 +37,21 @@ const RAW_ASSETS = [
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
   'data/catalog.json',
+  'data/gate/ee/notes-electromagnetic-theory.json',
+  'data/gate/ee/mcq-electromagnetic-theory.json',
+  'data/gate/ee/mock-electromagnetic-theory.json',
+  'data/gate/ee/pyq-gate-2026-ee.json',
+  'data/gate/ee/mock-gate-2026-ee.json',
+  'data/gate/ee/mcq-gate-ee-machines.json',
+  'data/gate/ee/mcq-gate-ee-power-systems.json',
+  'data/gate/ee/mcq-gate-ee-circuits.json',
+  'data/gate/ee/mcq-gate-ee-power-electronics.json',
+  'data/gate/ee/mcq-gate-ee-maths.json',
+  'data/gate/ee/mcq-gate-ee-control-systems.json',
+  'data/gate/ee/mcq-gate-ee-signals-systems.json',
+  'data/gate/ee/mcq-gate-ee-analog-digital.json',
+  'data/gate/ee/mcq-gate-ee-electromagnetics.json',
+  'data/gate/ee/mcq-gate-ee-general-aptitude.json',
   'data/ugc-net/hrm-code-55/pyq-dec-2024.json',
   'data/ugc-net/hrm-code-55/pyq-june-2025.json',
   'data/ugc-net/hrm-code-55/pyq-dec-2025.json',

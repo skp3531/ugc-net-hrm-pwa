@@ -1,0 +1,139 @@
+/**
+ * Pariksha Service Worker
+ * Version: 1.0.0
+ * Provides offline-first caching for Indian Competitive Exam Prep PWA
+ */
+
+const CACHE_VERSION = 'pariksha-v1.0.3';
+const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
+const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
+
+const CORE_ASSETS = [
+  '/',
+  '/index.html',
+  '/manifest.json',
+  '/css/app.css',
+  '/css/components.css',
+  '/css/nta-mock.css',
+  '/css/dark-mode.css',
+  '/js/app.js',
+  '/js/state.js',
+  '/js/data-loader.js',
+  '/js/utils/renderer.js',
+  '/js/utils/pwa.js',
+  '/js/views/home-view.js',
+  '/js/views/exams-view.js',
+  '/js/views/reader-view.js',
+  '/js/views/mock-view.js',
+  '/js/views/result-view.js',
+  '/js/views/notes-view.js',
+  '/js/views/saved-view.js',
+  '/js/views/search-view.js',
+  '/icons/favicon.svg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
+  '/icons/icon-maskable-512.png',
+  '/data/catalog.json',
+  '/data/ugc-net/hrm-code-55/pyq-june-2025.json',
+  '/data/ugc-net/hrm-code-55/pyq-dec-2025.json',
+  '/data/ugc-net/hrm-code-55/mcq-labour-laws.json',
+  '/data/ugc-net/hrm-code-55/mock-test-1.json',
+  '/data/ugc-net/hrm-code-55/notes-labour-codes.json'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(STATIC_CACHE).then((cache) => {
+      console.log('[SW] Pre-caching core application shell & seed data');
+      return cache.addAll(CORE_ASSETS).catch((err) => {
+        console.warn('[SW] Some assets failed to precache during install:', err);
+      });
+    }).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) => {
+      return Promise.all(
+        keys.map((key) => {
+          if (key !== STATIC_CACHE && key !== DATA_CACHE) {
+            console.log('[SW] Deleting legacy cache:', key);
+            return caches.delete(key);
+          }
+        })
+      );
+    }).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  const url = new URL(request.url);
+
+  // Only handle GET requests and http/https schemes
+  if (request.method !== 'GET' || !url.protocol.startsWith('http')) {
+    return;
+  }
+
+  // 1. Navigation requests (HTML SPA fallback)
+  if (request.mode === 'navigate') {
+    event.respondWith(
+      fetch(request).catch(async () => {
+        const cache = await caches.open(STATIC_CACHE);
+        return cache.match('/index.html') || cache.match('/');
+      })
+    );
+    return;
+  }
+
+  // 2. Data JSON files (Network-First with Cache Fallback: ensures latest papers appear instantly)
+  if (url.pathname.endsWith('.json') || url.pathname.includes('/data/')) {
+    event.respondWith(
+      fetch(request)
+        .then(async (networkResponse) => {
+          if (networkResponse && networkResponse.status === 200) {
+            const cache = await caches.open(DATA_CACHE);
+            cache.put(request, networkResponse.clone());
+          }
+          return networkResponse;
+        })
+        .catch(async () => {
+          console.warn('[SW] Offline/Network failed for JSON, falling back to cache:', url.pathname);
+          const cache = await caches.open(DATA_CACHE);
+          const cached = await cache.match(request, { ignoreSearch: true });
+          if (cached) return cached;
+          const staticCache = await caches.open(STATIC_CACHE);
+          return staticCache.match(url.pathname, { ignoreSearch: true });
+        })
+    );
+    return;
+  }
+
+  // 3. Static Assets (CSS, JS, Fonts, Icons) - Cache-First with Network fallback
+  event.respondWith(
+    caches.match(request).then(async (cachedResponse) => {
+      if (cachedResponse) {
+        return cachedResponse;
+      }
+      try {
+        const networkResponse = await fetch(request);
+        if (networkResponse && networkResponse.status === 200) {
+          const cache = await caches.open(STATIC_CACHE);
+          cache.put(request, networkResponse.clone());
+        }
+        return networkResponse;
+      } catch (err) {
+        console.warn('[SW] Offline asset fetch failed:', request.url);
+        // Fallback for icons or styles if available
+        return cachedResponse;
+      }
+    })
+  );
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});

@@ -1,0 +1,100 @@
+{
+  "id": "notes-labour-codes",
+  "title": "Master Revision Notes: 4 Labour Codes & Statutory Acts",
+  "subtitle": "High-Yield Summary, Quick Comparison Tables & Section Cheat Sheet for UGC NET HRM (Code 55)",
+  "exam": "UGC NET",
+  "subject": "HRM & Labour Welfare (Code 55)",
+  "author": "Pariksha Prep Editorial Team",
+  "lastUpdated": "2026",
+  "sections": [
+    {
+      "id": "sec-01",
+      "title": "1. Overview of 4 New Labour Codes (2019-2020)",
+      "badge": "Labour Law Reforms",
+      "content": "In a historic consolidation, Parliament amalgamated 29 disparate Central Labour Enactments into four unified modern Labour Codes to streamline compliance, enhance worker social security, and simplify industrial relations.",
+      "tables": [
+        {
+          "caption": "Table 1: The 4 New Labour Codes at a Glance",
+          "headers": ["Code Name", "Date of Presidential Assent", "Number of Laws Subsumed", "Key Central Acts Repealed"],
+          "rows": [
+            [
+              "Code on Wages, 2019",
+              "08 August 2019",
+              "4 Acts",
+              "Payment of Wages Act 1936, Minimum Wages Act 1948, Payment of Bonus Act 1965, Equal Remuneration Act 1976"
+            ],
+            [
+              "Industrial Relations Code, 2020",
+              "28 September 2020",
+              "3 Acts",
+              "Trade Unions Act 1926, Industrial Employment (Standing Orders) Act 1946, Industrial Disputes Act 1947"
+            ],
+            [
+              "Code on Social Security, 2020",
+              "28 September 2020",
+              "9 Acts",
+              "EPF Act 1952, ESI Act 1948, Maternity Benefit Act 1961, Payment of Gratuity Act 1972, Employees' Compensation Act 1923, Cine Workers, Unorganized Workers Act 2008"
+            ],
+            [
+              "Occupational Safety, Health & Working Conditions Code, 2020 (OSHWC)",
+              "28 September 2020",
+              "13 Acts",
+              "Factories Act 1948, Mines Act 1952, Dock Workers Act, Contract Labour (R&A) Act 1970, Inter-State Migrant Workmen Act 1979, Building & Construction Workers Act"
+            ]
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Uniform 50% Wage Rule: Allowances cannot exceed 50% of total CTC; any excess is treated as basic wages for calculating PF, Gratuity, and Bonus.",
+        "National Floor Wage: Central Government fixes floor wages; State minimum wage rates cannot fall below this floor.",
+        "Fixed-Term Employment (FTE): Statutorily recognized across all sectors with equal wages, leave, and pro-rata gratuity (1 year continuous service)."
+      ]
+    },
+    {
+      "id": "sec-02",
+      "title": "2. High-Yield Statutory Thresholds Cheat Sheet",
+      "badge": "Exam Cheat Sheet",
+      "content": "Memorize these crucial numerical thresholds frequently tested in Paper II (Code 55):",
+      "tables": [
+        {
+          "caption": "Table 2: Crucial Statutory Amenity & Provision Thresholds",
+          "headers": ["Statutory Facility / Requirement", "Factories Act, 1948", "New Labour Codes (OSHWC / IR Code)"],
+          "rows": [
+            ["Definition of Factory (With Power)", "10 workers [Sec 2(m)(i)]", "20 workers [OSHWC Sec 2(w)(i)]"],
+            ["Definition of Factory (Without Power)", "20 workers [Sec 2(m)(ii)]", "40 workers [OSHWC Sec 2(w)(ii)]"],
+            ["Welfare Officer appointment", "500 or more workers [Sec 49]", "250 or more workers (OSHWC)"],
+            ["Safety Officer appointment", "1,000 or more workers [Sec 40B]", "500 or more (factory) / 250 (mines)"],
+            ["Canteen Facility", "More than 250 workers [Sec 46]", "100 or more workers"],
+            ["Rest Shelters & Lunch Rooms", "More than 150 workers [Sec 47]", "More than 50 workers"],
+            ["Crèche Facility", "More than 30 women workers [Sec 48]", "50 or more workers (all genders)"],
+            ["Ambulance Room", "More than 500 workers [Sec 45]", "500 or more workers"],
+            ["Standing Orders Applicability", "100 or more workers [Sec 1(3)]", "300 or more workers [IR Code Sec 28]"],
+            ["Prior Govt Permission for Lay-off, Retrenchment, Closure", "100 or more workers [Sec 25K]", "300 or more workers [IR Code Sec 77]"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "title": "3. Essential Theories of HRM, OB & Industrial Relations",
+      "badge": "Theorists Matrix",
+      "content": "Quick revision matrix of seminal thinkers, models, and paradigms essential for matching questions:",
+      "tables": [
+        {
+          "caption": "Table 3: Core Theorists & Seminal Paradigms",
+          "headers": ["Theorist", "Key Model / Concept", "Core Principle for Exam"],
+          "rows": [
+            ["John T. Dunlop (1958)", "Industrial Relations Systems (IRS)", "Actors (Management, Workers, Government), Contexts (Tech, Market, Power), Shared Ideology, Web of Rules."],
+            ["Frederick Herzberg", "Two-Factor / Motivation-Hygiene", "Hygiene (Extrinsic - salary, policy, supervision) prevent dissatisfaction; Motivators (Intrinsic - growth, achievement, recognition) stimulate satisfaction."],
+            ["Victor Vroom", "Expectancy Theory (VIE)", "Motivation = Expectancy (E->P) × Instrumentality (P->O) × Valence (Value of outcome). Multiplicative model."],
+            ["David McClelland", "Acquired Needs Theory", "Three basic needs: Achievement (nAch), Affiliation (nAff), and Power (nPow). Assessed via TAT projective test."],
+            ["Clayton Alderfer", "ERG Theory", "Existence, Relatedness, Growth. Introduced the 'Frustration-Regression' principle unlike Maslow's rigid hierarchy."],
+            ["Robert Blake & Jane Mouton", "Managerial Grid", "(1,1) Impoverished; (9,1) Task / Authority; (1,9) Country Club; (5,5) Middle Road; (9,9) Team Management."],
+            ["Edwin B. Flippo", "Operative vs Managerial HRM", "Managerial: PODC. Operative: Procurement, Development, Compensation, Integration, Maintenance."],
+            ["Sydney & Beatrice Webb", "Industrial Democracy (1897)", "Three devices of trade unionism: Mutual Insurance, Collective Bargaining, and Legal Enactment."]
+          ]
+        }
+      ]
+    }
+  ]
+}

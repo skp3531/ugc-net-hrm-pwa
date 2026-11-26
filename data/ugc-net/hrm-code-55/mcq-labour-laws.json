@@ -1,0 +1,320 @@
+{
+  "examId": "ugc-net",
+  "subjectId": "hrm-code-55",
+  "paperId": "mcq-labour-laws",
+  "title": "Topic-wise Practice: Labour Legislations & New Codes",
+  "subtitle": "Detailed Practice Questions with Instant Explanations & Section Citations",
+  "defaultMarks": 2,
+  "negativeMarks": 0,
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "id": "mcq-ll-01",
+      "num": 1,
+      "type": "mcq",
+      "topic": "Factories Act 1948",
+      "text": "As per Section 40B of the Factories Act, 1948, in every factory wherein how many or more workers are ordinarily employed, the occupier shall employ such number of Safety Officers as may be prescribed?",
+      "options": {
+        "A": "500 or more workers",
+        "B": "1,000 or more workers",
+        "C": "250 or more workers",
+        "D": "100 or more workers"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 40B of the Factories Act, 1948, the occupier must employ one or more Safety Officers if: (1) 1,000 or more workers are ordinarily employed, or (2) in any manufacturing process or operation which carries risk of bodily injury, poisoning, or disease or any other hazard to health. Note: Welfare Officers are required at 500 or more workers (Section 49), Canteen at 250 workers (Section 46), Rest rooms/Shelters at 150 workers (Section 47), and Crèche at 30 or more women workers (Section 48)."
+    },
+    {
+      "id": "mcq-ll-02",
+      "num": 2,
+      "type": "match",
+      "topic": "Factories Act Statutory Welfare Thresholds",
+      "text": "Match the statutory welfare amenity under the Factories Act, 1948 (List-I) with its minimum employee threshold requirement (List-II):",
+      "table": {
+        "list1Title": "List-I (Statutory Welfare Facility)",
+        "list2Title": "List-II (Mandatory Worker Threshold)",
+        "pairs": [
+          { "item1": "A. Welfare Officer (Sec 49)", "item2": "I. 500 or more workers ordinarily employed" },
+          { "item1": "B. Canteen Facility (Sec 46)", "item2": "II. More than 250 workers ordinarily employed" },
+          { "item1": "C. Rest Shelters & Lunch Rooms (Sec 47)", "item2": "III. More than 150 workers ordinarily employed" },
+          { "item1": "D. Ambulance Room (Sec 45)", "item2": "IV. More than 500 workers ordinarily employed" }
+        ]
+      },
+      "prompt": "Select the correct combination from the options below:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-I, B-III, C-II, D-IV",
+        "D": "A-IV, B-II, C-I, D-III"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "• Welfare Officer: Section 49 -> 500 or more workers.\n• Canteen: Section 46 -> Exceeding 250 workers.\n• Rest Shelters / Lunch rooms: Section 47 -> Exceeding 150 workers.\n• Ambulance Room: Section 45(4) -> More than 500 workers.\n• Crèche: Section 48 -> Ordinarily employed more than 30 women workers."
+    },
+    {
+      "id": "mcq-ll-03",
+      "num": 3,
+      "type": "assertion-reason",
+      "topic": "Payment of Gratuity Act 1972",
+      "assertion": "Under the Payment of Gratuity Act, 1972, the condition of continuous service of five years is not necessary for the payment of gratuity where the termination of employment is due to death or disablement.",
+      "reason": "Gratuity is a statutory social security retirement benefit intended to provide financial cushioning to an employee or their nominees against unforeseen vulnerabilities.",
+      "prompt": "Choose the most appropriate option:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) correctly explains the rationale behind (A)",
+        "B": "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "As per the first proviso to Section 4(1) of the Payment of Gratuity Act, 1972, the completion of continuous service of five years shall not be necessary where the termination of the employment of any employee is due to death or disablement due to accident or disease. In case of death, gratuity is payable to nominees or legal heirs."
+    },
+    {
+      "id": "mcq-ll-04",
+      "num": 4,
+      "type": "statements",
+      "topic": "Social Security Code 2020",
+      "text": "Which of the following statements regarding the Code on Social Security, 2020 are correct?",
+      "statements": [
+        { "label": "A", "text": "It amalgamates 9 central labour acts including EPF Act, ESI Act, Maternity Benefit Act, and Payment of Gratuity Act." },
+        { "label": "B", "text": "For the first time, it provides statutory recognition and a Social Security Fund for 'Gig Workers' and 'Platform Workers'." },
+        { "label": "C", "text": "Aggregators (e.g. ride-sharing, food delivery) are required to contribute 1-2% of their annual turnover into the social security fund, capped at 5% of amount paid to workers." },
+        { "label": "D", "text": "The continuous service threshold for payment of gratuity to fixed-term employees has been reduced to one year (pro-rata basis)." }
+      ],
+      "prompt": "Choose the correct answer from the options given below:",
+      "options": {
+        "A": "A, B, C and D (All are correct)",
+        "B": "A and B only",
+        "C": "B, C and D only",
+        "D": "A, C and D only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "All four statements are correct features of the Code on Social Security, 2020: (1) Amalgamates 9 laws; (2) Explicit definitions for gig and platform workers; (3) Aggregators contribution 1-2% of turnover capped at 5% of aggregate payouts; (4) Fixed-term employees are entitled to gratuity on a pro-rata basis on completion of one year of continuous service."
+    },
+    {
+      "id": "mcq-ll-05",
+      "num": 5,
+      "type": "mcq",
+      "topic": "Code on Wages 2019",
+      "text": "Under the Code on Wages, 2019, who is empowered to fix the 'Floor Wage' taking into account minimum living standards of a worker across different geographical areas?",
+      "options": {
+        "A": "The Central Government",
+        "B": "The State Government",
+        "C": "The Central Advisory Board alone",
+        "D": "The National Industrial Tribunal"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 9 of the Code on Wages, 2019, the Central Government is empowered to fix the floor wage taking into account minimum living standards of a worker for different geographical areas. State governments cannot fix minimum wage rates lower than the national floor wage set by the Central Government."
+    },
+    {
+      "id": "mcq-ll-06",
+      "num": 6,
+      "type": "mcq",
+      "topic": "Industrial Relations Code 2020",
+      "text": "Under Chapter X (Special Provisions relating to Lay-off, Retrenchment and Closure) of the Industrial Relations Code, 2020, what is the revised worker threshold requiring prior permission of the appropriate Government?",
+      "options": {
+        "A": "300 or more workers",
+        "B": "100 or more workers",
+        "C": "500 or more workers",
+        "D": "250 or more workers"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Industrial Disputes Act, 1947 (Chapter V-B), the threshold was 100 or more workers. Under Section 77(1) of the Industrial Relations Code, 2020, this threshold has been raised to an industrial establishment in which not less than 300 workers are employed on an average per working day in the preceding twelve months."
+    },
+    {
+      "id": "mcq-ll-07",
+      "num": 7,
+      "type": "match",
+      "topic": "Labour Enactments & Enactment Years",
+      "text": "Match the historic Labour Acts in List-I with their respective years of enactment in List-II:",
+      "table": {
+        "list1Title": "List-I (Labour Act)",
+        "list2Title": "List-II (Enactment Year)",
+        "pairs": [
+          { "item1": "A. The Trade Unions Act", "item2": "I. 1926" },
+          { "item1": "B. The Payment of Wages Act", "item2": "II. 1936" },
+          { "item1": "C. The Industrial Employment (Standing Orders) Act", "item2": "III. 1946" },
+          { "item1": "D. The Minimum Wages Act", "item2": "IV. 1948" }
+        ]
+      },
+      "prompt": "Select the correct option:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-II, C-I, D-IV",
+        "D": "A-IV, B-III, C-II, D-I"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "• Trade Unions Act: 1926 (Act No. 16 of 1926)\n• Payment of Wages Act: 1936 (Act No. 4 of 1936)\n• Industrial Employment (Standing Orders) Act: 1946 (Act No. 20 of 1946)\n• Minimum Wages Act: 1948 (Act No. 11 of 1948)"
+    },
+    {
+      "id": "mcq-ll-08",
+      "num": 8,
+      "type": "mcq",
+      "topic": "Maternity Benefit Act 1961",
+      "text": "Following the Maternity Benefit (Amendment) Act, 2017, what is the maximum paid maternity leave entitlement for a woman employee with fewer than two surviving children?",
+      "options": {
+        "A": "26 weeks (out of which not more than 8 weeks preceding delivery)",
+        "B": "12 weeks (out of which not more than 6 weeks preceding delivery)",
+        "C": "18 weeks (out of which not more than 6 weeks preceding delivery)",
+        "D": "30 weeks (out of which not more than 10 weeks preceding delivery)"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Maternity Benefit (Amendment) Act, 2017 increased paid maternity leave from 12 weeks to 26 weeks for female employees having fewer than 2 surviving children (not more than 8 weeks shall precede the date of expected delivery). For women having two or more surviving children, the entitlement remains 12 weeks (not more than 6 weeks preceding delivery)."
+    },
+    {
+      "id": "mcq-ll-09",
+      "num": 9,
+      "type": "assertion-reason",
+      "topic": "Industrial Jurisprudence: Natural Justice",
+      "assertion": "A domestic enquiry conducted by an employer against a delinquent workman that violates the principle of 'Audi Alteram Partem' is void ab initio.",
+      "reason": "Natural justice requires that no person shall be condemned unheard and that reasonable opportunity to show cause and cross-examine witnesses must be provided.",
+      "prompt": "Evaluate the statements and choose the correct answer:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) is the exact legal basis of (A)",
+        "B": "Both (A) and (R) are correct but (R) is NOT the explanation of (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "In Indian industrial jurisprudence (e.g. Associated Cement Co. v. Their Workmen, Cooper Engineering case), domestic enquiries must strictly adhere to the two pillars of natural justice: (1) Nemo judex in causa sua (no one can be judge in their own cause) and (2) Audi alteram partem (hear the other side). Failure to provide charge-sheet, documents, or opportunity to cross-examine vitiates the enquiry."
+    },
+    {
+      "id": "mcq-ll-10",
+      "num": 10,
+      "type": "mcq",
+      "topic": "Employees Provident Fund Act 1952",
+      "text": "What is the statutory wage ceiling per month for mandatory coverage under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (as per current notification)?",
+      "options": {
+        "A": "₹15,000 per month",
+        "B": "₹21,000 per month",
+        "C": "₹25,000 per month",
+        "D": "₹10,000 per month"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The statutory wage ceiling for mandatory coverage under EPF is ₹15,000 per month (basic + DA). For ESIC (Employees' State Insurance Corporation), the current monthly wage ceiling is ₹21,000 per month (₹25,000 for persons with disabilities)."
+    },
+    {
+      "id": "mcq-ll-11",
+      "num": 11,
+      "type": "statements",
+      "topic": "Workmen Compensation Act 1923",
+      "text": "Under the Employee's Compensation Act, 1923, in which of the following cases is the employer NOT liable to pay compensation for personal injury caused to an employee by accident?",
+      "statements": [
+        { "label": "A", "text": "Injury does not result in total or partial disablement for a period exceeding three days." },
+        { "label": "B", "text": "Accident directly attributable to the employee being under the influence of drink or drugs." },
+        { "label": "C", "text": "Willful disobedience of an order expressly given or rule expressly framed for safety of employees." },
+        { "label": "D", "text": "Willful removal or disregard by the employee of any safety guard or device provided." }
+      ],
+      "prompt": "Choose the correct option:",
+      "options": {
+        "A": "A, B, C and D (All of the above exceptions apply, provided injury does not result in death)",
+        "B": "B and C only",
+        "C": "A and D only",
+        "D": "B, C and D only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 3(1) of the Employee's Compensation Act, 1923, proviso (a) and (b) state the employer is not liable if disablement does not exceed 3 days, or if caused by intoxication, willful disobedience of safety rules, or willful removal of safety guards (provided that these defense exceptions do NOT apply if the injury results in death or permanent total disablement)."
+    },
+    {
+      "id": "mcq-ll-12",
+      "num": 12,
+      "type": "mcq",
+      "topic": "Payment of Bonus Act 1965",
+      "text": "What is the statutory minimum and maximum percentage of bonus payable to an eligible employee under the Payment of Bonus Act, 1965 in an accounting year?",
+      "options": {
+        "A": "Minimum 8.33% and Maximum 20% of salary/wage earned",
+        "B": "Minimum 5% and Maximum 15%",
+        "C": "Minimum 10% and Maximum 25%",
+        "D": "Minimum 4% and Maximum 12%"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 10 of the Payment of Bonus Act, 1965, the statutory minimum bonus payable is 8.33% of the salary or wage earned by the employee or ₹100, whichever is higher, regardless of allocable surplus. Under Section 11, the maximum bonus payable in any accounting year is 20% of the salary or wage earned."
+    },
+    {
+      "id": "mcq-ll-13",
+      "num": 13,
+      "type": "match",
+      "topic": "Trade Union Federations & Political Affiliations",
+      "text": "Match the Central Trade Union Organizations (CTUOs) in List-I with their historical political affiliation / ideological lineage (List-II):",
+      "table": {
+        "list1Title": "List-I (Trade Union Organization)",
+        "list2Title": "List-II (Historical Alignment)",
+        "pairs": [
+          { "item1": "A. INTUC (Indian National Trade Union Congress)", "item2": "I. Indian National Congress (INC) - Founded 1947" },
+          { "item1": "B. AITUC (All India Trade Union Congress)", "item2": "II. Communist Party of India (CPI) - Founded 1920 (Lala Lajpat Rai first President)" },
+          { "item1": "C. BMS (Bharatiya Mazdoor Sangh)", "item2": "III. Rashtriya Swayamsevak Sangh (RSS) - Founded 1955 by Dattopant Thengadi" },
+          { "item1": "D. CITU (Centre of Indian Trade Unions)", "item2": "IV. Communist Party of India (Marxist) [CPI(M)] - Founded 1970" }
+        ]
+      },
+      "prompt": "Choose the correct pairing:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-IV, C-I, D-II",
+        "D": "A-I, B-IV, C-II, D-III"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "• INTUC: Founded on 3 May 1947, aligned with Indian National Congress.\n• AITUC: Oldest trade union federation, established on 31 October 1920 with Lala Lajpat Rai as first President, aligned with CPI.\n• BMS: Founded on 23 July 1955 by Dattopant Thengadi (Lokmanya Tilak's birthday).\n• CITU: Established in 1970 at Kolkata conference, affiliated with CPI(M)."
+    },
+    {
+      "id": "mcq-ll-14",
+      "num": 14,
+      "type": "mcq",
+      "topic": "Industrial Employment (Standing Orders) Act 1946",
+      "text": "Under the Industrial Employment (Standing Orders) Central Rules, what is the maximum duration for which a workman can be placed under suspension pending enquiry into charges of misconduct without receiving enhanced subsistence allowance?",
+      "options": {
+        "A": "90 days (Subsistence allowance is 50% for first 90 days, 75% thereafter if delay is not attributable to workman)",
+        "B": "30 days (Subsistence allowance is 25% for first 30 days)",
+        "C": "180 days (50% throughout)",
+        "D": "60 days (Flat rate allowance)"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 10A of the Industrial Employment (Standing Orders) Act, 1946, an employee suspended pending investigation or enquiry is entitled to subsistence allowance equal to 50% of wages for the first 90 days of suspension, and 75% of such wages for the remaining period if the delay is not directly attributable to the conduct of the workman."
+    },
+    {
+      "id": "mcq-ll-15",
+      "num": 15,
+      "type": "assertion-reason",
+      "topic": "Collective Bargaining & Tripartism",
+      "assertion": "Tripartism in India, epitomized by the Indian Labour Conference (ILC) and Standing Labour Committee (SLC), serves as the bedrock of democratic consensus building in labour policy.",
+      "reason": "The Code of Discipline in Industry (1958) was adopted unanimously at the 16th Indian Labour Conference to maintain industrial peace through voluntary moral obligations rather than coercive legal litigation.",
+      "prompt": "Evaluate the statements:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) is a primary historical milestone validating (A)",
+        "B": "Both (A) and (R) are correct but (R) is NOT related to (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Tripartism (Government, Employers, and Trade Unions) is modeled after ILO conventions. The 16th session of the Indian Labour Conference (Nainital, 1958) under Union Labour Minister Gulzari Lal Nanda adopted the historic Code of Discipline in Industry, symbolizing moral suasion and voluntary bipartite/tripartite cooperation."
+    }
+  ]
+}

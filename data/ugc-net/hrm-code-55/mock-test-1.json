@@ -1,0 +1,435 @@
+{
+  "examId": "ugc-net",
+  "subjectId": "hrm-code-55",
+  "paperId": "mock-test-1",
+  "title": "UGC NET Paper II Full-Length CBT Mock 01",
+  "subtitle": "NTA Style Computer Based Test (CBT) Simulator - Time Bound 40 Mins",
+  "durationMinutes": 40,
+  "defaultMarks": 2,
+  "negativeMarks": 0,
+  "totalQuestions": 20,
+  "instructions": [
+    "Total duration of this mock test is 40 minutes.",
+    "The clock will be set at the server/system and the countdown timer at the top right will display remaining time.",
+    "Each question carries +2 marks. There is NO negative marking for incorrect answers (standard UGC NET pattern).",
+    "Use the Question Palette on the right to navigate directly to any question number.",
+    "Palette Status Legend: Green = Answered, Red = Not Answered, Violet = Marked for Review, Grey = Not Visited.",
+    "Click 'Save & Next' to record your response and proceed to the next question."
+  ],
+  "questions": [
+    {
+      "id": "mock1-01",
+      "num": 1,
+      "type": "mcq",
+      "topic": "Human Resource Management",
+      "text": "Who among the following defined Human Resource Management as 'the planning, organizing, directing and controlling of the procurement, development, compensation, integration, maintenance and reproduction of human resources to the end that individual, organizational and societal objectives are accomplished'?",
+      "options": {
+        "A": "Edwin B. Flippo",
+        "B": "Michael Armstrong",
+        "C": "Gary Dessler",
+        "D": "Dale Yoder"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Edwin B. Flippo in his classic textbook 'Personnel Management' provided this comprehensive operational definition that divides HRM into managerial functions (PODC) and operative functions (procurement, development, compensation, integration, and maintenance)."
+    },
+    {
+      "id": "mock1-02",
+      "num": 2,
+      "type": "match",
+      "topic": "Management Thought & Classical Theorists",
+      "text": "Match the Pioneer of Management (List-I) with their Celebrated Contribution (List-II):",
+      "table": {
+        "list1Title": "List-I (Pioneer)",
+        "list2Title": "List-II (Contribution)",
+        "pairs": [
+          { "item1": "A. F.W. Taylor", "item2": "I. Scientific Management, Time & Motion Study, Differential Piece-Rate System" },
+          { "item1": "B. Henri Fayol", "item2": "II. 14 Administrative Principles of Management and POCCC functions" },
+          { "item1": "C. Max Weber", "item2": "III. Ideal Bureaucracy, Rational-Legal Authority, Impersonal Rules" },
+          { "item1": "D. Elton Mayo", "item2": "IV. Hawthorne Studies, Human Relations Movement, Social System in Workplace" }
+        ]
+      },
+      "prompt": "Choose the correct code:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-II, C-I, D-IV",
+        "D": "A-I, B-IV, C-II, D-III"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Taylor (Father of Scientific Management), Fayol (Father of Modern Administrative Management), Weber (Theory of Social and Economic Organization / Bureaucracy), and Mayo (Hawthorne Studies at Western Electric Co., 1924-1932)."
+    },
+    {
+      "id": "mock1-03",
+      "num": 3,
+      "type": "assertion-reason",
+      "topic": "Job Analysis & Job Evaluation",
+      "assertion": "Job Evaluation determines the relative worth or value of different jobs within an organization, whereas Job Analysis provides the factual job descriptions and job specifications.",
+      "reason": "Job Evaluation relies fundamentally upon Job Analysis data to establish equitable internal wage structures and eliminate arbitrary compensation disparities.",
+      "prompt": "Select the correct option:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) correctly explains the logical interrelationship with (A)",
+        "B": "Both (A) and (R) are correct but (R) is NOT the explanation of (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Job Analysis yields Job Description (duties, tasks) and Job Specification (human KSAs). Job Evaluation (Point method, Factor comparison, Ranking, Grading) uses these specs to rank relative job worth for establishing an equitable pay grading structure."
+    },
+    {
+      "id": "mock1-04",
+      "num": 4,
+      "type": "statements",
+      "topic": "Strategic HRM Models",
+      "text": "Which of the following are the primary components of the Harvard Model of Human Resource Management formulated by Beer, Spector, Lawrence, Quinn Mills, and Walton (1984)?",
+      "statements": [
+        { "label": "A", "text": "Stakeholder Interests (Shareholders, Employees, Government, Community)" },
+        { "label": "B", "text": "Situational Factors (Workforce characteristics, Business strategy, Management philosophy)" },
+        { "label": "C", "text": "HRM Policy Choices (Employee influence, Human resource flow, Reward systems, Work systems)" },
+        { "label": "D", "text": "HR Outcomes (Commitment, Competence, Congruence, Cost-effectiveness - The 4 Cs)" },
+        { "label": "E", "text": "Long-term Consequences (Individual well-being, Organizational effectiveness, Societal well-being)" }
+      ],
+      "prompt": "Choose the correct combination:",
+      "options": {
+        "A": "A, B, C, D and E (All are components)",
+        "B": "A, C and D only",
+        "C": "B, C, D and E only",
+        "D": "A, B and D only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Harvard Model of HRM (Beer et al., 1984) is a holistic soft-HRM framework containing five interconnected building blocks: Stakeholder Interests, Situational Factors, HRM Policy Choices, HRM Outcomes (the celebrated 4 Cs: Commitment, Competence, Congruence, Cost effectiveness), and Long-term Consequences."
+    },
+    {
+      "id": "mock1-05",
+      "num": 5,
+      "type": "mcq",
+      "topic": "Organizational Behaviour",
+      "text": "In the Managerial Grid developed by Robert Blake and Jane Mouton, which leadership style is characterized by high concern for production (9) and low concern for people (1)?",
+      "options": {
+        "A": "Authority-Compliance (9,1) / Task Management",
+        "B": "Country Club Management (1,9)",
+        "C": "Team Management (9,9)",
+        "D": "Impoverished Management (1,1)"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Blake and Mouton Managerial Grid coordinates:\n• (9,1): Authority-Compliance / Task Management (High task, low people)\n• (1,9): Country Club Management (Low task, high people)\n• (1,1): Impoverished Management (Low task, low people)\n• (5,5): Middle-of-the-Road Management\n• (9,9): Team Management (Optimal - High task and high people)"
+    },
+    {
+      "id": "mock1-06",
+      "num": 6,
+      "type": "match",
+      "topic": "Personality & Psychological Assessments",
+      "text": "Match the Big Five Personality Traits in List-I with their Characteristic Attributes in List-II:",
+      "table": {
+        "list1Title": "List-I (Big Five Trait)",
+        "list2Title": "List-II (Characteristic Attribute)",
+        "pairs": [
+          { "item1": "A. Extraversion", "item2": "I. Sociable, talkative, assertive, and energetic" },
+          { "item1": "B. Conscientiousness", "item2": "II. Responsible, dependable, persistent, organized, and achievement-oriented" },
+          { "item1": "C. Emotional Stability / Neuroticism", "item2": "III. Calm, self-confident, secure versus nervous, depressed, and insecure" },
+          { "item1": "D. Openness to Experience", "item2": "IV. Imaginative, artistically sensitive, intellectual, and curious" }
+        ]
+      },
+      "prompt": "Choose the correct answer:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-III, B-IV, C-I, D-II",
+        "D": "A-I, B-III, C-II, D-IV"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Big Five Model (OCEAN: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) is widely recognized as the most validated taxonomy of personality dimensions in modern Organizational Behaviour."
+    },
+    {
+      "id": "mock1-07",
+      "num": 7,
+      "type": "mcq",
+      "topic": "Industrial Disputes Act 1947",
+      "text": "Under Section 2(kkk) of the Industrial Disputes Act, 1947, 'Lay-off' means the failure, refusal or inability of an employer on account of shortage of coal, power or raw materials or accumulation of stock or breakdown of machinery to give employment to a workman whose name is borne on the muster rolls of the industrial establishment and who has not been retrenched. What is the statutory compensation payable for lay-off under Section 25C?",
+      "options": {
+        "A": "50% of the total of basic wages and dearness allowance",
+        "B": "75% of basic wages and dearness allowance",
+        "C": "100% full wage compensation",
+        "D": "33% of basic wage alone"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Section 25C of the Industrial Disputes Act, 1947 mandates that a laid-off workman (with ≥1 year continuous service) shall be paid compensation equal to 50% of the total of the basic wages and dearness allowance for all days during which he is so laid off, except for weekly holidays."
+    },
+    {
+      "id": "mock1-08",
+      "num": 8,
+      "type": "assertion-reason",
+      "topic": "Labour Welfare Administration",
+      "assertion": "Intramural welfare amenities are provisions made within the precincts of the establishment, whereas Extramural welfare amenities are provided outside the establishment boundaries.",
+      "reason": "Creche, canteens, clean drinking water, and first-aid appliances are extramural welfare facilities according to statutory classification.",
+      "prompt": "Evaluate the assertions:",
+      "options": {
+        "A": "(A) is correct but (R) is incorrect",
+        "B": "Both (A) and (R) are correct and (R) explains (A)",
+        "C": "(A) is incorrect but (R) is correct",
+        "D": "Both (A) and (R) are incorrect"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Assertion (A) is correct. Reason (R) is incorrect because canteens, crèches, drinking water, and first-aid are classic INTRAMURAL facilities (inside the factory). Extramural facilities include housing colonies, educational transport, recreation clubs, and township health schemes."
+    },
+    {
+      "id": "mock1-09",
+      "num": 9,
+      "type": "mcq",
+      "topic": "Performance Appraisal",
+      "text": "Which performance appraisal method requires raters to write down positive and negative critical incidents of employee job performance over a period of time and evaluates behaviour against specific anchoring statements?",
+      "options": {
+        "A": "Behaviorally Anchored Rating Scales (BARS)",
+        "B": "Forced Distribution Method",
+        "C": "Graphic Rating Scale",
+        "D": "Paired Comparison Method"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Behaviorally Anchored Rating Scales (BARS), pioneered by Smith and Kendall (1963), combines the benefits of narratives, critical incidents, and quantified ratings by anchoring a numerical rating scale with specific behavioural examples of good, average, and poor performance."
+    },
+    {
+      "id": "mock1-10",
+      "num": 10,
+      "type": "statements",
+      "topic": "International Labour Organization (ILO)",
+      "text": "Which of the following statements concerning the International Labour Organization (ILO) are accurate?",
+      "statements": [
+        { "label": "A", "text": "The ILO was created in 1919 by the Treaty of Versailles and became the first specialized agency of the UN in 1946." },
+        { "label": "B", "text": "The ILO has a unique tripartite structure bringing together governments, employers, and workers of 187 member states." },
+        { "label": "C", "text": "India is a founder member of the ILO and holds a permanent seat on the Governing Body." },
+        { "label": "D", "text": "Conventions Nos. 87 (Freedom of Association) and 98 (Right to Organize & Collective Bargaining) are among the fundamental core conventions." }
+      ],
+      "prompt": "Choose the correct combination:",
+      "options": {
+        "A": "A, B, C and D (All four statements are correct)",
+        "B": "A and B only",
+        "C": "B, C and D only",
+        "D": "A, C and D only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "All four statements are historic truths regarding the ILO. Established in 1919, recipient of the Nobel Peace Prize in 1969, headquartered in Geneva, operating on a tripartite model with International Labour Conference, Governing Body, and International Labour Office."
+    },
+    {
+      "id": "mock1-11",
+      "num": 11,
+      "type": "mcq",
+      "topic": "Labour Economics & Wage Theories",
+      "text": "Who propounded the 'Iron Law of Wages' (Subsistence Theory of Wages), which states that the market price of labour will always tend toward the natural price sufficient to enable labourers to subsist and perpetuate their race without increase or diminution?",
+      "options": {
+        "A": "David Ricardo",
+        "B": "Adam Smith",
+        "C": "John Stuart Mill",
+        "D": "Karl Marx"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "David Ricardo propounded the Subsistence Theory of Wages (based on Thomas Malthus' population theory), also dubbed the 'Iron Law of Wages' by Ferdinand Lassalle. Adam Smith proposed the Wages Fund Theory (elaborated by J.S. Mill), and Karl Marx propounded the Surplus Value Theory."
+    },
+    {
+      "id": "mock1-12",
+      "num": 12,
+      "type": "match",
+      "topic": "Theories of Trade Unionism",
+      "text": "Match the prominent Trade Union Theorist in List-I with their ideological perspective in List-II:",
+      "table": {
+        "list1Title": "List-I (Theorist)",
+        "list2Title": "List-II (Theoretical Viewpoint)",
+        "pairs": [
+          { "item1": "A. Sydney & Beatrice Webb", "item2": "I. Industrial Democracy through Mutual Insurance, Collective Bargaining, and Legal Enactment" },
+          { "item1": "B. Karl Marx & V.I. Lenin", "item2": "II. Trade unions as schools of class struggle and revolutionary instruments to overthrow capitalism" },
+          { "item1": "C. Selig Perlman", "item2": "III. Job Consciousness and scarcity of opportunity consciousness among manual working class" },
+          { "item1": "D. Frank Tannenbaum", "item2": "IV. Unionism as a defensive reaction to recreate organic society destroyed by industrial machines" }
+        ]
+      },
+      "prompt": "Select the correct option:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-IV, B-II, C-I, D-III",
+        "D": "A-I, B-III, C-II, D-IV"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "• Webbs ('Industrial Democracy', 1897): Formulated the classic definition of trade unions and the 3 devices.\n• Marx & Lenin: Class conflict, vanguard party, revolutionary instrument.\n• Selig Perlman ('A Theory of the Labor Movement', 1928): Job consciousness and scarcity philosophy.\n• Frank Tannenbaum ('A Philosophy of Labor', 1951): Sociological recreation of holistic community."
+    },
+    {
+      "id": "mock1-13",
+      "num": 13,
+      "type": "mcq",
+      "topic": "Equal Remuneration & Non-Discrimination",
+      "text": "Article 39(d) of the Constitution of India provides for which of the following Directive Principles of State Policy directly related to labour welfare?",
+      "options": {
+        "A": "Equal pay for equal work for both men and women",
+        "B": "Right to work, to education and to public assistance",
+        "C": "Just and humane conditions of work and maternity relief",
+        "D": "Workers' participation in management of industries"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "• Article 39(d): Equal pay for equal work for both men and women.\n• Article 41: Right to work, to education and to public assistance in certain cases.\n• Article 42: Just and humane conditions of work and maternity relief.\n• Article 43A: Participation of workers in management of industries (added by 42nd Amendment, 1976)."
+    },
+    {
+      "id": "mock1-14",
+      "num": 14,
+      "type": "assertion-reason",
+      "topic": "Career Planning & Development",
+      "assertion": "Edgar Schein's concept of 'Career Anchors' suggests that an individual's career anchor cannot be easily altered or abandoned when forced to make a difficult career choice.",
+      "reason": "A career anchor is formed early in an individual's career through self-perceived talents, motives, and internalized values that act as a stabilizing psychological guidance mechanism.",
+      "prompt": "Choose the most appropriate response:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) is the accurate psychological reason for (A)",
+        "B": "Both (A) and (R) are correct but (R) is NOT the explanation of (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Edgar Schein identified eight career anchors (Technical/Functional Competence, General Managerial Competence, Autonomy/Independence, Security/Stability, Entrepreneurial Creativity, Service/Dedication to a Cause, Pure Challenge, and Lifestyle). It represents the core self-concept that an individual will not give up when forced to choose."
+    },
+    {
+      "id": "mock1-15",
+      "num": 15,
+      "type": "mcq",
+      "topic": "Grievance Redressal",
+      "text": "In the Model Grievance Procedure adopted under the Code of Discipline in India, what is the maximum prescribed time limit for the departmental head to communicate his decision to the aggrieved workman at Step 2?",
+      "options": {
+        "A": "3 days",
+        "B": "48 hours",
+        "C": "7 days",
+        "D": "14 days"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Model Grievance Procedure in India:\n• Step 1 (Shop-floor Supervisor): Decision within 48 hours.\n• Step 2 (Departmental Head): Decision within 3 days.\n• Step 3 (Grievance Committee): Recommendations within 7 days, managerial decision within 3 days thereafter.\n• Step 4 (Appeal to Management): Revision decision within 7 days.\n• Step 5 (Voluntary Arbitration)."
+    },
+    {
+      "id": "mock1-16",
+      "num": 16,
+      "type": "match",
+      "topic": "Conflict Management Styles",
+      "text": "Match the Thomas-Kilmann Conflict Handling Modes (List-I) with their Assertiveness and Cooperativeness coordinates (List-II):",
+      "table": {
+        "list1Title": "List-I (Conflict Mode)",
+        "list2Title": "List-II (Coordinates)",
+        "pairs": [
+          { "item1": "A. Competing", "item2": "I. High Assertiveness and Low Cooperativeness (Win-Lose)" },
+          { "item1": "B. Collaborating", "item2": "II. High Assertiveness and High Cooperativeness (Win-Win)" },
+          { "item1": "C. Accommodating", "item2": "III. Low Assertiveness and High Cooperativeness (Lose-Win)" },
+          { "item1": "D. Avoiding", "item2": "IV. Low Assertiveness and Low Cooperativeness (Lose-Lose)" }
+        ]
+      },
+      "prompt": "Select the correct combination:",
+      "options": {
+        "A": "A-I, B-II, C-III, D-IV",
+        "B": "A-II, B-I, C-IV, D-III",
+        "C": "A-I, B-II, C-IV, D-III",
+        "D": "A-IV, B-III, C-II, D-I"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Kenneth Thomas and Ralph Kilmann (1974) identified five conflict handling modes across two axes: Assertiveness (focus on own concerns) and Cooperativeness (focus on other's concerns): Competing (High A, Low C), Collaborating (High A, High C), Compromising (Mid A, Mid C), Avoiding (Low A, Low C), Accommodating (Low A, High C)."
+    },
+    {
+      "id": "mock1-17",
+      "num": 17,
+      "type": "mcq",
+      "topic": "Code on Social Security 2020",
+      "text": "Under the Code on Social Security, 2020, what is the minimum continuous service required for payment of gratuity to employees of an establishment (other than fixed-term employees, seasonal establishments, and cases of death/disablement)?",
+      "options": {
+        "A": "5 years of continuous service",
+        "B": "3 years of continuous service",
+        "C": "1 year of continuous service",
+        "D": "7 years of continuous service"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Section 53(1) of the Code on Social Security, 2020 maintains the general continuous service threshold of 5 years for regular employees, while introducing the landmark concession of pro-rata 1-year threshold for fixed-term contract employees."
+    },
+    {
+      "id": "mock1-18",
+      "num": 18,
+      "type": "statements",
+      "topic": "Workers' Participation in Management (WPM)",
+      "text": "Which of the following schemes of Workers' Participation in Management were formally introduced in India by the Government?",
+      "statements": [
+        { "label": "A", "text": "Works Committees under Section 3 of the Industrial Disputes Act, 1947" },
+        { "label": "B", "text": "Joint Management Councils (JMCs) recommended by Second Five-Year Plan in 1958" },
+        { "label": "C", "text": "Shop Councils and Joint Councils under 20-Point Economic Programme in 1975" },
+        { "label": "D", "text": "Statutory Board-Level Representation under the Participation of Workers in Management Bill, 1990" }
+      ],
+      "prompt": "Choose the correct combination:",
+      "options": {
+        "A": "A, B, C and D (All four initiatives)",
+        "B": "A and B only",
+        "C": "A, B and C only",
+        "D": "B, C and D only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "All four represent chronological evolutionary milestones of WPM in India: Works Committees (1947), JMCs (1958), Shop & Joint Councils (1975 under Emergency 20-Point Programme), and the comprehensive 1990 Bill introduced in Parliament."
+    },
+    {
+      "id": "mock1-19",
+      "num": 19,
+      "type": "mcq",
+      "topic": "Human Resource Planning",
+      "text": "Which mathematical forecasting technique uses historical matrices of employee internal transition probabilities between job categories from year to year to forecast internal labour supply?",
+      "options": {
+        "A": "Markov Analysis (Stochastic Matrix Model)",
+        "B": "Delphi Technique",
+        "C": "Trend Analysis",
+        "D": "Nominal Group Technique"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Markov Analysis is a stochastic transition probability matrix technique used in HR planning to track internal movement of personnel between job levels, departments, promotions, transfers, and exits over time."
+    },
+    {
+      "id": "mock1-20",
+      "num": 20,
+      "type": "assertion-reason",
+      "topic": "Labour Jurisprudence & ILO Conventions",
+      "assertion": "The Constitution of India incorporates several principles of the ILO's Declaration of Philadelphia (1944) within its Preamble and Directive Principles of State Policy.",
+      "reason": "The Declaration of Philadelphia affirmed that 'Labour is not a commodity', 'Poverty anywhere constitutes a danger to prosperity everywhere', and that 'Freedom of expression and association are essential to sustained progress'.",
+      "prompt": "Choose the most appropriate answer:",
+      "options": {
+        "A": "Both (A) and (R) are correct and (R) encapsulates the historic humanitarian tenets that guided Part IV of the Indian Constitution",
+        "B": "Both (A) and (R) are correct but (R) is NOT the explanation of (A)",
+        "C": "(A) is correct but (R) is incorrect",
+        "D": "(A) is incorrect but (R) is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Declaration of Philadelphia (1944) reaffirmed the fundamental principles of the ILO: (a) labour is not a commodity, (b) freedom of expression and association are essential, (c) poverty anywhere constitutes danger to prosperity everywhere. These noble principles directly inspired Articles 23, 24, 38, 39, 41, 42, and 43 of the Constitution of India."
+    }
+  ]
+}

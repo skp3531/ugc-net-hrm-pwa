@@ -1,0 +1,2854 @@
+{
+  "examId": "ugc-net",
+  "subjectId": "hrm-code-55",
+  "paperId": "pyq-dec-2025",
+  "title": "UGC NET Dec 2025 Solved Paper",
+  "subtitle": "Paper II: Labour Welfare / HRM (Code 55) - Official Solved Paper (All 100 Questions)",
+  "examDate": "December 2025",
+  "defaultMarks": 2,
+  "negativeMarks": 0,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": "pyq-dec25-01",
+      "num": 1,
+      "type": "statements",
+      "topic": "Labour Legislation: BOCW Act",
+      "text": "To be beneficiary of the Building and Other Construction Workers (Regulations of Employment and Conditions of Service) Act, 1996, the building worker:",
+      "options": {
+        "A": "A, C, D Only",
+        "B": "B, C, D Only",
+        "C": "D, B, A Only",
+        "D": "E, B, C Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Provisions related to Registration of Building Workers as Beneficiaries are given under Section 12. Every building worker who is between 18 and 60 years of age, and who has been employed for not less than 90 days during the preceding 12 months, shall be eligible for registration as a beneficiary under this Act.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Should have completed 18 years of age",
+        "B. Should not have completed 58 years of age",
+        "C. Should not have completed 60 years of age",
+        "D. Should have been engaged in any building or other construction work for not less than 90 days during the preceding 12 months",
+        "E. Should have completed 16 years of age"
+      ]
+    },
+    {
+      "id": "pyq-dec25-02",
+      "num": 2,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "The offices of Welfare Commissions that are responsible for providing welfare services to workers employed in Mica, Limestone, Iron Ore, Manganese, Chrome Ore Mines and in Beedi and Cinema industries have their offices at:",
+      "options": {
+        "A": "B Only",
+        "B": "B, C Only",
+        "C": "A, E, D Only",
+        "D": "A, B, C, D Only"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Welfare Commissioners' offices for mine, beedi and cinema workers are located at several centres across India including Prayagraj, Jabalpur, Ajmer, Bengaluru, Kolkata, Karma (Jharkhand), Bhubaneshwar, Nagpur and Hyderabad.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Prayagraj (Allahabad), Jabalpur",
+        "B. Ajmer, Bengaluru",
+        "C. Kolkata, Jharkhand (Karma)",
+        "D. Bhubaneshwar, Nagpur, Hyderabad",
+        "E. Jammu, Patna"
+      ]
+    },
+    {
+      "id": "pyq-dec25-03",
+      "num": 3,
+      "type": "statements",
+      "topic": "Industrial Employment (Standing Orders) Act",
+      "text": "Arrange the following Provision of the Industrial Employment (Standing Orders) Act, 1946 as per their sections.",
+      "options": {
+        "A": "B, E, C, A, D",
+        "B": "A, C, B, D, E",
+        "C": "B, A, C, D, E",
+        "D": "A, B, D, C, E"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct section-wise sequence of provisions of Industrial Employment (Standing Orders) Act, 1946 is: B. Certification of standing orders – Sec. 5; A. Date of operation of standing orders – Sec. 7; C. Register of standing orders – Sec. 8; D. Posting of standing orders – Sec. 9; E. Duration and modification of standing orders – Sec. 10.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Date of operation of standing orders",
+        "B. Certification of standing orders",
+        "C. Register of standing orders",
+        "D. Posting of standing orders",
+        "E. Duration and modification of standing orders"
+      ]
+    },
+    {
+      "id": "pyq-dec25-04",
+      "num": 4,
+      "type": "mcq",
+      "topic": "International Human Resource Management",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "PCNs are employees from the parent country of the multinational company. They are often preferred for international assignments because they have strong knowledge of the parent company's policies, systems, culture, technical skills and managerial experience (Assertion A is correct). However, PCNs are usually sent to foreign subsidiaries to maintain better control, coordination and communication between the headquarters and the subsidiary; their common problems are generally high cost, cultural adjustment, language issues and family adjustment, not difficulty in exercising control (Reason R is not correct).",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-05",
+      "num": 5,
+      "type": "mcq",
+      "topic": "Organizational Behaviour",
+      "text": "Which one is not an element of directing?",
+      "options": {
+        "A": "Supervision",
+        "B": "Motivation",
+        "C": "Leadership",
+        "D": "Budgetary control"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Directing is a managerial function that includes supervision, motivation, leadership and communication to guide employees toward organizational goals. Budgetary control is a technique of controlling and not a part of directing."
+    },
+    {
+      "id": "pyq-dec25-06",
+      "num": 6,
+      "type": "mcq",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Workers employed through contractors are also entitled to minimum wages under the Minimum Wages Act, 1948, so Assertion A is incorrect. The principal employer is responsible for ensuring that workers engaged through contractors receive minimum wages, making Reason R correct.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-07",
+      "num": 7,
+      "type": "statements",
+      "topic": "Organizational Behaviour",
+      "text": "Components of the Construct - Achievement Motivation have been identified by Cassidy and Lynn (1989):",
+      "options": {
+        "A": "A, B Only",
+        "B": "B, C Only",
+        "C": "A, B, C Only",
+        "D": "D, E Only"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Cassidy and Lynn identified six major components of Achievement Motivation: Work Ethic (belief that hard work and performance are valuable), Pursuit of Excellence (desire to perform at the highest level), Status Aspirations (desire to rise in status and position), Mastery (competitiveness against set standards and goals), Competitiveness (desire to outperform others), and Acquisitiveness (desire to acquire money and wealth).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Work Ethics, Acquisitiveness",
+        "B. Mastery, Competitiveness",
+        "C. Status Aspirations, Pursuit of Excellence",
+        "D. Affordability, Approachable",
+        "E. Existence"
+      ]
+    },
+    {
+      "id": "pyq-dec25-08",
+      "num": 8,
+      "type": "match",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-I, B-III, C-II, D-IV",
+        "B": "A-III, B-II, C-I, D-IV",
+        "C": "A-III, B-I, C-II, D-IV",
+        "D": "A-I, B-II, C-III, D-IV"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – III: Article 42 directs the State to ensure humane working conditions and maternity relief for workers. B – I: Article 47 deals with the improvement of nutrition, public health, and standard of living. C – II: Article 41 provides for the right to work, education, and public assistance in cases of unemployment, old age, sickness, etc. D – IV: Article 43 aims at securing living wages and decent conditions of life for workers.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Directive Principles of State Policy)",
+          "LIST-II (Article)"
+        ],
+        "list1Title": "LIST-I (Directive Principles of State Policy)",
+        "list2Title": "LIST-II (Article)",
+        "rows": [
+          [
+            "A. Provision for just and humane conditions of work and maternity relief",
+            "I. Article 47"
+          ],
+          [
+            "B. Duty of the State to raise the level of nutrition and the standard of living and to promote public health",
+            "II. Article 41"
+          ],
+          [
+            "C. Right to work, to education and to public assistance in certain cases",
+            "III. Article 42"
+          ],
+          [
+            "D. Living wage, etc, for workers",
+            "IV. Article 43"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Provision for just and humane conditions of work and maternity relief",
+            "item2": "I. Article 47"
+          },
+          {
+            "item1": "B. Duty of the State to raise the level of nutrition and the standard of living and to promote public health",
+            "item2": "II. Article 41"
+          },
+          {
+            "item1": "C. Right to work, to education and to public assistance in certain cases",
+            "item2": "III. Article 42"
+          },
+          {
+            "item1": "D. Living wage, etc, for workers",
+            "item2": "IV. Article 43"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-09",
+      "num": 9,
+      "type": "statements",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "The marginal productivity theory of wages is based on the following assumptions such as:",
+      "options": {
+        "A": "A, B, C and D Only",
+        "B": "A, C, D and E Only",
+        "C": "A, B, D and E Only",
+        "D": "A, C and E Only"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Marginal Productivity Theory of Wages assumes homogeneity of labour, mobility of factors of production, existence of perfect competition in both labour and product markets, and the possibility of substitution between labour and capital. Statement B is incorrect because the theory is based on the Law of Diminishing Returns rather than the Law of Increasing Returns.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Homogeneity of labour",
+        "B. Law of increasing returns",
+        "C. Mobility of factors of production",
+        "D. Existence of perfect competition",
+        "E. Possibility of substitution of factors of production for each other"
+      ]
+    },
+    {
+      "id": "pyq-dec25-10",
+      "num": 10,
+      "type": "match",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-II, B-IV, C-I, D-III",
+        "B": "A-I, B-II, C-III, D-IV",
+        "C": "A-II, B-III, C-IV, D-I",
+        "D": "A-III, B-II, C-I, D-IV"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: Factories Act, 1948 applies to establishments with twenty (20) or more workers without the aid of power. B – III: Inter-State Migration Act, 1979 applies to establishments employing five (5) or more workers. C – IV: Building and Other Construction Workers' Act, 1996 applies to establishments employing ten (10) or more workers. D – I: Contract Labour Act, 1970 applies to establishments employing twenty (20) or more workers.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Labour Legislation/Act)",
+          "LIST-II (Applicability with nos. of workers)"
+        ],
+        "list1Title": "LIST-I (Labour Legislation/Act)",
+        "list2Title": "LIST-II (Applicability with nos. of workers)",
+        "rows": [
+          [
+            "A. Factories Act, 1948",
+            "I. Twenty (20) or more"
+          ],
+          [
+            "B. Inter-State Migration Act, 1979",
+            "II. Twenty (20) or more without the Aid of power"
+          ],
+          [
+            "C. Building and Other Construction Workers' Act, 1996",
+            "III. Five (5) or more"
+          ],
+          [
+            "D. Contract Labour Act, 1970",
+            "IV. Ten (10) or more"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Factories Act, 1948",
+            "item2": "I. Twenty (20) or more"
+          },
+          {
+            "item1": "B. Inter-State Migration Act, 1979",
+            "item2": "II. Twenty (20) or more without the Aid of power"
+          },
+          {
+            "item1": "C. Building and Other Construction Workers' Act, 1996",
+            "item2": "III. Five (5) or more"
+          },
+          {
+            "item1": "D. Contract Labour Act, 1970",
+            "item2": "IV. Ten (10) or more"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-11",
+      "num": 11,
+      "type": "match",
+      "topic": "HRM & Labour Welfare",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-III, B-II, C-I, D-IV",
+        "B": "A-III, B-I, C-IV, D-II",
+        "C": "A-I, B-III, C-III, D-IV",
+        "D": "A-IV, B-III, C-II, D-I"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – III: Enterprise unions are formed within a single enterprise and usually face no resistance from the employer or state. B – I: General unions include workers across different occupations and industries. C – IV: Occupational unions organize workers based on specific occupations or skills within or beyond a single sector. D – II: Territorial unions act as federations grouping unions vertically or horizontally across regions or sectors to coordinate them.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Unions)",
+          "LIST-II (Features)"
+        ],
+        "list1Title": "LIST-I (Unions)",
+        "list2Title": "LIST-II (Features)",
+        "rows": [
+          [
+            "A. Enterprise Unions",
+            "I. Unions of workers cutting across the boundaries of occupation or industries"
+          ],
+          [
+            "B. General Unions",
+            "II. Unions are federations which group workers unions vertically or horizontally with a view to co-ordinate them"
+          ],
+          [
+            "C. Occupational Unions",
+            "III. Usually with no resistance from either the employer or the state"
+          ],
+          [
+            "D. Territorial Unions",
+            "IV. Unions of worker organised in a single-sector industry or beyond the industry sector"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Enterprise Unions",
+            "item2": "I. Unions of workers cutting across the boundaries of occupation or industries"
+          },
+          {
+            "item1": "B. General Unions",
+            "item2": "II. Unions are federations which group workers unions vertically or horizontally with a view to co-ordinate them"
+          },
+          {
+            "item1": "C. Occupational Unions",
+            "item2": "III. Usually with no resistance from either the employer or the state"
+          },
+          {
+            "item1": "D. Territorial Unions",
+            "item2": "IV. Unions of worker organised in a single-sector industry or beyond the industry sector"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-12",
+      "num": 12,
+      "type": "statements",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Arrange the following steps in the correct sequence as per the process of fixation/revision of minimum wages under the Minimum Wages Act, 1948:",
+      "options": {
+        "A": "A, B, C, D, E",
+        "B": "B, A, C, D, E",
+        "C": "E, D, C, B, A",
+        "D": "C, A, B, D, E"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "First, the Appropriate Government appoints committees/sub-committees or advisory boards to study wage conditions (B), followed by publishing proposals in the Official Gazette to invite objections and suggestions (A). Next, the government evaluates the reports and feedback to finalize minimum wages (C), notifies them in the Official Gazette to make them enforceable (D), and reviews/revises them at intervals not exceeding five years (E).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Government publishes proposals for wage fixation in the Official Gazette and invites objections/suggestions.",
+        "B. Appropriate Government appoints Committees/Sub-committees or Advisory wages.",
+        "C. Government considers reports or objections and finalizes minimum wages.",
+        "D. Government notifies minimum wages in the Official Gazette, making them enforceable.",
+        "E. Minimum wages are reviewed/revised at intervals not exceeding five years."
+      ]
+    },
+    {
+      "id": "pyq-dec25-13",
+      "num": 13,
+      "type": "match",
+      "topic": "HRM & Labour Welfare",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-II, B-III, C-IV, D-I",
+        "B": "A-IV, B-I, C-II, D-III",
+        "C": "A-II, B-I, C-IV, D-III",
+        "D": "A-I, B-IV, C-III, D-II"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: The empirical or case approach analyzes past cases, which has limited value for developing universal management theory. B – I: The interpersonal approach focuses heavily on human relations and is criticized for ignoring core managerial functions like planning, organizing, and controlling. C – IV: The sociotechnical systems approach is criticized for placing greater emphasis on blue-collar workers involved in technical operations. D – III: The contingency approach faces the limitation of difficulty in identifying and determining all relevant situational factors.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Approach)",
+          "LIST-II (Features)"
+        ],
+        "list1Title": "LIST-I (Approach)",
+        "list2Title": "LIST-II (Features)",
+        "rows": [
+          [
+            "A. Empirical or Case Approach",
+            "I. Ignores planning, organizing and controlling"
+          ],
+          [
+            "B. Interpersonal Approach",
+            "II. Limited value for developing management theory"
+          ],
+          [
+            "C. Sociotechnical Systems Approach",
+            "III. Difficulty in determining all the factors"
+          ],
+          [
+            "D. Contingency or Situational Approach",
+            "IV. Emphasis only on blue-collar"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Empirical or Case Approach",
+            "item2": "I. Ignores planning, organizing and controlling"
+          },
+          {
+            "item1": "B. Interpersonal Approach",
+            "item2": "II. Limited value for developing management theory"
+          },
+          {
+            "item1": "C. Sociotechnical Systems Approach",
+            "item2": "III. Difficulty in determining all the factors"
+          },
+          {
+            "item1": "D. Contingency or Situational Approach",
+            "item2": "IV. Emphasis only on blue-collar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-14",
+      "num": 14,
+      "type": "mcq",
+      "topic": "Industrial Relations: ID Act 1947",
+      "text": "The Industrial Disputes Act, 1947 came into force on:",
+      "options": {
+        "A": "15th August 1947",
+        "B": "1st April 1947",
+        "C": "1st March 1948",
+        "D": "26th January 1950"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Industrial Disputes Act, 1947 came into force on 1st April 1947."
+    },
+    {
+      "id": "pyq-dec25-15",
+      "num": 15,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "The Royal Commission on Labour was appointed in 1929 and it submitted its report in _____.",
+      "options": {
+        "A": "1931",
+        "B": "1928",
+        "C": "1929",
+        "D": "1930"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Royal Commission on Labour was appointed in 1929 under the chairmanship of John Henry Whitley and submitted its report in 1931, highlighting poor working conditions and recommending labour reforms in India."
+    },
+    {
+      "id": "pyq-dec25-16",
+      "num": 16,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Arrange the following stages in the erosion of managerial prerogatives as per their period in ascending order:",
+      "options": {
+        "A": "A, E, D, B, C",
+        "B": "A, B, C, D, E",
+        "C": "A, C, E, B, D",
+        "D": "A, D, B, C, E"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The historical stages in ascending order are: Laissez-faire (1920s, executive fiat), Paternalistic Unilateralism (1940s, state regulation), Grudging Bilateralism (1960s, collective bargaining), Militant Bilateralism (1970s, coercive bargaining and adjudication), and Pluralist Bilateralism (2000 AD, consent and consensus).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Laissez-faire",
+        "B. Militant Bilateralism",
+        "C. Pluralist Bilateralism",
+        "D. Grudging Bilateralism",
+        "E. Paternalistic Unilateralism"
+      ]
+    },
+    {
+      "id": "pyq-dec25-17",
+      "num": 17,
+      "type": "match",
+      "topic": "Industrial Relations: ID Act 1947",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-IV, B-III, C-II, D-I",
+        "B": "A-I, B-II, C-III, D-IV",
+        "C": "A-III, B-IV, C-II, D-I",
+        "D": "A-IV, B-II, C-III, D-I"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Section 22(1) covers the prohibition of strikes and lock-outs in public utility services. B – III: Section 23 covers the general prohibition of strikes and lock-outs during conciliation and adjudication proceedings. C – II: Section 24(1) defines illegal strikes and lock-outs. D – I: Section 25 prohibits giving financial aid to illegal strikes and lock-outs.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Section of Industrial Disputes Act)",
+          "LIST-II (Provision)"
+        ],
+        "list1Title": "LIST-I (Section of Industrial Disputes Act)",
+        "list2Title": "LIST-II (Provision)",
+        "rows": [
+          [
+            "A. Section 22 (1)",
+            "I. Prohibition of financial aid to illegal strike and lock-out"
+          ],
+          [
+            "B. Section 23",
+            "II. Illegal strike and lock-out"
+          ],
+          [
+            "C. Section 24 (1)",
+            "III. General prohibition of strike and lock-out"
+          ],
+          [
+            "D. Section 25",
+            "IV. Prohibition of strike and lock-out"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Section 22 (1)",
+            "item2": "I. Prohibition of financial aid to illegal strike and lock-out"
+          },
+          {
+            "item1": "B. Section 23",
+            "item2": "II. Illegal strike and lock-out"
+          },
+          {
+            "item1": "C. Section 24 (1)",
+            "item2": "III. General prohibition of strike and lock-out"
+          },
+          {
+            "item1": "D. Section 25",
+            "item2": "IV. Prohibition of strike and lock-out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-18",
+      "num": 18,
+      "type": "statements",
+      "topic": "Corporate Ethics & Values",
+      "text": "According to Dunlop, the core elements of the System Model of Industrial relations are:",
+      "options": {
+        "A": "A, B and C Only",
+        "B": "A, B, C and D Only",
+        "C": "A, B, C and E Only",
+        "D": "A, C, D and E Only"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "John T. Dunlop's System Model consists of four core elements: Actors (managers, workers/unions, government agencies), Context (technology, market constraints, power distribution), Ideology (shared beliefs and values), and Rules (procedural and substantive workplace rules). Statement E (Relations) is not a separate core element in Dunlop's model.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Actors",
+        "B. Context",
+        "C. Ideologies",
+        "D. Rules",
+        "E. Relations"
+      ]
+    },
+    {
+      "id": "pyq-dec25-19",
+      "num": 19,
+      "type": "match",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Match the LIST-I with LIST-II - Act Section with Uncommon Provision:",
+      "options": {
+        "A": "A-III, B-II, C-I, D-IV",
+        "B": "A-IV, B-I, C-II, D-III",
+        "C": "A-IV, B-II, C-III, D-I",
+        "D": "A-IV, B-III, C-I, D-II"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Section 10 of the Employees' Compensation Act deals with notice of accident and claim for compensation. B – III: Section 13A of the Payment of Wages Act mandates the maintenance of wage registers and records. C – I: Section 11 of the Minimum Wages Act permits payment of wages partly or wholly in kind in specific situations. D – II: Section 7A of the Employee Provident Fund Act empowers authorities to determine dues and related claims.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Act Section)",
+          "LIST-II (Uncommon Provisions)"
+        ],
+        "list1Title": "LIST-I (Act Section)",
+        "list2Title": "LIST-II (Uncommon Provisions)",
+        "rows": [
+          [
+            "A. Employees' Compensation Act - Section 10",
+            "I. Wages in kind"
+          ],
+          [
+            "B. Payment of Wages Act - Section 13A",
+            "II. Claim applications for deduction from wages"
+          ],
+          [
+            "C. Minimum Wages Act - Section 11",
+            "III. Maintenance of registers and record"
+          ],
+          [
+            "D. Employee Provident Fund Act - Section 7A",
+            "IV. Notice and claim"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Employees' Compensation Act - Section 10",
+            "item2": "I. Wages in kind"
+          },
+          {
+            "item1": "B. Payment of Wages Act - Section 13A",
+            "item2": "II. Claim applications for deduction from wages"
+          },
+          {
+            "item1": "C. Minimum Wages Act - Section 11",
+            "item2": "III. Maintenance of registers and record"
+          },
+          {
+            "item1": "D. Employee Provident Fund Act - Section 7A",
+            "item2": "IV. Notice and claim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-20",
+      "num": 20,
+      "type": "match",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-IV, B-III, C-I, D-II",
+        "B": "A-IV, B-I, C-II, D-III",
+        "C": "A-IV, B-III, C-II, D-I",
+        "D": "A-I, B-IV, C-III, D-II"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: The Employee Provident Fund and Miscellaneous Provisions Act, 1952 covers establishments with 20 or more employees. B – III: The Employee's Compensation Act, 1923 covers employees in specified hazardous/industrial employment regardless of wage limit. C – II: The Payment of Wages Act, 1936 applies to employees drawing wages up to ₹24,000/month (as per the 2017 amendment). D – I: The Minimum Wages Act, 1948 applies to \"Scheduled Employments\" notified by the Government.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Applicability of law)",
+          "LIST-II (Coverage)"
+        ],
+        "list1Title": "LIST-I (Applicability of law)",
+        "list2Title": "LIST-II (Coverage)",
+        "rows": [
+          [
+            "A. Employee Provident Fund and Miscellaneous Provision Act, 1952",
+            "I. Applies to \"Scheduled Employments\" notified by Government"
+          ],
+          [
+            "B. Employee's Compensation Act, 1923",
+            "II. Applies to employees drawing wages up to ₹24,000/month (as 2017 amendment)"
+          ],
+          [
+            "C. Payment of Wages Act, 1936",
+            "III. Covers employees in specified hazardous/industrial employment regardless of wage limit"
+          ],
+          [
+            "D. Minimum Wages Act, 1948",
+            "IV. Establishments with 20+ employees; Govt may apply to smaller ones"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Employee Provident Fund and Miscellaneous Provision Act, 1952",
+            "item2": "I. Applies to \"Scheduled Employments\" notified by Government"
+          },
+          {
+            "item1": "B. Employee's Compensation Act, 1923",
+            "item2": "II. Applies to employees drawing wages up to ₹24,000/month (as 2017 amendment)"
+          },
+          {
+            "item1": "C. Payment of Wages Act, 1936",
+            "item2": "III. Covers employees in specified hazardous/industrial employment regardless of wage limit"
+          },
+          {
+            "item1": "D. Minimum Wages Act, 1948",
+            "item2": "IV. Establishments with 20+ employees; Govt may apply to smaller ones"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-21",
+      "num": 21,
+      "type": "statements",
+      "topic": "Trade Unionism & Law",
+      "text": "Forces influencing social and labour legislations in India.",
+      "options": {
+        "A": "E, D, A Only",
+        "B": "C, D, E, A Only",
+        "C": "A, B, C, D and E",
+        "D": "C, D, A Only"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "All five forces—colonial rule, the freedom struggle, constitutional values of social justice and equality, reform against archaic social practices, and the rise of trade unionism—collectively influenced the development of social and labour legislations in India.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Influence of colonial rule",
+        "B. Struggle for national emancipation",
+        "C. Adoption of Indian Constitution in 1950",
+        "D. Archaic ideas of Indians social system",
+        "E. Rise of Trade Unionism"
+      ]
+    },
+    {
+      "id": "pyq-dec25-22",
+      "num": 22,
+      "type": "statements",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "Indian Labour Laws enacted from the earliest to recent/latest in the following list.",
+      "options": {
+        "A": "A, C, E, B, D",
+        "B": "B, C, D, E, A",
+        "C": "C, D, E, A, B",
+        "D": "D, E, A, B, C"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The chronological order of enactment is: Factories Act (1948), Plantation Labour Act (1951), Mines Act (1952), Contract Labour (Regulation & Abolition) Act (1970), and Child Labour (Prohibition and Regulation) Act (1986).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Factories Act",
+        "B. Contract Labour (Regulation & Abolition) Act",
+        "C. Plantation Labour Act",
+        "D. Child Labour (Prohibition and Regulation) Act",
+        "E. Mines Act"
+      ]
+    },
+    {
+      "id": "pyq-dec25-23",
+      "num": 23,
+      "type": "statements",
+      "topic": "Social Security & Welfare",
+      "text": "Arrange the following schemes in ascending order as per their implementation.",
+      "options": {
+        "A": "D, A, C, E, B",
+        "B": "A, B, C, D, E",
+        "C": "D, C, A, B, E",
+        "D": "A, C, D, E, B"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The schemes in ascending order of implementation are: Shram Suvidha Portal (2014), National Career Service (2015), Pradhan Mantri Rozgar Protsahan Yojna (2016), Atmanirbhar Bharat Rozgar Yojna (2020), and ESIC SPREE (2025).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Pradhan Mantri Rozgar Protsahan Yojna",
+        "B. Atmanirbhar Bharat Rozgar Yojna",
+        "C. National Career Service",
+        "D. Shram Suvidha Portal",
+        "E. ESIC SPREE"
+      ]
+    },
+    {
+      "id": "pyq-dec25-24",
+      "num": 24,
+      "type": "mcq",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "Labour Law is enacted on the Principle of Protection:",
+      "options": {
+        "A": "Industry Slavery Act, 1843",
+        "B": "Trade Unions Act, 1926",
+        "C": "Maternity Benefit Act, 1961",
+        "D": "Factories Act, 1948"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The principle of protection in labour law aims to protect workers from exploitation and unsafe working conditions. The Factories Act, 1948 is a classic example of protective labour legislation as it regulates health, safety, welfare, and working conditions in factories."
+    },
+    {
+      "id": "pyq-dec25-25",
+      "num": 25,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Both statements are factually correct. However, Reason R defines what collective bargaining is rather than explaining why it protects workers—its protective power comes from union representation and bargaining strength, not merely from the act of negotiation.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-26",
+      "num": 26,
+      "type": "mcq",
+      "topic": "International Human Resource Management",
+      "text": "The Tough-guy macho culture was proposed by:",
+      "options": {
+        "A": "Deal and Kennedy (1982)",
+        "B": "Peter and Waterman (1982)",
+        "C": "Oglonna (1992)",
+        "D": "Pettigrew (1990)"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Deal and Kennedy (1982) classified organizational cultures based on speed of feedback/reward and level of risk into four types: Work-hard, Play-hard Culture; Tough-guy Macho Culture (rapid feedback, high risk); Process Culture; and Bet-the-company Culture."
+    },
+    {
+      "id": "pyq-dec25-27",
+      "num": 27,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "The principle of \"unity of command\" is most closely related to:",
+      "options": {
+        "A": "A, B Only",
+        "B": "C Only",
+        "C": "A, E Only",
+        "D": "D, A Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Unity of command means every subordinate should receive orders from only one superior. Because it is applied when giving instructions and guiding employees, it is most closely related to supervising and directing/supervising.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Supervising",
+        "B. Directing, Supervising",
+        "C. Directing, Planning, Controlling",
+        "D. Directing, Organizing",
+        "E. Organizing"
+      ]
+    },
+    {
+      "id": "pyq-dec25-28",
+      "num": 28,
+      "type": "match",
+      "topic": "Organizational Behaviour",
+      "text": "Match the following core job characteristics.",
+      "options": {
+        "A": "A-IV, B-III, C-II, D-I",
+        "B": "A-I, B-II, C-III, D-IV",
+        "C": "A-I, B-III, C-II, D-IV",
+        "D": "A-II, B-IV, C-III, D-I"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: Skill Variety refers to using multiple skills and performing different activities. B – IV: Task Identity refers to completing a whole, identifiable piece of work from start to finish. C – III: Task Significance measures the impact of the job on other people. D – I: Autonomy refers to freedom and independence in scheduling and performing work.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I",
+          "LIST-II"
+        ],
+        "list1Title": "LIST-I",
+        "list2Title": "LIST-II",
+        "rows": [
+          [
+            "A. Skill Variety",
+            "I. Amount of freedom, independence and employees has in determining to do job"
+          ],
+          [
+            "B. Task Identity",
+            "II. Degree to which a job requires a person to do different things"
+          ],
+          [
+            "C. Task Significance",
+            "III. Degree to which the job has a significant impact on others inside/out"
+          ],
+          [
+            "D. Autonomy",
+            "IV. Degree to which a person can do job from beginning to end with visible outcome"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Skill Variety",
+            "item2": "I. Amount of freedom, independence and employees has in determining to do job"
+          },
+          {
+            "item1": "B. Task Identity",
+            "item2": "II. Degree to which a job requires a person to do different things"
+          },
+          {
+            "item1": "C. Task Significance",
+            "item2": "III. Degree to which the job has a significant impact on others inside/out"
+          },
+          {
+            "item1": "D. Autonomy",
+            "item2": "IV. Degree to which a person can do job from beginning to end with visible outcome"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-29",
+      "num": 29,
+      "type": "mcq",
+      "topic": "International Human Resource Management",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "International Human Resource Management (IHRM) manages employees across borders and cultures. Developing a global mindset is essential for handling international assignments and cultural diversity, which directly explains why IHRM activities affect global workforce management.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-30",
+      "num": 30,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Labour legislation focuses on individuals in their capacity as workers, while social legislation broadly protects individuals as citizens. Because labour welfare and social justice are core components of broader social welfare, labour legislation functions as a form of social legislation.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-31",
+      "num": 31,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "The concept of \"work from home\" is most closely related to which of the following?",
+      "options": {
+        "A": "Human relations movement",
+        "B": "Flexi - work",
+        "C": "Unionisation",
+        "D": "Centralisation"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Work from home is a remote work arrangement closely associated with flexi-work practices, which provide flexibility in work location and timing."
+    },
+    {
+      "id": "pyq-dec25-32",
+      "num": 32,
+      "type": "statements",
+      "topic": "Social Security & Welfare",
+      "text": "Sequentially arrange the following legislations from oldest to latest.",
+      "options": {
+        "A": "A, B, C, D, E",
+        "B": "A, C, D, E, B",
+        "C": "E, D, C, B, A",
+        "D": "E, B, A, C, D"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The enactment years from oldest to latest are: The Employees Compensation Act (1923), The Employees State Insurance Act (1948), The Maternity Benefit Act (1961), The Payment of Gratuity Act (1972), and Unorganized Workers Social Security Act (2008).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. The Employees Compensation Act",
+        "B. The Employees State Insurance Act",
+        "C. The Maternity Benefit Act",
+        "D. The Payment of Gratuity Act",
+        "E. Unorganized Workers Social Security Act"
+      ]
+    },
+    {
+      "id": "pyq-dec25-33",
+      "num": 33,
+      "type": "mcq",
+      "topic": "Human Resource Planning & Staffing",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Staffing is a continuous managerial function encompassing recruitment, selection, training, development, appraisal, and maintenance of human resources. Therefore, Assertion A is correct, while Reason R is incorrect because staffing does not end at recruitment.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-34",
+      "num": 34,
+      "type": "statements",
+      "topic": "International Human Resource Management",
+      "text": "Which among the following are the steps of Expatriate Performance Management:",
+      "options": {
+        "A": "C, B, D, A, E",
+        "B": "A, B, D, E, C",
+        "C": "D, C, A, B, E",
+        "D": "E, A, C, B, D"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence is: Linkage to organizational strategy (A) → Setting individual performance goals (B) → Appraising the performance (D) → Providing opportunities for improvement (E) → Linking results with rewards (C).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Linkage to organizational strategy",
+        "B. Setting individual performance goals",
+        "C. Linking results with rewards",
+        "D. Appraising the performance",
+        "E. Providing opportunities for improvement"
+      ]
+    },
+    {
+      "id": "pyq-dec25-35",
+      "num": 35,
+      "type": "match",
+      "topic": "Organizational Behaviour",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-II, B-I, C-III, D-IV",
+        "B": "A-III, B-II, C-I, D-IV",
+        "C": "A-II, B-III, C-I, D-IV",
+        "D": "A-III, B-I, C-II, D-IV"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: Structural unemployment arises from a mismatch between worker skills and labour market demand. B – III: Frictional unemployment is temporary unemployment during job transitions. C – I: Disguised unemployment occurs when excess workers are employed without adding to productivity. D – IV: Cyclical unemployment fluctuates with the trade cycle and economic slowdowns.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Types of Unemployment)",
+          "LIST-II (Features)"
+        ],
+        "list1Title": "LIST-I (Types of Unemployment)",
+        "list2Title": "LIST-II (Features)",
+        "rows": [
+          [
+            "A. Structural Unemployment",
+            "I. Whenever excess workers who do not contribute to the work are employed"
+          ],
+          [
+            "B. Frictional Unemployment",
+            "II. When there is a mismatch between the sufficiently skilled workers seeking employment and demand in the labour market"
+          ],
+          [
+            "C. Disguised Unemployment",
+            "III. When an employment is terminated due to any reason it takes some time for the person to find suitable employment again"
+          ],
+          [
+            "D. Cyclical Unemployment",
+            "IV. When unemployment moves with the trade cycle and due to economic disequilibrium"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Structural Unemployment",
+            "item2": "I. Whenever excess workers who do not contribute to the work are employed"
+          },
+          {
+            "item1": "B. Frictional Unemployment",
+            "item2": "II. When there is a mismatch between the sufficiently skilled workers seeking employment and demand in the labour market"
+          },
+          {
+            "item1": "C. Disguised Unemployment",
+            "item2": "III. When an employment is terminated due to any reason it takes some time for the person to find suitable employment again"
+          },
+          {
+            "item1": "D. Cyclical Unemployment",
+            "item2": "IV. When unemployment moves with the trade cycle and due to economic disequilibrium"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-36",
+      "num": 36,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "French and Raven (1958) proposed five bases of power: Reward, Coercive, Referent, Legitimate, and Expert power. Both statements are true, and Reason R explains why Referent Power belongs to their framework.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-37",
+      "num": 37,
+      "type": "mcq",
+      "topic": "Organizational Behaviour",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Planning requires selecting the best course of action among available alternatives. Without making decisions on objectives, policies, and procedures, planning cannot guide organizational activities, making Reason R the correct explanation of Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-38",
+      "num": 38,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Arrange the following steps of the performance management cycle in the correct sequence.",
+      "options": {
+        "A": "B, C, A, E, D",
+        "B": "D, E, A, C, B",
+        "C": "E, C, A, D, B",
+        "D": "B, D, A, C, E"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The performance management cycle follows this sequence: Performance Planning/Goal Setting (B) → Performance Monitoring and Coaching (C) → Performance Appraisal (A) → Feedback and Performance Review (E) → Reward and Recognition (D).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Performance Appraisal",
+        "B. Performance Planning (Goal Setting)",
+        "C. Performance Monitoring and Coaching",
+        "D. Reward and Recognition",
+        "E. Feedback and Performance Review"
+      ]
+    },
+    {
+      "id": "pyq-dec25-39",
+      "num": 39,
+      "type": "mcq",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 8(6) of the Payment of Wages Act, 1936, fines cannot be recovered in instalments and must be collected within 90 days (not 180 days) from the day of imposition. Thus, Assertion A is incorrect, while Reason R is correct.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-40",
+      "num": 40,
+      "type": "mcq",
+      "topic": "Corporate Ethics & Values",
+      "text": "Schwartz (1992) placed the values of people into ________ categories.",
+      "options": {
+        "A": "Seven",
+        "B": "Eight",
+        "C": "Nine",
+        "D": "Ten"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Shalom H. Schwartz (1992) identified 10 basic human values: Self-Direction, Stimulation, Hedonism, Achievement, Power, Security, Conformity, Tradition, Benevolence, and Universalism."
+    },
+    {
+      "id": "pyq-dec25-41",
+      "num": 41,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Behaviour modeling training technique involves:-",
+      "options": {
+        "A": "A, B, D Only",
+        "B": "A, B, C, D, E",
+        "C": "A, C, B, E Only",
+        "D": "A, B, C Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Behaviour modeling training involves demonstrating the correct behaviour, allowing trainees to practice the behaviour, and providing feedback on their performance. Showing research papers and organizational shortcomings are not essential components of behaviour modeling training.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Showing trainees the right way of doing something.",
+        "B. Letting trainee practice",
+        "C. Showing trainees quantity of research papers",
+        "D. Giving feedback on the trainees performance",
+        "E. Showing organization shortcomings to trainees."
+      ]
+    },
+    {
+      "id": "pyq-dec25-42",
+      "num": 42,
+      "type": "statements",
+      "topic": "Trade Unionism & Law",
+      "text": "Forces influencing modern/social and labour legislation can be arranged in sequence as:",
+      "options": {
+        "A": "A, B, C, D, E",
+        "B": "A, C, D, B, E",
+        "C": "A, C, E, D, B",
+        "D": "A, C, B, D, E"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct historical sequence is: A. Early Industrialisation and rise of trade unionism → C. Growth of political freedom and extension of franchise → B. Rise of socialist and revolutionary ideas → D. Growth of humanitarianism, and social welfare and social justice → E. Formation of International Labour Organization.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Early Industrialisation and rise of trade unionism",
+        "B. Rise of socialist and revolutionary Ideas",
+        "C. Growth of political freedom and extension of franchise",
+        "D. Growth of humanitarianism, and social welfare and social justice",
+        "E. Formation of International Labour Organization"
+      ]
+    },
+    {
+      "id": "pyq-dec25-43",
+      "num": 43,
+      "type": "statements",
+      "topic": "International Human Resource Management",
+      "text": "According sequentially arrange the following process of Repatriation.",
+      "options": {
+        "A": "C, A, B, D",
+        "B": "D, B, A, C",
+        "C": "C, D, A, B",
+        "D": "B, D, A, C"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence of the repatriation process is: Preparation (C: employee and family prepare to return home) → Physical Relocation (A: expatriate moves back to parent country) → Transition (B: adjustment to organizational and social changes) → Readjustment (D: full reintegration into home country work and life).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Physical Relocation",
+        "B. Transition",
+        "C. Preparation",
+        "D. Readjustment"
+      ]
+    },
+    {
+      "id": "pyq-dec25-44",
+      "num": 44,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Human and intellectual capital continuously generate productivity, knowledge, and innovation, making them renewable organizational resources. Organizations invest in employee development, learning, and creativity because these enhance innovation and long-term competitive advantage, so Reason R correctly explains Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-45",
+      "num": 45,
+      "type": "mcq",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "The time limit for the payment of bonus under the Payment of Bonus Act, 1965 after accounting year end is _____.",
+      "options": {
+        "A": "3 months",
+        "B": "8 months",
+        "C": "6 months",
+        "D": "1 year"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Payment of Bonus Act, 1965, bonus must normally be paid within 8 months from the close of the accounting year, though the government may extend this period in special circumstances."
+    },
+    {
+      "id": "pyq-dec25-46",
+      "num": 46,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "In which book John T. Dunlop presented an analytical framework of Industrial Relations?",
+      "options": {
+        "A": "Industrial Relations System",
+        "B": "Industry and Humanity",
+        "C": "Growth of Trade Unions: An Area Study",
+        "D": "Human Resource Management"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "John T. Dunlop presented his analytical framework of industrial relations in the book Industrial Relations Systems, published in 1958, introducing the systems approach."
+    },
+    {
+      "id": "pyq-dec25-47",
+      "num": 47,
+      "type": "statements",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "Sequentially arrange the following legislation from latest to oldest.",
+      "options": {
+        "A": "E, D, C, B, A",
+        "B": "A, C, D, E, B",
+        "C": "A, B, D, E, C",
+        "D": "B, C, A, D, E"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The order from latest to oldest is: Building and Other Construction Workers Act (1996) → Interstate Migrant Workmen Act (1979) → Beedi Workers Welfare Fund Act (1976) → Beedi and Cigar Works Act (1966) → The Factories Act (1948).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. The Factories Act",
+        "B. Beedi and Cigar Works (Conditions of Employment and Service) Act",
+        "C. Beedi Workers Welfare Fund Act",
+        "D. Interstate Migrant Workmen (Regulation of Employment and Conditions of Service) Act",
+        "E. Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act"
+      ]
+    },
+    {
+      "id": "pyq-dec25-48",
+      "num": 48,
+      "type": "mcq",
+      "topic": "Organizational Behaviour",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A primary objective of industrial relations is maintaining cordial relations between employers and employees. Minimizing differences and settling disputes through adjudication helps preserve industrial peace and harmony, so Reason R explains Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-49",
+      "num": 49,
+      "type": "mcq",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Marginal Revenue Productivity theory states that labour demand and wage determination depend on the marginal revenue generated by an additional worker. Marginal Revenue Product measures the extra revenue earned from employing one more worker, which directly explains the assertion.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-50",
+      "num": 50,
+      "type": "mcq",
+      "topic": "International Human Resource Management",
+      "text": "The four styles of leadership regarding the management culture of an organization given by Likert (1967) doesn't include which one of the following:",
+      "options": {
+        "A": "Exploitive Authoritative",
+        "B": "Participative",
+        "C": "Quality Enhancement",
+        "D": "Benevolent Authoritative"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Rensis Likert proposed four management systems: Exploitative Authoritative, Benevolent Authoritative, Consultative, and Participative Group. \"Quality Enhancement\" is not one of Likert's four leadership systems."
+    },
+    {
+      "id": "pyq-dec25-51",
+      "num": 51,
+      "type": "statements",
+      "topic": "International Human Resource Management",
+      "text": "Ouchi's (1981) Approach regarding organisational cultures has the following type:",
+      "options": {
+        "A": "A and B Only",
+        "B": "A and E Only",
+        "C": "A, E, B Only",
+        "D": "A, B, C, D Only"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "William Ouchi in Theory Z emphasized employee commitment, long-term careers, evaluation, concern for people, participative decision-making, responsibility, and control mechanisms. \"Common language\" is not a major feature specifically identified in Ouchi's organizational culture approach.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Commitment to employee",
+        "B. Careers, evaluation, concern for people",
+        "C. Control, responsibility",
+        "D. Decision making",
+        "E. Common language"
+      ]
+    },
+    {
+      "id": "pyq-dec25-52",
+      "num": 52,
+      "type": "mcq",
+      "topic": "Industrial Relations: ID Act 1947",
+      "text": "Which of the following is not a part of conciliation under the Industrial Disputes Act, 1947?",
+      "options": {
+        "A": "Works committee",
+        "B": "Conciliation officer",
+        "C": "Board of conciliation",
+        "D": "Labour court"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Labour Court is an adjudicatory authority under the Industrial Disputes Act, 1947, whereas Works Committee, Conciliation Officer, and Board of Conciliation are part of the settlement/conciliation machinery."
+    },
+    {
+      "id": "pyq-dec25-53",
+      "num": 53,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "The three phases of skills development regarding Cognitive Learning given by Fitts (1962) is:",
+      "options": {
+        "A": "Cognitive, Associative, Autonomous",
+        "B": "Cognitive, Assertive, Independent",
+        "C": "Comprehensive, Associative, Indicative",
+        "D": "Compulsive, Assertive, Autonomous"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Paul Fitts proposed three stages of skill acquisition: Cognitive Stage (understanding the task), Associative Stage (practice improves coordination and reduces errors), and Autonomous Stage (skill becomes automatic with less conscious effort)."
+    },
+    {
+      "id": "pyq-dec25-54",
+      "num": 54,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "In which year Prof. B. P. Adarkar was appointed to prepare a scheme of health for Industrial Workers?",
+      "options": {
+        "A": "1943",
+        "B": "1948",
+        "C": "1942",
+        "D": "1944"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Prof. B. P. Adarkar was appointed in 1943 to prepare a health insurance scheme for industrial workers, and his recommendations later formed the basis of the Employees' State Insurance Scheme in India."
+    },
+    {
+      "id": "pyq-dec25-55",
+      "num": 55,
+      "type": "mcq",
+      "topic": "Organizational Behaviour",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Modern HR departments focus on employee well-being and mental health because stress and low motivation reduce productivity and increase healthcare costs for organizations, making Reason R the direct explanation for Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-56",
+      "num": 56,
+      "type": "statements",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Under the Payment of Wages Act, in Factory or establishment where, more than 1000 and less than 1000 employees are employed the wages to paid before:",
+      "options": {
+        "A": "A and B Only",
+        "B": "B and D Only",
+        "C": "E and C Only",
+        "D": "B and C Only"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Payment of Wages Act, establishments employing fewer than 1,000 workers must pay wages before the expiry of the 7th day after the wage period, while establishments employing more than 1,000 workers must pay before the expiry of the 10th day.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. In case of less than 1000 employees wages to be paid before the expiry 26th day of every month",
+        "B. In case of less than 1000 employees before the expiry of the 7th day of every month",
+        "C. In case of more than 1000 employees before the expiry of the 5th day of every month",
+        "D. In case of more than 1000 employees before the expiry of the 10th day of every month",
+        "E. In case of more than 1000 employees before the expiry of the 15th day of every month"
+      ]
+    },
+    {
+      "id": "pyq-dec25-57",
+      "num": 57,
+      "type": "match",
+      "topic": "HRM & Labour Welfare",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-IV, B-II, C-I, D-III",
+        "B": "A-IV, B-I, C-II, D-III",
+        "C": "A-III, B-IV, C-II, D-I",
+        "D": "A-III, B-II, C-IV, D-I"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Contempt leads to dictatorial behaviour that suppresses union participation. B – I: Adversarial attitude sees unions as opponents while managing workers through a paternal/protective approach. C – II: Acceptance results in formal, practical, business-like negotiations. D – III: Cooperation involves unions in discussion and decision-making, resulting in participative behaviour.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Employers' Attitude)",
+          "LIST-II (Behaviour towards Unions)"
+        ],
+        "list1Title": "LIST-I (Employers' Attitude)",
+        "list2Title": "LIST-II (Behaviour towards Unions)",
+        "rows": [
+          [
+            "A. Contempt",
+            "I. Paternal"
+          ],
+          [
+            "B. Adversarial",
+            "II. Business - like"
+          ],
+          [
+            "C. Acceptance",
+            "III. Participative"
+          ],
+          [
+            "D. Cooperation",
+            "IV. Dictatorial"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Contempt",
+            "item2": "I. Paternal"
+          },
+          {
+            "item1": "B. Adversarial",
+            "item2": "II. Business - like"
+          },
+          {
+            "item1": "C. Acceptance",
+            "item2": "III. Participative"
+          },
+          {
+            "item1": "D. Cooperation",
+            "item2": "IV. Dictatorial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-58",
+      "num": 58,
+      "type": "match",
+      "topic": "HRM & Labour Welfare",
+      "text": "Match the LIST-I with LIST-II (The Workmen's Compensation Act, 1923):",
+      "options": {
+        "A": "A-IV, B-II, C-III, D-I",
+        "B": "A-IV, B-I, C-III, D-II",
+        "C": "A-IV, B-III, C-II, D-I",
+        "D": "A-I, B-II, C-III, D-IV"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Dependent is defined under Section 2(1)(d). B – III: Partial Disablement is defined under Section 2(1)(g). C – II: Total Disablement is defined under Section 2(1)(l). D – I: Workman was defined under Section 2(1)(n) [now omitted].",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Provisions)",
+          "LIST-II (Sections)"
+        ],
+        "list1Title": "LIST-I (Provisions)",
+        "list2Title": "LIST-II (Sections)",
+        "rows": [
+          [
+            "A. Dependent",
+            "I. Section 2(1)(n)"
+          ],
+          [
+            "B. Partial Disablement",
+            "II. Section 2(1)(l)"
+          ],
+          [
+            "C. Total Disablement",
+            "III. Section 2(1)(g)"
+          ],
+          [
+            "D. Workman",
+            "IV. Section 2(1)(d)"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Dependent",
+            "item2": "I. Section 2(1)(n)"
+          },
+          {
+            "item1": "B. Partial Disablement",
+            "item2": "II. Section 2(1)(l)"
+          },
+          {
+            "item1": "C. Total Disablement",
+            "item2": "III. Section 2(1)(g)"
+          },
+          {
+            "item1": "D. Workman",
+            "item2": "IV. Section 2(1)(d)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-59",
+      "num": 59,
+      "type": "statements",
+      "topic": "Human Resource Planning & Staffing",
+      "text": "Which of the following points are guidelines for effective interview?",
+      "options": {
+        "A": "A, B, D, E Only",
+        "B": "A, C, D Only",
+        "C": "D, E, B Only",
+        "D": "B, C, D Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Effective interviews require proper planning based on job analysis, clear objectives, relevant candidate data, and a private physical setting. Interviewer bias must be avoided to maintain objectivity and fairness.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Careful plan thoroughly reviewed job analysis",
+        "B. Scientifically setting the objectives of interview",
+        "C. Allows biasness of interviewer",
+        "D. Relevant data about the candidate",
+        "E. Provide proper physical setting for privacy"
+      ]
+    },
+    {
+      "id": "pyq-dec25-60",
+      "num": 60,
+      "type": "mcq",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Primary Labour market means:",
+      "options": {
+        "A": "High wages and stable employment relationships.",
+        "B": "Low wages and experience unstable employment relationships.",
+        "C": "Most job search by employers and firm takes place on a national level.",
+        "D": "Most job search takes place at a local level in a local market."
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The primary labour market refers to jobs characterized by high wages, job security, stable employment relationships, and better working conditions, whereas secondary labour markets involve low wages and unstable employment."
+    },
+    {
+      "id": "pyq-dec25-61",
+      "num": 61,
+      "type": "mcq",
+      "topic": "Labour Legislation: BOCW Act",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Building and Other Construction Workers Welfare Cess Act, cess is levied at a rate not less than 1% and not exceeding 2% of the cost of construction. However, the cost of land and compensation paid under the Workmen's Compensation Act are excluded while calculating cess, so Assertion A is substantially correct while Reason R is incorrect.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-62",
+      "num": 62,
+      "type": "statements",
+      "topic": "Social Security & Welfare",
+      "text": "Under the Payment of Gratuity Act, 1972 disqualification from gratuity may occur due to:",
+      "options": {
+        "A": "A, B, C, D Only",
+        "B": "A, B, C, E Only",
+        "C": "C, D, E Only",
+        "D": "A, B, C Only"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Payment of Gratuity Act, gratuity can be forfeited in cases involving riotous or disorderly conduct, violence, or offences involving moral turpitude committed during employment. Resignation and change in job do not lead to disqualification from gratuity.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Riotous or disorderly conduct",
+        "B. Violence",
+        "C. Offence involving moral turpitude",
+        "D. Resignation",
+        "E. Change in job"
+      ]
+    },
+    {
+      "id": "pyq-dec25-63",
+      "num": 63,
+      "type": "statements",
+      "topic": "Human Resource Planning & Staffing",
+      "text": "Arrange the steps of the staffing process in the correct sequence.",
+      "options": {
+        "A": "A, B, C, D, E",
+        "B": "A, B, D, C, E",
+        "C": "B, D, C, A, E",
+        "D": "E, A, B, C, D"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence of the staffing process is: Manpower Planning (E) → Recruitment (A) → Selection (B) → Placement and Orientation (C) → Training and Development (D).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Recruitment (searching and attracting applicants)",
+        "B. Selection (choosing the most suitable candidate)",
+        "C. Placement and orientation (assigning the job and introducing organization culture)",
+        "D. Training and Development (improving knowledge, skills, attitudes)",
+        "E. Manpower planning (assessing current and future human resource needs)"
+      ]
+    },
+    {
+      "id": "pyq-dec25-64",
+      "num": 64,
+      "type": "match",
+      "topic": "Organizational Behaviour",
+      "text": "Match the following skills to career development:",
+      "options": {
+        "A": "A-II, B-I, C-III, D-IV",
+        "B": "A-III, B-IV, C-I, D-II",
+        "C": "A-II, B-III, C-IV, D-I",
+        "D": "A-I, B-IV, C-II, D-III"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – III: Mentoring involves guidance and role modeling by experienced individuals. B – IV: Coaching focuses on continuous guidance, ongoing meetings, and performance improvement. C – I: Job rotation develops a wider base of skills through varied job assignments. D – II: Project rotation exposes employees to different special projects and responsibilities.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Skills)",
+          "LIST-II (Features)"
+        ],
+        "list1Title": "LIST-I (Skills)",
+        "list2Title": "LIST-II (Features)",
+        "rows": [
+          [
+            "A. Mentoring",
+            "I. Assigns employees to various jobs so that they acquire a wider base of skills"
+          ],
+          [
+            "B. Coaching",
+            "II. Rotation across special projects"
+          ],
+          [
+            "C. Job Rotation",
+            "III. Orientation by senior and junior, peers role modeling, showing contacts"
+          ],
+          [
+            "D. Project Rotation",
+            "IV. Ongoing, spontaneous, meetings to discuss the employees career goals"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Mentoring",
+            "item2": "I. Assigns employees to various jobs so that they acquire a wider base of skills"
+          },
+          {
+            "item1": "B. Coaching",
+            "item2": "II. Rotation across special projects"
+          },
+          {
+            "item1": "C. Job Rotation",
+            "item2": "III. Orientation by senior and junior, peers role modeling, showing contacts"
+          },
+          {
+            "item1": "D. Project Rotation",
+            "item2": "IV. Ongoing, spontaneous, meetings to discuss the employees career goals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-65",
+      "num": 65,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Which limitation is most often cited against the quantitative approach?",
+      "options": {
+        "A": "It is incomplete with technology",
+        "B": "It discourages systematic decision-making",
+        "C": "It overemphasizes intuition",
+        "D": "It ignores social and behavioral variables"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The quantitative approach mainly focuses on mathematical and statistical models for decision-making, and a major criticism is that it ignores human, social, and behavioral aspects of organizations."
+    },
+    {
+      "id": "pyq-dec25-66",
+      "num": 66,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Both statements accurately describe the pluralist perspective. However, Reason R does not directly explain Assertion A because Assertion A discusses the composition of the organization into sectional groups, whereas Reason R explains the nature of conflict in pluralism.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-67",
+      "num": 67,
+      "type": "mcq",
+      "topic": "Constitutional Labour Rights",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Assertion A is based on Article 38 of the Directive Principles of State Policy (aiming at social, economic, and political justice), while Reason R is based on Article 39 (protecting workers, women, and children from exploitation). Both are correct, but Reason R is a separate related Directive Principle rather than a direct explanation of Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-68",
+      "num": 68,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Fringe benefits improve employee welfare, morale, and satisfaction, helping attract talent and strengthen the company's reputation among employees and customers, so Reason R explains Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-69",
+      "num": 69,
+      "type": "mcq",
+      "topic": "Social Security & Welfare",
+      "text": "Which one of the following is not covered under the Employee's State Insurance Act, 1948?",
+      "options": {
+        "A": "Sickness benefit",
+        "B": "Medical benefit",
+        "C": "Funeral expenses",
+        "D": "Old age pension"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The ESI Act provides sickness benefit, medical benefit, maternity benefit, disablement benefit, and funeral expenses; old age pension is not covered under this Act."
+    },
+    {
+      "id": "pyq-dec25-70",
+      "num": 70,
+      "type": "match",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-II, B-I, C-III, D-IV",
+        "B": "A-II, B-III, C-IV, D-I",
+        "C": "A-III, B-IV, C-II, D-I",
+        "D": "A-III, B-IV, C-I, D-II"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: Halsey Plan guarantees predetermined time wages with an incentive for time saved. B – I: Rowan Plan provides minimum time wages along with a bonus based on efficiency. C – III: Task Wage System pays workers fixed wages per completed task. D – IV: Incentive Bonus provides additional earnings over and above regular wages.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Incentive Plan/system)",
+          "LIST-II (Objective)"
+        ],
+        "list1Title": "LIST-I (Incentive Plan/system)",
+        "list2Title": "LIST-II (Objective)",
+        "rows": [
+          [
+            "A. Halsey Premium Plan",
+            "I. A Minimum wage on the basis of time is offered to the worker"
+          ],
+          [
+            "B. Rowan Premium System",
+            "II. The worker are paid a time wage which is predetermined and uniform for all workers"
+          ],
+          [
+            "C. Task Wage System",
+            "III. Worker are paid task wages which are fixed per task"
+          ],
+          [
+            "D. Incentive Bonus",
+            "IV. A worker receives in the form of earning over and above his regular earnings"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Halsey Premium Plan",
+            "item2": "I. A Minimum wage on the basis of time is offered to the worker"
+          },
+          {
+            "item1": "B. Rowan Premium System",
+            "item2": "II. The worker are paid a time wage which is predetermined and uniform for all workers"
+          },
+          {
+            "item1": "C. Task Wage System",
+            "item2": "III. Worker are paid task wages which are fixed per task"
+          },
+          {
+            "item1": "D. Incentive Bonus",
+            "item2": "IV. A worker receives in the form of earning over and above his regular earnings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-71",
+      "num": 71,
+      "type": "match",
+      "topic": "Organizational Behaviour",
+      "text": "The personal characteristics of effective managers mainly as proposed by the following:",
+      "options": {
+        "A": "A-IV, B-I, C-II, D-III",
+        "B": "A-IV, B-II, C-I, D-III",
+        "C": "A-II, B-III, C-I, D-IV",
+        "D": "A-III, B-I, C-II, D-IV"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Ghiselli (1971) emphasized need for self-fulfillment and occupational achievement. B – I: Bray and Campbell (1974) highlighted resistance to stress and tolerance for uncertainty. C – II: McClelland (1967, 1975) focused on need for achievement and power motives. D – III: Miner (1978) emphasized competitiveness and assertiveness in managerial motivation.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I",
+          "LIST-II"
+        ],
+        "list1Title": "LIST-I",
+        "list2Title": "LIST-II",
+        "rows": [
+          [
+            "A. Ghiselli (1971)",
+            "I. Resistance to stress and Tolerance for Uncertainity"
+          ],
+          [
+            "B. Bray and Campbell (1974)",
+            "II. Need for Achievement and Power"
+          ],
+          [
+            "C. McClelland (1967, 1975)",
+            "III. Competitive and Assertive"
+          ],
+          [
+            "D. Miner (1978)",
+            "IV. Need for self - fulfillment and occupational achievement"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Ghiselli (1971)",
+            "item2": "I. Resistance to stress and Tolerance for Uncertainity"
+          },
+          {
+            "item1": "B. Bray and Campbell (1974)",
+            "item2": "II. Need for Achievement and Power"
+          },
+          {
+            "item1": "C. McClelland (1967, 1975)",
+            "item2": "III. Competitive and Assertive"
+          },
+          {
+            "item1": "D. Miner (1978)",
+            "item2": "IV. Need for self - fulfillment and occupational achievement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-72",
+      "num": 72,
+      "type": "statements",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "The Industrial Disputes Act, 1947 empowers the State Govt. to issue orders in respect the matters:",
+      "options": {
+        "A": "A and B Only",
+        "B": "A, B, C and D Only",
+        "C": "A, B and D Only",
+        "D": "A and D Only"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Industrial Disputes Act, 1947 empowers the government to prohibit strikes/lock-outs (A), appoint adjudicating authorities like Labour Courts/Industrial Tribunals (B), and regulate public utility services (D). Trade unions are governed by the Trade Unions Act, 1926, and health/welfare provisions are covered under laws like the Factories Act.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Prohibiting strikes or lock-outs generally in connection with any Industrial Disputes.",
+        "B. Appointing Industrial Courts",
+        "C. Matters related to Trade Unions",
+        "D. Regulating or controlling the working of any public utility service",
+        "E. Matters related to health and welfare"
+      ]
+    },
+    {
+      "id": "pyq-dec25-73",
+      "num": 73,
+      "type": "statements",
+      "topic": "Trade Unionism & Law",
+      "text": "The main assumptions of the marginal revenue productivity theory of the demand for labour are:",
+      "options": {
+        "A": "A, C and D Only",
+        "B": "A, B and E Only",
+        "C": "A, B and C Only",
+        "D": "A, B, C and E Only"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Marginal Revenue Productivity Theory assumes homogeneous workers (A), perfectly competitive firms with no monopsony/buying power (B), and no trade union impact on labour supply (C). Statement D is incorrect because the industry supply (not demand) of labour is assumed to be perfectly elastic, and Statement E is incorrect because firms have no monopsony power.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Workers are homogeneous in terms of their ability and productivity",
+        "B. Firms have no buying power when demanding workers",
+        "C. Trade unions have no impact on the available labour supply",
+        "D. The industry demand of labour is assumed to be perfectly elastic",
+        "E. They have monopsony power."
+      ]
+    },
+    {
+      "id": "pyq-dec25-74",
+      "num": 74,
+      "type": "match",
+      "topic": "Social Security & Welfare",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-I, B-III, C-II, D-IV",
+        "B": "A-II, B-III, C-IV, D-I",
+        "C": "A-IV, B-I, C-III, D-II",
+        "D": "A-IV, B-III, C-II, D-I"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – IV: Protective labour laws set minimum standards for safety, health, and working conditions. B – III: Regulative labour laws govern employer-employee relations and dispute settlement. C – II: Social security laws provide benefits during contingencies like sickness, accident, old age, and unemployment. D – I: Welfare legislation promotes general welfare and improves living conditions.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Types of Labour Legislations)",
+          "LIST-II (Purpose)"
+        ],
+        "list1Title": "LIST-I (Types of Labour Legislations)",
+        "list2Title": "LIST-II (Purpose)",
+        "rows": [
+          [
+            "A. Protective Labour Legislation",
+            "I. Promoting general welfare of the workers and improve living conditions"
+          ],
+          [
+            "B. Regulative Labour Legislation",
+            "II. Benefits during certain contingencies of life of the workers"
+          ],
+          [
+            "C. Social Security Legislation",
+            "III. Relationship between employers and employees and to provide methods of setting industrial disputes"
+          ],
+          [
+            "D. Welfare Legislation",
+            "IV. Laying minimum labour standards and improve working condition"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Protective Labour Legislation",
+            "item2": "I. Promoting general welfare of the workers and improve living conditions"
+          },
+          {
+            "item1": "B. Regulative Labour Legislation",
+            "item2": "II. Benefits during certain contingencies of life of the workers"
+          },
+          {
+            "item1": "C. Social Security Legislation",
+            "item2": "III. Relationship between employers and employees and to provide methods of setting industrial disputes"
+          },
+          {
+            "item1": "D. Welfare Legislation",
+            "item2": "IV. Laying minimum labour standards and improve working condition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-75",
+      "num": 75,
+      "type": "match",
+      "topic": "HRM & Labour Welfare",
+      "text": "Match the characteristics of programmed and non-programmed decisions:",
+      "options": {
+        "A": "A-II, B-III, C-I, D-IV",
+        "B": "A-III, B-II, C-IV, D-I",
+        "C": "A-III, B-I, C-II, D-IV",
+        "D": "A-IV, B-II, C-I, D-III"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: Programmed decisions have clear goals; non-programmed decisions have vague goals. B – III: Programmed decisions have minor consequences; non-programmed decisions have major consequences. C – I: Programmed decisions are repetitive/routine; non-programmed decisions are new/unusual. D – IV: Programmed decisions are well-structured; non-programmed decisions are poorly structured.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Characteristics)",
+          "LIST-II (Programmed and Non-programmed Decisions)"
+        ],
+        "list1Title": "LIST-I (Characteristics)",
+        "list2Title": "LIST-II (Programmed and Non-programmed Decisions)",
+        "rows": [
+          [
+            "A. Goals",
+            "I. Repetitive, Routine, New and Unusual"
+          ],
+          [
+            "B. Consequences",
+            "II. Clear and Vague"
+          ],
+          [
+            "C. Frequency",
+            "III. Minor and Major"
+          ],
+          [
+            "D. Type of decision",
+            "IV. Well structured and poorly structured"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Goals",
+            "item2": "I. Repetitive, Routine, New and Unusual"
+          },
+          {
+            "item1": "B. Consequences",
+            "item2": "II. Clear and Vague"
+          },
+          {
+            "item1": "C. Frequency",
+            "item2": "III. Minor and Major"
+          },
+          {
+            "item1": "D. Type of decision",
+            "item2": "IV. Well structured and poorly structured"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-76",
+      "num": 76,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Arrange the following stages of disciplinary procedures in ascending order in Indian Industries.",
+      "options": {
+        "A": "A, C, D, E, B",
+        "B": "A, B, C, D, E",
+        "C": "A, D, B, C, E",
+        "D": "A, B, D, C, E"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence of disciplinary procedure is: Issuing a letter of charge (A) → Consideration of the explanation (B) → Show cause notice and full-fledged enquiry (C) → Considering the enquiry proceeding and findings (D) → Follow-up (E).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Issuing a letter of charge to the employee calling upon him for explanation.",
+        "B. Consideration of the explanation.",
+        "C. Show cause notice and full fledged enquiry.",
+        "D. Considering the enquiry proceeding and findings.",
+        "E. Follow-up."
+      ]
+    },
+    {
+      "id": "pyq-dec25-77",
+      "num": 77,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Arrange the following stages in the evolution of HRM in the correct chronological order.",
+      "options": {
+        "A": "A, C, D, B, E",
+        "B": "B, E, D, C, A",
+        "C": "B, A, D, E, C",
+        "D": "B, D, A, E, C"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The chronological order in the evolution of HRM is: Scientific Management (B) → Human Relations Management (A) → Personnel Management (D) → Human Resource Development (E) → Strategic HRM (C).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Human Relations Management",
+        "B. Scientific Management",
+        "C. Strategic HRM",
+        "D. Personnel Management",
+        "E. Human Resource Development"
+      ]
+    },
+    {
+      "id": "pyq-dec25-78",
+      "num": 78,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "\"Our boat' attitude refers:",
+      "options": {
+        "A": "Get off, if you do not like it.",
+        "B": "We sail together. Do not rock the boat.",
+        "C": "It is our common enterprise. Let us combine our efforts to better it.",
+        "D": "With a sense of ownership and pride."
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The \"Our boat\" attitude reflects teamwork, collective responsibility, and cooperation, encouraging employees to treat the organization as a shared enterprise and work together for improvement."
+    },
+    {
+      "id": "pyq-dec25-79",
+      "num": 79,
+      "type": "match",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Match the LIST-I with LIST-II:",
+      "options": {
+        "A": "A-I, B-IV, C-II, D-III",
+        "B": "A-III, B-II, C-I, D-IV",
+        "C": "A-I, B-III, C-IV, D-II",
+        "D": "A-I, B-III, C-II, D-IV"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – I: Economic causes involve wages, bonuses, and financial issues. B – IV: Institutional causes relate to union recognition and industrial relations machinery. C – II: Psychological causes stem from attitudes, perceptions, and behavioural maladjustment. D – III: Denial of legal and contractual rights includes violations of collective agreements.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Mains Causes of Industrial Disputes)",
+          "LIST-II (Specific causes of Industrial Disputes)"
+        ],
+        "list1Title": "LIST-I (Mains Causes of Industrial Disputes)",
+        "list2Title": "LIST-II (Specific causes of Industrial Disputes)",
+        "rows": [
+          [
+            "A. Economic",
+            "I. Wage structure and demands for higher wages"
+          ],
+          [
+            "B. Institutional",
+            "II. Behavioural maladjustment"
+          ],
+          [
+            "C. Psychological",
+            "III. Violation of collective agreement"
+          ],
+          [
+            "D. Denial of legal and contractual rights",
+            "IV. Recognition of unions"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. Economic",
+            "item2": "I. Wage structure and demands for higher wages"
+          },
+          {
+            "item1": "B. Institutional",
+            "item2": "II. Behavioural maladjustment"
+          },
+          {
+            "item1": "C. Psychological",
+            "item2": "III. Violation of collective agreement"
+          },
+          {
+            "item1": "D. Denial of legal and contractual rights",
+            "item2": "IV. Recognition of unions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-80",
+      "num": 80,
+      "type": "mcq",
+      "topic": "Corporate Ethics & Values",
+      "text": "Whistle - blowing is concerned with ___________:",
+      "options": {
+        "A": "Best work done by the organisation.",
+        "B": "Achievement of the targets.",
+        "C": "Wrong doing in an organisation.",
+        "D": "Develop a new strategy."
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Whistle-blowing refers to reporting unethical, illegal, or improper activities occurring within an organization to protect organizational integrity and public interest."
+    },
+    {
+      "id": "pyq-dec25-81",
+      "num": 81,
+      "type": "match",
+      "topic": "Organizational Behaviour",
+      "text": "Match the training method with their characteristics:",
+      "options": {
+        "A": "A-II, B-IV, C-I, D-III",
+        "B": "A-III, B-IV, C-II, D-I",
+        "C": "A-III, B-II, C-IV, D-I",
+        "D": "A-II, B-III, C-IV, D-I"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "A – II: On-the-job training means learning while actually performing the job. B – IV: Vestibule training takes place in an artificial or simulated work setting. C – I: Apprenticeship combines classroom theoretical instruction with practical work experience. D – III: Case study develops analytical and problem-solving skills through real or hypothetical scenarios.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "table": {
+        "headers": [
+          "LIST-I (Methods)",
+          "LIST-II (Characteristics)"
+        ],
+        "list1Title": "LIST-I (Methods)",
+        "list2Title": "LIST-II (Characteristics)",
+        "rows": [
+          [
+            "A. On the job training",
+            "I. Combines classroom and practical learning"
+          ],
+          [
+            "B. Vestibule training",
+            "II. Learning while performing actual job"
+          ],
+          [
+            "C. Apprenticeship",
+            "III. Problem solving approach"
+          ],
+          [
+            "D. Case Study",
+            "IV. Training in simulated work environment"
+          ]
+        ],
+        "pairs": [
+          {
+            "item1": "A. On the job training",
+            "item2": "I. Combines classroom and practical learning"
+          },
+          {
+            "item1": "B. Vestibule training",
+            "item2": "II. Learning while performing actual job"
+          },
+          {
+            "item1": "C. Apprenticeship",
+            "item2": "III. Problem solving approach"
+          },
+          {
+            "item1": "D. Case Study",
+            "item2": "IV. Training in simulated work environment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-dec25-82",
+      "num": 82,
+      "type": "mcq",
+      "topic": "HRM & Labour Welfare",
+      "text": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R",
+      "options": {
+        "A": "Both A and R are correct and R is the correct explanation of A",
+        "B": "Both A and R are correct but R is NOT the correct explanation of A",
+        "C": "A is correct but R is not correct",
+        "D": "A is not correct but R is correct"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Assertion A accurately describes the purpose of NSAP in providing uniform national minimum social assistance, and Reason R makes a valid policy point about integrating various social assistance schemes. However, Reason R does not directly explain Assertion A.",
+      "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+    },
+    {
+      "id": "pyq-dec25-83",
+      "num": 83,
+      "type": "mcq",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "As per the Factories Act, 1948, Child means a person who has not completed his ________ years of age.",
+      "options": {
+        "A": "12 years",
+        "B": "14 years",
+        "C": "15 years",
+        "D": "18 years"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "As per the Factories Act, 1948, a \"child\" means a person who has not completed 15 years of age."
+    },
+    {
+      "id": "pyq-dec25-84",
+      "num": 84,
+      "type": "statements",
+      "topic": "Organizational Behaviour",
+      "text": "Arrange the steps of the planning and decision-making process in the correct sequence.",
+      "options": {
+        "A": "A, B, C, D, E",
+        "B": "B, A, C, D, E",
+        "C": "B, D, C, A, E",
+        "D": "D, A, B, C, E"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence is: Establishing objectives (B) → Developing premises/assumptions (D) → Identifying and evaluating alternatives (C) → Selecting the best alternative (A) → Implementing the plan and following up (E).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Selecting the best alternative (decision-making)",
+        "B. Establishing objectives",
+        "C. Identifying and evaluating alternatives",
+        "D. Developing premises/assumptions",
+        "E. Implementing the plan and following up"
+      ]
+    },
+    {
+      "id": "pyq-dec25-85",
+      "num": 85,
+      "type": "statements",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Labour welfare provisions in the Inter - State Migrant Workmen Act, 1979:",
+      "options": {
+        "A": "A, B, C Only",
+        "B": "C, D, E Only",
+        "C": "D, E, A Only",
+        "D": "A, B, D Only"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The Inter-State Migrant Workmen Act, 1979 provides for regular payment of wages (A), equal pay for equal work irrespective of sex (B), and free medical facilities (D). Crèche and canteen are not the primary welfare provisions listed under this specific item.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Regular payment of wages as fixed under the Minimum Wages Act, 1948",
+        "B. Equal pay for equal work irrespective sex",
+        "C. Provision of Crèche",
+        "D. Provision of medical facilities free of charge",
+        "E. Provision of canteen"
+      ]
+    },
+    {
+      "id": "pyq-dec25-86",
+      "num": 86,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Arrange the following actions in sequence to understand how change unfolds.",
+      "options": {
+        "A": "B, D, A, C",
+        "B": "A, B, C, D",
+        "C": "A, C, B, D",
+        "D": "B, C, A, D"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The correct sequence of how change unfolds is: Fine Tuning (B: minor improvements to maintain alignment with the environment) → Incremental Adjustment (C: gradual small changes in systems or processes) → Modular Transformations (A: major changes in one or more departments or units) → Corporate Transformations (D: large-scale change affecting the whole organization).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Modular Transformations",
+        "B. Fine Tuning",
+        "C. Incremental Adjustment",
+        "D. Corporate Transformations"
+      ]
+    },
+    {
+      "id": "pyq-dec25-87",
+      "num": 87,
+      "type": "statements",
+      "topic": "Trade Unionism & Law",
+      "text": "Which among the following are functions relating to Trade Unions members -",
+      "options": {
+        "A": "A, B and E Only",
+        "B": "A, B and C Only",
+        "C": "A, C and D Only",
+        "D": "A, C and E Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Trade unions directly help their members by redressing grievances (A), making workers aware of their rights and duties (B), and protecting them from unfair labour practices by employers (E). Maintaining discipline and avoiding unfair labour practices are broader industrial relations functions.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. To help in grievance redressal of employees.",
+        "B. To make workers conscious of their rights and duties.",
+        "C. To help maintenance of discipline.",
+        "D. To avoid unfair labour practices.",
+        "E. To protect workers from unfair labour practices by employer."
+      ]
+    },
+    {
+      "id": "pyq-dec25-88",
+      "num": 88,
+      "type": "statements",
+      "topic": "Labour Legislation: Factories Act",
+      "text": "Labour welfare provisions under Factories Act, 1948:",
+      "options": {
+        "A": "A, B, C, Only",
+        "B": "B, C, E Only",
+        "C": "A, C, E Only",
+        "D": "C, D, E Only"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Factories Act, 1948, washing facilities are mandatory (A), shelters/rest rooms/lunch rooms are required where more than 150 workers are employed (C), and welfare officers are required where 500 or more workers are employed (E). Canteens are generally required where 250 or more workers are employed (not 100), and crèches are required where more than 30 women workers are employed.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Washing facilities",
+        "B. Canteen if employing 100 or more workers",
+        "C. Shelters, rest rooms, lunch rooms if employing more than 150 workers",
+        "D. Creche if employing more than 50 workers",
+        "E. Welfare officers if employing 500 or more workers"
+      ]
+    },
+    {
+      "id": "pyq-dec25-89",
+      "num": 89,
+      "type": "statements",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Under the Employees Provident Funds Act, 1952 which of the following is not included in the definition of basic wages?",
+      "options": {
+        "A": "(i) and (ii)",
+        "B": "(ii), (iii) and (iv)",
+        "C": "(i), (ii), (iii) and (iv)",
+        "D": "(i), (iii) and (iv)"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, the definition of \"basic wages\" specifically excludes the cash value of any food concession, dearness allowance, retaining allowance, and commission or similar allowances.",
+      "prompt": "Select one:",
+      "statements": [
+        "(i) Card [Cash] value of food concessions",
+        "(ii) Dearness allowance",
+        "(iii) Retaining allowance",
+        "(iv) Commission as fixed percentage of turnover"
+      ]
+    },
+    {
+      "id": "pyq-dec25-90",
+      "num": 90,
+      "type": "statements",
+      "topic": "Organizational Behaviour",
+      "text": "Arrange the theoretical development of work motivation as per their origin.",
+      "options": {
+        "A": "B, D, E, A, C",
+        "B": "B, C, D, A, E",
+        "C": "A, D, E, B, C",
+        "D": "B, E, C, A, D"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The chronological development of work motivation theories is: Scientific Management (B) → Human Relations (C) → Maslow's Hierarchy of Needs (D) → Herzberg's Motivator-Hygiene Theory (A) → Alderfer's ERG Theory (E).",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Herzberg (Motivators and Hygiene Factors)",
+        "B. Scientific Management (Wage Incentives)",
+        "C. Human Relations (Economic Security and Working Conditions)",
+        "D. Maslow (Hierarchy of Needs)",
+        "E. Alderfer (ERG Needs)"
+      ]
+    },
+    {
+      "id": "pyq-dec25-91",
+      "num": 91,
+      "type": "comprehension",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Deduction for damage to machinery is valid only if:",
+      "options": {
+        "A": "It is consented by employee",
+        "B": "It is authorized after proper enquiry",
+        "C": "It is within 50% of salary",
+        "D": "It is approved by union"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under the Payment of Wages Act, deduction for damage or loss can be made only when the employee is given a proper opportunity of being heard and the deduction is legally authorized.",
+      "passageTitle": "Comprehension Passage (Questions 91 to 95) — Case Study (Payment of Wages Act, 1936)",
+      "passageText": "Mr. Gaurav Singh works as a machine operator in Sunrise Engineering Ltd., Pune. He draws a wages of ₹18,000 per month. The company pays wages on the 10th of every month. In January 2022, due to a financial audit, the employer delayed wage payment and paid Gaurav on the 25th of February 2022. Gaurav also noticed deductions in his wages: ₹1,500 towards damage to machinery without proper enquiry, and ₹2,000 deducted for union subscription, though he had never given consent. Feeling aggrieved, Gaurav approached the Inspector under the Payment of Wages Act, 1936.\n\nUnder the Act, wages must be paid within 7th/10th of the following month depending on the number of employees (Sec. 5). Deductions are allowed only for specified purposes like fines, absence from duty, accommodation, recovery of advances, etc. (Sec. 7). Any unauthorized or excessive deductions are unlawful. The authority under Sec. 15 can direct refund of illegal deductions and compensation.\n\nThus, Gaurav's delayed wage payment and unauthorized deductions are clear violations of the Payment of Wages Act, 1936. The employer may face penalty, and Gaurav is entitled to recover deducted [wages] with compensation."
+    },
+    {
+      "id": "pyq-dec25-92",
+      "num": 92,
+      "type": "comprehension",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "Who can direct refund of illegal deductions and compensations?",
+      "options": {
+        "A": "Labour Court",
+        "B": "Inspector",
+        "C": "Authority under Sec. 15",
+        "D": "HR Manager"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Under Section 15 of the Payment of Wages Act, the appointed authority can direct the refund of illegal deductions along with compensation.",
+      "passageTitle": "Comprehension Passage (Questions 91 to 95) — Case Study (Payment of Wages Act, 1936)",
+      "passageText": "Mr. Gaurav Singh works as a machine operator in Sunrise Engineering Ltd., Pune. He draws a wages of ₹18,000 per month. The company pays wages on the 10th of every month. In January 2022, due to a financial audit, the employer delayed wage payment and paid Gaurav on the 25th of February 2022. Gaurav also noticed deductions in his wages: ₹1,500 towards damage to machinery without proper enquiry, and ₹2,000 deducted for union subscription, though he had never given consent. Feeling aggrieved, Gaurav approached the Inspector under the Payment of Wages Act, 1936.\n\nUnder the Act, wages must be paid within 7th/10th of the following month depending on the number of employees (Sec. 5). Deductions are allowed only for specified purposes like fines, absence from duty, accommodation, recovery of advances, etc. (Sec. 7). Any unauthorized or excessive deductions are unlawful. The authority under Sec. 15 can direct refund of illegal deductions and compensation.\n\nThus, Gaurav's delayed wage payment and unauthorized deductions are clear violations of the Payment of Wages Act, 1936. The employer may face penalty, and Gaurav is entitled to recover deducted [wages] with compensation."
+    },
+    {
+      "id": "pyq-dec25-93",
+      "num": 93,
+      "type": "comprehension",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "By which date should wages be paid under the Act (for more than 1,000 employees)?",
+      "options": {
+        "A": "1st of the month",
+        "B": "5th of the following month",
+        "C": "7th of the following month",
+        "D": "10th of the following month"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "For establishments employing more than 1,000 employees, wages must be paid before the expiry of the 10th day of the following month.",
+      "passageTitle": "Comprehension Passage (Questions 91 to 95) — Case Study (Payment of Wages Act, 1936)",
+      "passageText": "Mr. Gaurav Singh works as a machine operator in Sunrise Engineering Ltd., Pune. He draws a wages of ₹18,000 per month. The company pays wages on the 10th of every month. In January 2022, due to a financial audit, the employer delayed wage payment and paid Gaurav on the 25th of February 2022. Gaurav also noticed deductions in his wages: ₹1,500 towards damage to machinery without proper enquiry, and ₹2,000 deducted for union subscription, though he had never given consent. Feeling aggrieved, Gaurav approached the Inspector under the Payment of Wages Act, 1936.\n\nUnder the Act, wages must be paid within 7th/10th of the following month depending on the number of employees (Sec. 5). Deductions are allowed only for specified purposes like fines, absence from duty, accommodation, recovery of advances, etc. (Sec. 7). Any unauthorized or excessive deductions are unlawful. The authority under Sec. 15 can direct refund of illegal deductions and compensation.\n\nThus, Gaurav's delayed wage payment and unauthorized deductions are clear violations of the Payment of Wages Act, 1936. The employer may face penalty, and Gaurav is entitled to recover deducted [wages] with compensation."
+    },
+    {
+      "id": "pyq-dec25-94",
+      "num": 94,
+      "type": "comprehension",
+      "topic": "HRM & Labour Welfare",
+      "text": "Which of the following is an unauthorized deduction in this case?",
+      "options": {
+        "A": "Union subscription without consent",
+        "B": "Absence from duty",
+        "C": "Accommodation charges",
+        "D": "Advance recovery"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Deduction for union subscription is valid only with the employee's consent; deducting ₹2,000 without Gaurav's consent is an unauthorized deduction.",
+      "passageTitle": "Comprehension Passage (Questions 91 to 95) — Case Study (Payment of Wages Act, 1936)",
+      "passageText": "Mr. Gaurav Singh works as a machine operator in Sunrise Engineering Ltd., Pune. He draws a wages of ₹18,000 per month. The company pays wages on the 10th of every month. In January 2022, due to a financial audit, the employer delayed wage payment and paid Gaurav on the 25th of February 2022. Gaurav also noticed deductions in his wages: ₹1,500 towards damage to machinery without proper enquiry, and ₹2,000 deducted for union subscription, though he had never given consent. Feeling aggrieved, Gaurav approached the Inspector under the Payment of Wages Act, 1936.\n\nUnder the Act, wages must be paid within 7th/10th of the following month depending on the number of employees (Sec. 5). Deductions are allowed only for specified purposes like fines, absence from duty, accommodation, recovery of advances, etc. (Sec. 7). Any unauthorized or excessive deductions are unlawful. The authority under Sec. 15 can direct refund of illegal deductions and compensation.\n\nThus, Gaurav's delayed wage payment and unauthorized deductions are clear violations of the Payment of Wages Act, 1936. The employer may face penalty, and Gaurav is entitled to recover deducted [wages] with compensation."
+    },
+    {
+      "id": "pyq-dec25-95",
+      "num": 95,
+      "type": "comprehension",
+      "topic": "Labour Legislation: Wage Laws",
+      "text": "What was Mr. Gaurav's monthly wage?",
+      "options": {
+        "A": "₹10,000",
+        "B": "₹15,000",
+        "C": "₹18,000",
+        "D": "₹20,000"
+      },
+      "answer": "C",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The case study explicitly states that Mr. Gaurav Singh draws wages of ₹18,000 per month.",
+      "passageTitle": "Comprehension Passage (Questions 91 to 95) — Case Study (Payment of Wages Act, 1936)",
+      "passageText": "Mr. Gaurav Singh works as a machine operator in Sunrise Engineering Ltd., Pune. He draws a wages of ₹18,000 per month. The company pays wages on the 10th of every month. In January 2022, due to a financial audit, the employer delayed wage payment and paid Gaurav on the 25th of February 2022. Gaurav also noticed deductions in his wages: ₹1,500 towards damage to machinery without proper enquiry, and ₹2,000 deducted for union subscription, though he had never given consent. Feeling aggrieved, Gaurav approached the Inspector under the Payment of Wages Act, 1936.\n\nUnder the Act, wages must be paid within 7th/10th of the following month depending on the number of employees (Sec. 5). Deductions are allowed only for specified purposes like fines, absence from duty, accommodation, recovery of advances, etc. (Sec. 7). Any unauthorized or excessive deductions are unlawful. The authority under Sec. 15 can direct refund of illegal deductions and compensation.\n\nThus, Gaurav's delayed wage payment and unauthorized deductions are clear violations of the Payment of Wages Act, 1936. The employer may face penalty, and Gaurav is entitled to recover deducted [wages] with compensation."
+    },
+    {
+      "id": "pyq-dec25-96",
+      "num": 96,
+      "type": "comprehension",
+      "topic": "Corporate Ethics & Values",
+      "text": "Honesty and loyalty are ingredients of:",
+      "options": {
+        "A": "Value",
+        "B": "Moral",
+        "C": "Ethics",
+        "D": "Integrity"
+      },
+      "answer": "D",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The passage explicitly states that honesty and loyalty are ingredients of integrity.",
+      "passageTitle": "Comprehension Passage (Questions 96 to 100) — Values & Ethics",
+      "passageText": "Values and ethics are an integral part of all organizational activities. They encompass all activities of an organization including leadership and decision making. Values are those abstract principles that are valued by others, individually or collectively. It is essential for any organization to adopt a vision that is consistent with its core values. Core values of an organization may be integrity, professionalism, team work, customer satisfaction, employee welfare, etc. Honesty and loyalty are ingredients of integrity. When values are shared by members of an organization, they become the basis of making judgements, assessing probable outcomes of contemplated actions, and choosing among alternatives. All members of the organization align their activities with respect to the values.\n\nYet, in another way, values can be considered as what one judges to be right. Values are moral, ethical and professional attitudes of character. Values guide action. They are the basis of the behaviour of people. Values constitute what is considered to be right in a profession, individually or organizationally. They are the beliefs of a person or social group regarding issues in which they have an emotional investment. Ethics are a set of rules that are explicitly adopted by a group of people. Values determine what is right or wrong, while doing right is known as ethics. To behave ethically is to behave in a manner consistent with what is right or moral. Ethics are thus internally defined and adopted, whilst morals tend to be externally imposed on other people. Therefore, ethics can also be defined as a system of moral since everyone is shaped to a large extent by their cultural setting."
+    },
+    {
+      "id": "pyq-dec25-97",
+      "num": 97,
+      "type": "statements",
+      "topic": "HRM & Labour Welfare",
+      "text": "Ethical behaviour is influenced by:",
+      "options": {
+        "A": "A, B and C Only",
+        "B": "C, D and E Only",
+        "C": "A, B and D Only",
+        "D": "B, C and E Only"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "Ethical behaviour is influenced by moral intensity, ethical intensity, and the situation in which a person has to make a decision.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Moral Intensity",
+        "B. Ethical Intensity",
+        "C. The Situation",
+        "D. Transparency",
+        "E. Fairness"
+      ],
+      "passageTitle": "Comprehension Passage (Questions 96 to 100) — Values & Ethics",
+      "passageText": "Values and ethics are an integral part of all organizational activities. They encompass all activities of an organization including leadership and decision making. Values are those abstract principles that are valued by others, individually or collectively. It is essential for any organization to adopt a vision that is consistent with its core values. Core values of an organization may be integrity, professionalism, team work, customer satisfaction, employee welfare, etc. Honesty and loyalty are ingredients of integrity. When values are shared by members of an organization, they become the basis of making judgements, assessing probable outcomes of contemplated actions, and choosing among alternatives. All members of the organization align their activities with respect to the values.\n\nYet, in another way, values can be considered as what one judges to be right. Values are moral, ethical and professional attitudes of character. Values guide action. They are the basis of the behaviour of people. Values constitute what is considered to be right in a profession, individually or organizationally. They are the beliefs of a person or social group regarding issues in which they have an emotional investment. Ethics are a set of rules that are explicitly adopted by a group of people. Values determine what is right or wrong, while doing right is known as ethics. To behave ethically is to behave in a manner consistent with what is right or moral. Ethics are thus internally defined and adopted, whilst morals tend to be externally imposed on other people. Therefore, ethics can also be defined as a system of moral since everyone is shaped to a large extent by their cultural setting."
+    },
+    {
+      "id": "pyq-dec25-98",
+      "num": 98,
+      "type": "comprehension",
+      "topic": "Corporate Ethics & Values",
+      "text": "Code of conduct translates the values into:",
+      "options": {
+        "A": "Expected behaviours of the members",
+        "B": "Specific behavioural standards",
+        "C": "Ethical or unethical behaviour of the members",
+        "D": "Day-to-day working including decision making"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "While values are broad principles, a code of conduct translates these values into clear, specific behavioural standards that guide acceptable and unacceptable conduct in the organization.",
+      "passageTitle": "Comprehension Passage (Questions 96 to 100) — Values & Ethics",
+      "passageText": "Values and ethics are an integral part of all organizational activities. They encompass all activities of an organization including leadership and decision making. Values are those abstract principles that are valued by others, individually or collectively. It is essential for any organization to adopt a vision that is consistent with its core values. Core values of an organization may be integrity, professionalism, team work, customer satisfaction, employee welfare, etc. Honesty and loyalty are ingredients of integrity. When values are shared by members of an organization, they become the basis of making judgements, assessing probable outcomes of contemplated actions, and choosing among alternatives. All members of the organization align their activities with respect to the values.\n\nYet, in another way, values can be considered as what one judges to be right. Values are moral, ethical and professional attitudes of character. Values guide action. They are the basis of the behaviour of people. Values constitute what is considered to be right in a profession, individually or organizationally. They are the beliefs of a person or social group regarding issues in which they have an emotional investment. Ethics are a set of rules that are explicitly adopted by a group of people. Values determine what is right or wrong, while doing right is known as ethics. To behave ethically is to behave in a manner consistent with what is right or moral. Ethics are thus internally defined and adopted, whilst morals tend to be externally imposed on other people. Therefore, ethics can also be defined as a system of moral since everyone is shaped to a large extent by their cultural setting."
+    },
+    {
+      "id": "pyq-dec25-99",
+      "num": 99,
+      "type": "comprehension",
+      "topic": "Corporate Ethics & Values",
+      "text": "Values are the principles and priorities that helps:",
+      "options": {
+        "A": "One to take decisions",
+        "B": "To meet the deadline for target achievement",
+        "C": "To increase the project margin",
+        "D": "To understand the relationship to the organization"
+      },
+      "answer": "A",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The passage states that shared values become the basis for making judgements, assessing probable outcomes, and choosing among alternatives—thereby helping individuals and organizations make decisions.",
+      "passageTitle": "Comprehension Passage (Questions 96 to 100) — Values & Ethics",
+      "passageText": "Values and ethics are an integral part of all organizational activities. They encompass all activities of an organization including leadership and decision making. Values are those abstract principles that are valued by others, individually or collectively. It is essential for any organization to adopt a vision that is consistent with its core values. Core values of an organization may be integrity, professionalism, team work, customer satisfaction, employee welfare, etc. Honesty and loyalty are ingredients of integrity. When values are shared by members of an organization, they become the basis of making judgements, assessing probable outcomes of contemplated actions, and choosing among alternatives. All members of the organization align their activities with respect to the values.\n\nYet, in another way, values can be considered as what one judges to be right. Values are moral, ethical and professional attitudes of character. Values guide action. They are the basis of the behaviour of people. Values constitute what is considered to be right in a profession, individually or organizationally. They are the beliefs of a person or social group regarding issues in which they have an emotional investment. Ethics are a set of rules that are explicitly adopted by a group of people. Values determine what is right or wrong, while doing right is known as ethics. To behave ethically is to behave in a manner consistent with what is right or moral. Ethics are thus internally defined and adopted, whilst morals tend to be externally imposed on other people. Therefore, ethics can also be defined as a system of moral since everyone is shaped to a large extent by their cultural setting."
+    },
+    {
+      "id": "pyq-dec25-100",
+      "num": 100,
+      "type": "statements",
+      "topic": "Corporate Ethics & Values",
+      "text": "Which among the following are values constitute what is considered to be right in a profession?",
+      "options": {
+        "A": "A and B Only",
+        "B": "A and C Only",
+        "C": "B and D Only",
+        "D": "C and D Only"
+      },
+      "answer": "B",
+      "marks": 2,
+      "negativeMarks": 0,
+      "explanation": "The passage directly states that values constitute what is considered to be right in a profession, individually or organizationally.",
+      "prompt": "Choose the correct answer from the options given below:",
+      "statements": [
+        "A. Individually",
+        "B. Ethically",
+        "C. Organizationally",
+        "D. Morally"
+      ],
+      "passageTitle": "Comprehension Passage (Questions 96 to 100) — Values & Ethics",
+      "passageText": "Values and ethics are an integral part of all organizational activities. They encompass all activities of an organization including leadership and decision making. Values are those abstract principles that are valued by others, individually or collectively. It is essential for any organization to adopt a vision that is consistent with its core values. Core values of an organization may be integrity, professionalism, team work, customer satisfaction, employee welfare, etc. Honesty and loyalty are ingredients of integrity. When values are shared by members of an organization, they become the basis of making judgements, assessing probable outcomes of contemplated actions, and choosing among alternatives. All members of the organization align their activities with respect to the values.\n\nYet, in another way, values can be considered as what one judges to be right. Values are moral, ethical and professional attitudes of character. Values guide action. They are the basis of the behaviour of people. Values constitute what is considered to be right in a profession, individually or organizationally. They are the beliefs of a person or social group regarding issues in which they have an emotional investment. Ethics are a set of rules that are explicitly adopted by a group of people. Values determine what is right or wrong, while doing right is known as ethics. To behave ethically is to behave in a manner consistent with what is right or moral. Ethics are thus internally defined and adopted, whilst morals tend to be externally imposed on other people. Therefore, ethics can also be defined as a system of moral since everyone is shaped to a large extent by their cultural setting."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "pariksha-exam-pwa",
+  "version": "1.0.0",
+  "description": "Zero-backend, mobile-first PWA for Indian competitive exam prep (starting with UGC NET HRM Code 55) deployable seamlessly to Netlify.",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000",
+    "build:catalog": "node scripts/build-catalog.js",
+    "build": "node scripts/build-catalog.js"
+  },
+  "keywords": [
+    "pwa",
+    "ugc-net",
+    "hrm",
+    "code-55",
+    "nta-cbt",
+    "mock-test",
+    "offline-first",
+    "netlify"
+  ],
+  "author": "",
+  "license": "MIT"
+}

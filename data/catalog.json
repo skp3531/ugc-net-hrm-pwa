@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "appName": "Pariksha PWA - UGC NET HRM & Competitive Exams",
+  "updatedAt": "2026-11-26",
+  "defaultExam": "ugc-net",
+  "defaultSubject": "hrm-code-55",
+  "exams": [
+    {
+      "id": "ugc-net",
+      "name": "UGC NET",
+      "fullName": "National Eligibility Test (NTA UGC NET / JRF)",
+      "icon": "🎓",
+      "badge": "NTA CBT",
+      "accentColor": "#4f46e5",
+      "subjects": [
+        {
+          "id": "hrm-code-55",
+          "name": "HRM & Labour Welfare (Code 55)",
+          "code": "Code 55",
+          "paper": "Paper II (Subject Core)",
+          "description": "Comprehensive prep covering Human Resource Management, Organizational Behaviour, Industrial Relations, Labour Laws, and Labour Welfare.",
+          "stats": {
+            "pyqCount": 2,
+            "mcqCount": 1,
+            "mockCount": 1,
+            "notesCount": 1
+          },
+          "categories": {
+            "pyq": [
+              {
+                "id": "pyq-dec-2025",
+                "title": "UGC NET Dec 2025 Solved Paper",
+                "subtitle": "Paper II: Labour Welfare / HRM (Code 55) - Official Solved Paper (All 100 Questions)",
+                "totalQuestions": 100,
+                "durationMinutes": 120,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/pyq-dec-2025.json"
+              },
+              {
+                "id": "pyq-june-2025",
+                "title": "UGC NET June 2025 Solved Paper",
+                "subtitle": "Paper II: Labour Welfare / HRM (Code 55) - Official Solved Paper with Explanations",
+                "totalQuestions": 100,
+                "durationMinutes": 120,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/pyq-june-2025.json"
+              }
+            ],
+            "mcq": [
+              {
+                "id": "mcq-labour-laws",
+                "title": "Topic-wise Practice: Labour Legislations & New Codes",
+                "subtitle": "Detailed Practice Questions with Instant Explanations & Section Citations",
+                "totalQuestions": 15,
+                "durationMinutes": 30,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/mcq-labour-laws.json"
+              }
+            ],
+            "mock": [
+              {
+                "id": "mock-test-1",
+                "title": "UGC NET Paper II Full-Length CBT Mock 01",
+                "subtitle": "NTA Style Computer Based Test (CBT) Simulator - Time Bound 40 Mins",
+                "totalQuestions": 20,
+                "durationMinutes": 40,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/mock-test-1.json"
+              }
+            ],
+            "notes": [
+              {
+                "id": "notes-labour-codes",
+                "title": "Master Revision Notes: 4 Labour Codes & Statutory Acts",
+                "subtitle": "High-Yield Summary, Quick Comparison Tables & Section Cheat Sheet for UGC NET HRM (Code 55)",
+                "totalQuestions": 0,
+                "durationMinutes": 0,
+                "marksPerQuestion": 2,
+                "negativeMarks": 0,
+                "file": "data/ugc-net/hrm-code-55/notes-labour-codes.json",
+                "readTime": "15 min read"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-font-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Pariksha - UGC NET HRM (Code 55) &amp; CBT Prep PWA</title>
+  
+  <!-- PWA & Mobile Meta Tags -->
+  <meta name="description" content="Zero-backend, offline-ready competitive exam prep, UGC NET HRM Code 55 solved PYQs, revision cheat sheets, and NTA CBT simulator." />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Pariksha" />
+  <meta name="format-detection" content="telephone=no" />
+  
+  <!-- Manifest & Favicons -->
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/app.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/nta-mock.css" />
+  <link rel="stylesheet" href="/css/dark-mode.css" />
+</head>
+<body>
+  <!-- PWA Install Banner (Triggers via beforeinstallprompt) -->
+  <aside class="pwa-install-banner hidden" id="pwa-install-banner">
+    <div class="pwa-banner-left">
+      <span class="pwa-banner-icon">📲</span>
+      <div>
+        <div class="pwa-banner-title">Install Pariksha App</div>
+        <div class="pwa-banner-sub">Practice 100% offline with instant native loading</div>
+      </div>
+    </div>
+    <button type="button" class="btn-install-cta" id="btn-install-pwa">Install</button>
+  </aside>
+
+  <!-- Sticky Top App Bar -->
+  <header class="app-top-bar" id="main-top-bar">
+    <div class="top-bar-brand">
+      <div class="brand-icon-wrap">
+        <img src="/icons/favicon.svg" alt="Pariksha Logo" class="brand-logo-img" />
+      </div>
+      <div>
+        <span class="brand-name">PARIKSHA</span>
+        <span class="brand-badge">UGC NET 55</span>
+      </div>
+    </div>
+
+    <div class="top-bar-actions">
+      <!-- Search button -->
+      <button type="button" class="btn-icon" id="btn-top-search" aria-label="Search Exam Content" title="Search Questions &amp; Acts">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+
+      <!-- Theme toggle button -->
+      <button type="button" class="btn-icon" id="btn-toggle-theme" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+        <!-- Injected via JavaScript -->
+      </button>
+    </div>
+  </header>
+
+  <!-- Main SPA Content Viewport -->
+  <main id="app-main-content" class="app-main-content" role="main">
+    <!-- View contents injected dynamically by Router -->
+  </main>
+
+  <!-- Fixed Mobile Bottom Navigation Bar -->
+  <nav class="bottom-nav-bar" id="bottom-nav" aria-label="Bottom Navigation">
+    <a href="#home" class="nav-tab-item active" data-route="home">
+      <span class="nav-tab-icon">🏠</span>
+      <span>Home</span>
+    </a>
+    <a href="#exams" class="nav-tab-item" data-route="exams">
+      <span class="nav-tab-icon">📚</span>
+      <span>Exams</span>
+    </a>
+    <a href="#mock" class="nav-tab-item" data-route="mock">
+      <span class="nav-tab-icon">⏱️</span>
+      <span>Mock CBT</span>
+    </a>
+    <a href="#saved" class="nav-tab-item" data-route="saved">
+      <span class="nav-tab-icon">⭐</span>
+      <span>Saved</span>
+      <span class="nav-badge-pill hidden" id="badge-saved-count">0</span>
+    </a>
+  </nav>
+
+  <!-- Application Controller Module -->
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

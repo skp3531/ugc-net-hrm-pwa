@@ -1,0 +1,87 @@
+/**
+ * Pariksha Dark Theme & Accessibility Stylesheet
+ * High-contrast OLED dark colors, smooth transitions, and typography scale
+ */
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+/* Smooth transition for theme switches */
+body, .app-top-bar, .bottom-nav-bar, .question-card, .exam-hero-card {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+/* High Contrast Adjustments for OLED */
+html.dark .question-card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+html.dark .option-row {
+  background: #182234;
+  border-color: #233147;
+}
+
+html.dark .option-row:hover {
+  background: #1e2c42;
+}
+
+/* Light Theme Contrast Refinements */
+html.light .question-card {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+html.light .option-row {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+html.light .option-row:hover {
+  background: #f1f5f9;
+}
+
+html.light .q-number-badge {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+html.light .cbt-header {
+  background: #1e293b;
+}
+
+html.light .cbt-palette-drawer {
+  background: #0f172a;
+}
+
+/* Responsive Table Container Zero Overflow Rule */
+.match-table-wrapper, .notes-table-responsive-wrapper {
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Print Stylesheet for offline revision notes */
+@media print {
+  .app-top-bar, .bottom-nav-bar, .pwa-install-banner, .btn-icon, .font-size-switcher, .mode-toggle-switch {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+
+  .question-card, .notes-section-card {
+    page-break-inside: avoid;
+    border: 1px solid #ccc !important;
+    box-shadow: none !important;
+  }
+}

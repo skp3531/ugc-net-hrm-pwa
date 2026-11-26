@@ -299,6 +299,23 @@ body.cbt-active-mode .pwa-install-banner {
   transform: translateY(-1px);
 }
 
+.btn-cbt.btn-next {
+  background: #334155;
+  color: #f8fafc;
+}
+.btn-cbt.btn-next:hover {
+  background: #475569;
+}
+
+.btn-cbt.btn-save-mark {
+  background: #6366f1;
+  color: #ffffff;
+  border: 1px solid #818cf8;
+}
+.btn-cbt.btn-save-mark:hover {
+  background: #4f46e5;
+}
+
 /* Backdrop for Mobile Slide-out Drawer */
 .cbt-palette-backdrop {
   position: fixed;
@@ -465,8 +482,6 @@ body.cbt-active-mode .pwa-install-banner {
     border-right: 2px solid #1e293b;
   }
 }
-  cursor: pointer;
-}
 
 /* Palette Legend Grid */
 .palette-legend-grid {
@@ -512,9 +527,27 @@ body.cbt-active-mode .pwa-install-banner {
   color: #ffffff !important;
 }
 
-.legend-badge.marked, .palette-num-btn.marked, .palette-num-btn.marked_answered {
+.legend-badge.marked, .palette-num-btn.marked {
   background: #8b5cf6 !important; /* Purple */
   color: #ffffff !important;
+}
+
+.legend-badge.marked_answered, .palette-num-btn.marked_answered {
+  background: #8b5cf6 !important; /* Purple with Green Dot */
+  color: #ffffff !important;
+  position: relative;
+}
+
+.legend-badge.marked_answered::after, .palette-num-btn.marked_answered::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 7px;
+  height: 7px;
+  background: #10b981;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
 }
 
 .legend-badge.not-visited, .palette-num-btn.not-visited {

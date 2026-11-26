@@ -25,19 +25,28 @@ export async function renderReaderView(container, router, params = {}) {
   `;
 
   let paperData;
-  try {
-    paperData = await dataLoader.loadPaper(filePath);
-  } catch (err) {
-    container.innerHTML = `
-      <div class="empty-state-card">
-        <span class="empty-icon">⚠️</span>
-        <h3>Could not load paper</h3>
-        <p>${err.message}</p>
-        <button type="button" class="btn-primary" id="btn-reader-back">← Go Back</button>
-      </div>
-    `;
-    container.querySelector('#btn-reader-back')?.addEventListener('click', () => router.navigate('exams'));
-    return;
+  if (params.questions && Array.isArray(params.questions)) {
+    paperData = {
+      paperId: params.paperId || 'revision-session',
+      title: params.title || 'Revision Session',
+      subtitle: params.subtitle || 'Targeted Practice · Mistake Mastery',
+      questions: params.questions
+    };
+  } else {
+    try {
+      paperData = await dataLoader.loadPaper(filePath);
+    } catch (err) {
+      container.innerHTML = `
+        <div class="empty-state-card">
+          <span class="empty-icon">⚠️</span>
+          <h3>Could not load paper</h3>
+          <p>${err.message}</p>
+          <button type="button" class="btn-primary" id="btn-reader-back">← Go Back</button>
+        </div>
+      `;
+      container.querySelector('#btn-reader-back')?.addEventListener('click', () => router.navigate('exams'));
+      return;
+    }
   }
 
   const questions = paperData.questions || [];
@@ -258,6 +267,7 @@ export async function renderReaderView(container, router, params = {}) {
           if (!question) return;
 
           // If already answered, allow re-attempt or update
+          const alreadyAnswered = userAnswers[qId] !== undefined;
           const isCorrect = (key === question.answer);
           userAnswers[qId] = key;
 
@@ -266,7 +276,8 @@ export async function renderReaderView(container, router, params = {}) {
             isCorrect,
             question,
             paperId: paperData.paperId || filePath,
-            selectedOption: key
+            selectedOption: key,
+            skipDuplicate: alreadyAnswered
           });
 
           state.savePaperProgress(paperData.paperId || filePath, {

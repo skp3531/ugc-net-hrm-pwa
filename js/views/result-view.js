@@ -37,13 +37,28 @@ export function renderResultView(container, router, params = {}) {
   }
 
   function getPerformanceBadge(accuracy) {
-    if (accuracy >= 80) return { text: 'Outstanding! JRF Tier', class: 'grade-jrf' };
-    if (accuracy >= 60) return { text: 'Good! NET Qualified Tier', class: 'grade-net' };
-    if (accuracy >= 40) return { text: 'Moderate: Needs Focus', class: 'grade-mod' };
-    return { text: 'Needs Improvement', class: 'grade-low' };
+    if (accuracy >= 80) return { text: '🌟 Excellent! JRF Candidate Tier', class: 'grade-jrf', tier: 'Excellent' };
+    if (accuracy >= 60) return { text: '⚡ Good! NET Qualified Tier', class: 'grade-net', tier: 'Good' };
+    if (accuracy >= 40) return { text: '📈 Average: Foundation Building', class: 'grade-mod', tier: 'Average' };
+    return { text: '⚠️ Needs Improvement: Focus on Basics', class: 'grade-low', tier: 'Needs Improvement' };
   }
 
   const perf = getPerformanceBadge(result.accuracy);
+
+  // Compute Strong vs Weak topics and Improvement suggestions
+  const topicEntries = Object.entries(result.topicStats || {}).map(([name, s]) => ({
+    name,
+    total: s.total,
+    correct: s.correct,
+    wrong: s.wrong,
+    accuracy: s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0
+  }));
+
+  const strongList = topicEntries.filter(t => t.accuracy >= 70);
+  const weakList = topicEntries.filter(t => t.accuracy < 60);
+
+  // Time per question
+  const secPerQ = result.totalQuestions > 0 ? Math.round(result.timeTakenSeconds / result.totalQuestions) : 0;
 
   function renderDashboard() {
     const filteredResults = result.questionResults.filter(item => {
@@ -101,6 +116,76 @@ export function renderResultView(container, router, params = {}) {
               <span class="metric-val text-gold">⏱️ ${formatTime(result.timeTakenSeconds)}</span>
               <span class="metric-label">Time Taken</span>
             </div>
+            <div class="metric-box">
+              <span class="metric-val text-purple">⚡ ${secPerQ}s</span>
+              <span class="metric-label">Pace / Question</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Strong & Weak Topic Detection & Strategic Advice -->
+        <section class="topic-insights-banner">
+          ${weakList.length > 0 ? `
+          <div class="diagnosis-box box-weak">
+            <div class="diagnosis-header">
+              <span class="diag-icon">🎯</span>
+              <div>
+                <h4 class="diag-title">Priority Focus Areas</h4>
+                <p class="diag-sub">Topics requiring revision before your next mock</p>
+              </div>
+            </div>
+            <div class="diag-tags-list">
+              ${weakList.map(t => `
+                <div class="diag-tag-pill pill-danger">
+                  <strong>${t.name}</strong>: ${t.correct}/${t.total} (${t.accuracy}%)
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          ` : ''}
+
+          ${strongList.length > 0 ? `
+          <div class="diagnosis-box box-strong">
+            <div class="diagnosis-header">
+              <span class="diag-icon">💪</span>
+              <div>
+                <h4 class="diag-title">Your Strongholds</h4>
+                <p class="diag-sub">High accuracy achieved in this test</p>
+              </div>
+            </div>
+            <div class="diag-tags-list">
+              ${strongList.map(t => `
+                <div class="diag-tag-pill pill-success">
+                  <strong>${t.name}</strong>: ${t.correct}/${t.total} (${t.accuracy}%)
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          ` : ''}
+
+          <!-- Improvement Suggestions -->
+          <div class="diagnosis-box" style="background: rgba(99, 102, 241, 0.08); border-color: rgba(99, 102, 241, 0.25);">
+            <div class="diagnosis-header">
+              <span class="diag-icon">💡</span>
+              <div>
+                <h4 class="diag-title">Strategic Improvement Next Steps</h4>
+                <p class="diag-sub">Tailored recommendation based on your exam results</p>
+              </div>
+            </div>
+            <ul class="improvement-tips-list" style="margin: 8px 0 0 20px; font-size: 13px; color: var(--text-main); line-height: 1.6;">
+              ${weakList.length > 0 ? `
+                <li>Open the <strong>Mistake Notebook</strong> to re-attempt the ${result.wrongCount} question(s) answered incorrectly.</li>
+                <li>Review the statutory notes and cheat sheets for <strong>${weakList.map(t => t.name).join(', ')}</strong>.</li>
+              ` : `
+                <li>Great accuracy across all topics! Maintain momentum by solving previous year papers under strict time limits.</li>
+              `}
+              ${result.unattemptedCount > 10 ? `
+                <li>You skipped ${result.unattemptedCount} questions. Remember that UGC NET has <strong>zero negative marking</strong> — attempt every question!</li>
+              ` : ''}
+              ${secPerQ > 90 ? `
+                <li>Your pace was ${secPerQ}s per question. Target under 72 seconds per question to finish with a 15-minute buffer.</li>
+              ` : ''}
+            </ul>
           </div>
         </section>
 

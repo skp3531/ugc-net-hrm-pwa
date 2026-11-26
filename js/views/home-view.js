@@ -1,11 +1,18 @@
 /**
  * Pariksha Home View
- * Features: Daily study streak, quick stats ring, exam/subject hero, resume buttons,
- * quick access to PYQs, MCQs, Mocks, Notes, Mistakes, and Bookmarks.
+ * Features:
+ * - Phase 8: Continue Learning card, Exam Readiness % ring
+ * - Phase 2: AI Study Insights ("Focus Today" intelligent recommendations)
+ * - Phase 10: Gamification level, XP progress bar, badges pill
+ * - Phase 11: Exam Countdown widget (Days remaining, weekly & monthly goals)
+ * - Daily study streak with accurately tracked calendar dots
+ * - Quick access to PYQs, MCQs, Mocks, Notes, Mistakes, and Bookmarks.
  */
 
 import { state } from '../state.js';
 import { dataLoader } from '../data-loader.js';
+import { getWeekDates, getDaysRemaining, escapeHtml } from '../utils/helpers.js';
+import { renderRadialProgress, renderProgressBar } from '../utils/charts.js';
 
 export async function renderHomeView(container, router) {
   const catalog = await dataLoader.loadCatalog(true);
@@ -19,7 +26,7 @@ export async function renderHomeView(container, router) {
   const mistakesCount = Object.keys(state.mistakes).length;
   const bookmarksCount = Object.keys(state.bookmarks).length;
   const solvedCount = streak.totalQuestionsSolved || 0;
-  const accuracy = solvedCount > 0 ? Math.round((streak.totalCorrect / solvedCount) * 100) : 0;
+  const accuracy = state.getAccuracy();
 
   // Find latest PYQ, MCQ, Mock and Notes
   const pyqList = (subject && subject.categories && subject.categories.pyq) ? subject.categories.pyq : [];
@@ -31,6 +38,25 @@ export async function renderHomeView(container, router) {
   const firstMock = mockList[0];
   const firstNote = notesList[0];
   const firstMcq = mcqList[0];
+
+  // Phase 8: Continue Learning & Exam Readiness
+  const lastActivity = state.getLastActivity();
+  const readiness = state.getExamReadiness();
+
+  // Phase 2: Focus Today recommendations
+  const focusRecs = state.getFocusRecommendations();
+
+  // Phase 10: Gamification
+  const level = state.gamification.level || 1;
+  const levelTitle = state.getLevelTitle();
+  const levelProgress = state.getLevelProgress();
+  const badges = state.getBadges().filter(b => b.unlocked);
+
+  // Phase 11: Exam Countdown
+  const targetExamDate = state.settings.examDate || '2026-06-15';
+  const daysLeft = getDaysRemaining(targetExamDate);
+  const weekly = state.getWeeklyProgress();
+  const monthly = state.getMonthlyProgress();
 
   const topicChips = exam?.id === 'powergrid'
     ? [
@@ -51,6 +77,69 @@ export async function renderHomeView(container, router) {
 
   container.innerHTML = `
     <div class="view-home animate-fade-in">
+      <!-- Top Streak & Gamification Level Banner -->
+      <section class="home-gamification-strip">
+        <div class="user-level-pill clickable" id="strip-goto-analytics" title="View Gamification & Analytics">
+          <div class="level-badge-avatar">Lv.${level}</div>
+          <div class="level-info-mini">
+            <span class="level-title-mini">${levelTitle}</span>
+            <div class="xp-mini-bar">
+              ${renderProgressBar(levelProgress.percent, { color: '#8b5cf6', height: 4 })}
+            </div>
+          </div>
+          <span class="badges-pill-mini">🏆 ${badges.length}</span>
+        </div>
+
+        <div class="streak-flame-pill clickable" id="strip-goto-streak" title="Daily study streak">
+          <span class="flame-emoji">🔥</span>
+          <span class="streak-num">${streak.currentStreak}d</span>
+        </div>
+      </section>
+
+      <!-- Exam Countdown & Readiness Widget (Phase 11 & Phase 8) -->
+      <section class="home-countdown-widget">
+        <div class="countdown-main">
+          <div class="countdown-days-box">
+            <span class="days-big">${daysLeft != null && daysLeft >= 0 ? daysLeft : '—'}</span>
+            <span class="days-label">Days to Exam</span>
+          </div>
+          <div class="countdown-target-info">
+            <div class="target-exam-name">${exam ? exam.name : 'UGC NET'} (June 2026 Cycle)</div>
+            <div class="target-sub-text">Readiness: <strong>${readiness.overall}%</strong> · ${readiness.overall >= 70 ? 'High Confidence' : readiness.overall >= 40 ? 'On Track' : 'Needs Practice'}</div>
+            <div class="goals-mini-row">
+              <span title="Weekly target">Week: <strong>${weekly.completed}/${weekly.goal}</strong> Qs</span>
+              <span title="Monthly target">Month: <strong>${monthly.completed}/${monthly.goal}</strong> Qs</span>
+            </div>
+          </div>
+          <div class="countdown-ring">
+            ${renderRadialProgress(readiness.overall, {
+              size: 54,
+              strokeWidth: 5,
+              color: readiness.overall >= 70 ? '#10b981' : '#8b5cf6'
+            })}
+          </div>
+        </div>
+      </section>
+
+      <!-- Phase 8: Continue Learning Card -->
+      ${lastActivity ? `
+      <section class="home-continue-section">
+        <div class="continue-learning-card" id="card-continue-learning">
+          <div class="continue-icon">⏯️</div>
+          <div class="continue-info">
+            <div class="continue-tag">CONTINUE LEARNING</div>
+            <h3 class="continue-title">${lastActivity.paperId.replace(/^data\/.*\//, '').replace(/\.json$/, '').replace(/-/g, ' ').toUpperCase()}</h3>
+            <div class="continue-meta">
+              <span>${Object.keys(lastActivity.answers || {}).length} Answered</span>
+              <span>·</span>
+              <span>Page ${lastActivity.lastPage || 1}</span>
+            </div>
+          </div>
+          <button type="button" class="btn-resume-cta" id="btn-resume-learning">Resume →</button>
+        </div>
+      </section>
+      ` : ''}
+
       <!-- Top Streak & Daily Target Card -->
       <section class="home-streak-card">
         <div class="streak-header">
@@ -61,14 +150,36 @@ export async function renderHomeView(container, router) {
               <div class="streak-subtitle">${streak.currentStreak > 1 ? 'Keep the momentum going strong!' : 'Start your daily preparation habit!'}</div>
             </div>
           </div>
-          <div class="streak-badge-pill">Daily Goal</div>
+          <div class="streak-badge-pill">Best: ${streak.bestStreak || streak.currentStreak}d</div>
         </div>
 
-        <!-- Weekly Activity Dots -->
+        <!-- Weekly Activity Dots (Accurately Tracked) -->
         <div class="streak-week-track">
           ${renderStreakDots(streak.studyDays)}
         </div>
       </section>
+
+      <!-- Phase 2: AI Study Insights ("Focus Today") -->
+      ${focusRecs.length > 0 ? `
+      <section class="home-focus-section">
+        <div class="section-header-flex">
+          <h2 class="section-heading">🎯 Focus Today</h2>
+          <span class="focus-pill-tag">AI Study Insights</span>
+        </div>
+        <div class="focus-cards-scroll">
+          ${focusRecs.map(rec => `
+            <div class="focus-rec-card clickable" data-action="focus-rec" data-type="${rec.type}" data-title="${escapeHtml(rec.title)}">
+              <div class="focus-card-icon">${rec.icon}</div>
+              <div class="focus-card-body">
+                <div class="focus-rec-title">${escapeHtml(rec.title)}</div>
+                <div class="focus-rec-msg">${escapeHtml(rec.message)}</div>
+              </div>
+              <div class="focus-card-arrow">→</div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+      ` : ''}
 
       <!-- Active Exam Selector Hero -->
       <section class="exam-hero-card">
@@ -85,11 +196,11 @@ export async function renderHomeView(container, router) {
 
         <!-- Quick Stats Pill Row -->
         <div class="stats-pills-grid">
-          <div class="stat-pill-item">
+          <div class="stat-pill-item clickable" id="pill-goto-analytics-solved">
             <span class="stat-value">${solvedCount}</span>
             <span class="stat-label">Solved</span>
           </div>
-          <div class="stat-pill-item">
+          <div class="stat-pill-item clickable" id="pill-goto-analytics-acc">
             <span class="stat-value">${accuracy}%</span>
             <span class="stat-label">Accuracy</span>
           </div>
@@ -208,6 +319,49 @@ export async function renderHomeView(container, router) {
     router.navigate('exams', { tab: 'pyq' });
   });
 
+  // Resume learning click
+  const resumeHandler = () => {
+    if (lastActivity) {
+      router.navigate('reader', {
+        file: lastActivity.paperId,
+        mode: 'practice',
+        page: lastActivity.lastPage || 1
+      });
+    }
+  };
+  document.getElementById('card-continue-learning')?.addEventListener('click', resumeHandler);
+  document.getElementById('btn-resume-learning')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    resumeHandler();
+  });
+
+  // Gamification & Analytics shortcuts
+  document.getElementById('strip-goto-analytics')?.addEventListener('click', () => {
+    router.navigate('analytics');
+  });
+  document.getElementById('strip-goto-streak')?.addEventListener('click', () => {
+    router.navigate('analytics');
+  });
+  document.getElementById('pill-goto-analytics-solved')?.addEventListener('click', () => {
+    router.navigate('analytics');
+  });
+  document.getElementById('pill-goto-analytics-acc')?.addEventListener('click', () => {
+    router.navigate('analytics');
+  });
+
+  // Focus recommendations action
+  container.querySelectorAll('[data-action="focus-rec"]').forEach(card => {
+    card.addEventListener('click', () => {
+      const type = card.getAttribute('data-type');
+      const title = card.getAttribute('data-title');
+      if (type === 'revision_due' || type === 'mistake_concentration') {
+        router.navigate('saved', { tab: 'mistakes' });
+      } else {
+        router.navigate('search', { query: title });
+      }
+    });
+  });
+
   // Attach click for all PYQ cards - Default to 'study' mode (direct answers revealed)
   container.querySelectorAll('[data-action="open-pyq"]').forEach(card => {
     card.addEventListener('click', () => {
@@ -254,17 +408,21 @@ export async function renderHomeView(container, router) {
 
 function renderStreakDots(studyDays = []) {
   const days = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+  const weekDates = getWeekDates();
   const today = new Date();
   const currentDayOfWeek = (today.getDay() + 6) % 7; // Monday = 0
 
   return days.map((dayLabel, idx) => {
-    const isPastOrToday = idx <= currentDayOfWeek;
+    const dateStr = weekDates[idx];
+    const isStudied = Array.isArray(studyDays) && studyDays.includes(dateStr);
     const isToday = idx === currentDayOfWeek;
+    const isFuture = idx > currentDayOfWeek;
+
     return `
-      <div class="week-day-col ${isToday ? 'is-today' : ''}">
+      <div class="week-day-col ${isToday ? 'is-today' : ''} ${isFuture ? 'is-future' : ''}">
         <span class="day-letter">${dayLabel}</span>
-        <div class="day-dot ${isPastOrToday ? 'active' : ''}">
-          ${isPastOrToday ? '✓' : ''}
+        <div class="day-dot ${isStudied ? 'active' : ''}">
+          ${isStudied ? '✓' : ''}
         </div>
       </div>
     `;

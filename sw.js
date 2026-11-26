@@ -4,7 +4,7 @@
  * Provides offline-first caching for Indian Competitive Exam Prep PWA
  */
 
-const CACHE_VERSION = 'pariksha-v1.4.1';
+const CACHE_VERSION = 'pariksha-v2.0.0';
 const STATIC_CACHE = `pariksha-static-${CACHE_VERSION}`;
 const DATA_CACHE = `pariksha-data-${CACHE_VERSION}`;
 
@@ -19,6 +19,8 @@ const RAW_ASSETS = [
   'js/app.js',
   'js/state.js',
   'js/data-loader.js',
+  'js/utils/helpers.js',
+  'js/utils/charts.js',
   'js/utils/renderer.js',
   'js/utils/pwa.js',
   'js/views/home-view.js',
@@ -29,6 +31,7 @@ const RAW_ASSETS = [
   'js/views/notes-view.js',
   'js/views/saved-view.js',
   'js/views/search-view.js',
+  'js/views/analytics-view.js',
   'icons/favicon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',

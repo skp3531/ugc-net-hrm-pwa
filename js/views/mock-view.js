@@ -77,16 +77,27 @@ export async function renderMockView(container, router, params = {}) {
     let answered = 0;
     let notAnswered = 0;
     let marked = 0;
+    let markedAnswered = 0;
     let notVisited = 0;
 
     Object.values(responses).forEach(r => {
       if (r.status === 'answered') answered++;
       else if (r.status === 'not_answered') notAnswered++;
-      else if (r.status === 'marked' || r.status === 'marked_answered') marked++;
+      else if (r.status === 'marked_answered') markedAnswered++;
+      else if (r.status === 'marked') marked++;
       else notVisited++;
     });
 
-    return { answered, notAnswered, marked, notVisited };
+    return { answered, notAnswered, marked, markedAnswered, notVisited };
+  }
+
+  function persistSession() {
+    state.saveActiveMock({
+      paperId: mockData.paperId || filePath,
+      timeRemaining,
+      responses,
+      currentIndex
+    });
   }
 
   function formatTime(seconds) {
@@ -168,11 +179,17 @@ export async function renderMockView(container, router, params = {}) {
                 <button type="button" class="btn-cbt btn-prev" id="btn-cbt-prev" ${currentIndex === 0 ? 'disabled' : ''} title="Go to previous question">
                   ← Previous
                 </button>
+                <button type="button" class="btn-cbt btn-next" id="btn-cbt-next" ${currentIndex === totalQuestions - 1 ? 'disabled' : ''} title="Go to next question">
+                  Next →
+                </button>
               </div>
 
               <div class="toolbar-right">
                 <button type="button" class="btn-cbt btn-review" id="btn-cbt-review" title="Mark for review and go to next question">
-                  Mark for Review &amp; Next
+                  Mark for Review
+                </button>
+                <button type="button" class="btn-cbt btn-save-mark" id="btn-cbt-save-mark" title="Save chosen answer and mark for review">
+                  Save &amp; Mark for Review
                 </button>
                 <button type="button" class="btn-cbt btn-save-next" id="btn-cbt-save-next" title="Save answer and go to next question">
                   Save &amp; Next →
@@ -203,17 +220,21 @@ export async function renderMockView(container, router, params = {}) {
               <button type="button" class="btn-close-palette" id="btn-close-palette" aria-label="Close Palette">✕</button>
             </div>
 
-            <!-- NTA Official Legend Badges -->
+            <!-- NTA Official Legend Badges (5 Standard States) -->
             <div class="palette-legend-grid">
               <div class="legend-item" title="Questions answered">
                 <span class="legend-badge answered">${stats.answered}</span>
                 <span class="legend-text">Answered</span>
               </div>
+              <div class="legend-item" title="Answered & marked for review (will be evaluated)">
+                <span class="legend-badge marked_answered">${stats.markedAnswered}</span>
+                <span class="legend-text">Answered &amp; Review</span>
+              </div>
               <div class="legend-item" title="Questions visited but not answered">
                 <span class="legend-badge not-answered">${stats.notAnswered}</span>
                 <span class="legend-text">Not Answered</span>
               </div>
-              <div class="legend-item" title="Questions marked for review">
+              <div class="legend-item" title="Questions marked for review (not answered)">
                 <span class="legend-badge marked">${stats.marked}</span>
                 <span class="legend-text">Review</span>
               </div>
@@ -265,6 +286,10 @@ export async function renderMockView(container, router, params = {}) {
                 <div class="summary-row text-green">
                   <span>Answered:</span>
                   <strong>${stats.answered}</strong>
+                </div>
+                <div class="summary-row text-purple">
+                  <span>Answered &amp; Marked for Review:</span>
+                  <strong>${stats.markedAnswered}</strong>
                 </div>
                 <div class="summary-row text-red">
                   <span>Not Answered:</span>
@@ -359,6 +384,8 @@ export async function renderMockView(container, router, params = {}) {
       currentResp.answer = null;
       currentResp.status = 'not_answered';
       container.querySelectorAll('.option-row').forEach(r => r.classList.remove('is-selected'));
+      persistSession();
+      renderInterface();
     });
 
     // 3. Save & Next button
@@ -376,11 +403,26 @@ export async function renderMockView(container, router, params = {}) {
           responses[questions[currentIndex].id].status = 'not_answered';
         }
       }
+      persistSession();
       renderInterface();
     });
 
-    // 4. Mark for Review & Next button
+    // 4. Mark for Review button (advances without setting answer)
     container.querySelector('#btn-cbt-review')?.addEventListener('click', () => {
+      currentResp.status = 'marked';
+
+      if (currentIndex < totalQuestions - 1) {
+        currentIndex++;
+        if (responses[questions[currentIndex].id].status === 'not_visited') {
+          responses[questions[currentIndex].id].status = 'not_answered';
+        }
+      }
+      persistSession();
+      renderInterface();
+    });
+
+    // 5. Save & Mark for Review button
+    container.querySelector('#btn-cbt-save-mark')?.addEventListener('click', () => {
       if (currentResp.answer) {
         currentResp.status = 'marked_answered';
       } else {
@@ -393,22 +435,41 @@ export async function renderMockView(container, router, params = {}) {
           responses[questions[currentIndex].id].status = 'not_answered';
         }
       }
+      persistSession();
       renderInterface();
     });
 
-    // 5. Previous button
+    // 6. Next button (advances without saving answer)
+    container.querySelector('#btn-cbt-next')?.addEventListener('click', () => {
+      if (!currentResp.answer && currentResp.status === 'not_visited') {
+        currentResp.status = 'not_answered';
+      }
+      if (currentIndex < totalQuestions - 1) {
+        currentIndex++;
+        if (responses[questions[currentIndex].id].status === 'not_visited') {
+          responses[questions[currentIndex].id].status = 'not_answered';
+        }
+      }
+      persistSession();
+      renderInterface();
+    });
+
+    // 7. Previous button
     container.querySelector('#btn-cbt-prev')?.addEventListener('click', () => {
       if (currentIndex > 0) {
         currentIndex--;
+        persistSession();
         renderInterface();
       }
     });
 
-    // 6. Palette drawer toggles
+    // 8. Palette drawer toggles
     container.querySelector('#btn-toggle-palette')?.addEventListener('click', () => {
       isPaletteOpen = !isPaletteOpen;
       const drawer = container.querySelector('#cbt-palette-drawer');
+      const backdrop = container.querySelector('#cbt-palette-backdrop');
       if (drawer) drawer.classList.toggle('open', isPaletteOpen);
+      if (backdrop) backdrop.classList.toggle('active', isPaletteOpen);
     });
 
     container.querySelector('#btn-close-palette')?.addEventListener('click', () => {
@@ -427,7 +488,7 @@ export async function renderMockView(container, router, params = {}) {
       if (backdrop) backdrop.classList.remove('active');
     });
 
-    // 7. Palette number buttons click
+    // 9. Palette number buttons click
     container.querySelectorAll('.palette-num-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const targetIdx = parseInt(btn.getAttribute('data-index'), 10);
@@ -436,6 +497,7 @@ export async function renderMockView(container, router, params = {}) {
           responses[questions[currentIndex].id].status = 'not_answered';
         }
         isPaletteOpen = false;
+        persistSession();
         renderInterface();
       });
     });

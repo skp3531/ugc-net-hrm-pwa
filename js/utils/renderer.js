@@ -9,6 +9,7 @@
  */
 
 import { state } from '../state.js';
+import { escapeHtml } from './helpers.js';
 
 export function renderQuestionCard(question, index, options = {}) {
   const {
@@ -305,14 +306,4 @@ function renderExplanationPanel(question, mode, userAnswer, showExplanation) {
       </div>
     </div>
   `;
-}
-
-function escapeHtml(str) {
-  if (!str) return '';
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
 }

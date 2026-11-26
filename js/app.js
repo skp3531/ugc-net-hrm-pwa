@@ -13,6 +13,7 @@ import { renderResultView } from './views/result-view.js';
 import { renderNotesView } from './views/notes-view.js';
 import { renderSavedView } from './views/saved-view.js';
 import { renderSearchView } from './views/search-view.js';
+import { renderAnalyticsView } from './views/analytics-view.js';
 
 class AppRouter {
   constructor() {
@@ -202,6 +203,9 @@ class AppRouter {
         break;
       case 'saved':
         renderSavedView(this.mainContainer, this, params);
+        break;
+      case 'analytics':
+        renderAnalyticsView(this.mainContainer, this, params);
         break;
       case 'search':
         await renderSearchView(this.mainContainer, this, params);

@@ -13,6 +13,7 @@
 
 import { state } from '../state.js';
 import { dataLoader } from '../data-loader.js';
+import { escapeHtml } from '../utils/helpers.js';
 
 export async function renderNotesView(container, router, params = {}) {
   const filePath = params.file || 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json';
@@ -359,14 +360,4 @@ function renderTableHtml(tbl) {
       </div>
     </div>
   `;
-}
-
-function escapeHtml(str) {
-  if (!str) return '';
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
 }

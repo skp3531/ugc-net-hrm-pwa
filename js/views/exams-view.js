@@ -1,11 +1,14 @@
 /**
  * Pariksha Exams Explorer View
  * Navigates hierarchy:
- * Exam -> Subject -> [Notes, MCQ, PYQ, Mock Test]
+ * Exam -> Subject -> [Learning Path, Notes, MCQ, PYQ, Mock Test]
+ * Upgraded with Phase 7: Recommended 4-Step Learning Path System with progress tracking
  */
 
 import { state } from '../state.js';
 import { dataLoader } from '../data-loader.js';
+import { escapeHtml } from '../utils/helpers.js';
+import { renderProgressBar } from '../utils/charts.js';
 
 export async function renderExamsView(container, router, params = {}) {
   const catalog = await dataLoader.loadCatalog(true);
@@ -18,8 +21,8 @@ export async function renderExamsView(container, router, params = {}) {
   let selectedSubjectId = params.subjectId || state.settings.activeSubject || (subjects[0] ? subjects[0].id : '');
   let currentSubject = subjects.find(s => s.id === selectedSubjectId) || subjects[0];
 
-  // Active category tab: 'pyq' | 'mcq' | 'mock' | 'notes'
-  let activeTab = params.tab || 'pyq';
+  // Active category tab: 'path' | 'pyq' | 'mcq' | 'mock' | 'notes'
+  let activeTab = params.tab || 'path';
 
   container.innerHTML = `
     <div class="view-exams animate-fade-in">
@@ -59,9 +62,14 @@ export async function renderExamsView(container, router, params = {}) {
         ` : ''}
       </section>
 
-      <!-- Content Categories Tabs (PYQ, MCQ, Mock Test, Notes) -->
+      <!-- Content Categories Tabs (Learning Flow, PYQ, MCQ, Mock Test, Notes) -->
       <section class="content-tabs-container">
         <div class="category-tabs-bar" role="tablist">
+          <button type="button" class="cat-tab-btn ${activeTab === 'path' ? 'active' : ''}" data-tab="path" role="tab">
+            <span class="tab-icon">🗺️</span>
+            <span class="tab-text">Learning Flow</span>
+            <span class="tab-badge badge-accent">4 Steps</span>
+          </button>
           <button type="button" class="cat-tab-btn ${activeTab === 'pyq' ? 'active' : ''}" data-tab="pyq" role="tab">
             <span class="tab-icon">📑</span>
             <span class="tab-text">PYQs</span>
@@ -86,7 +94,7 @@ export async function renderExamsView(container, router, params = {}) {
 
         <!-- Category Content Cards List -->
         <div class="category-content-pane" id="category-content-pane">
-          ${renderCategoryCards(currentSubject, activeTab)}
+          ${activeTab === 'path' ? renderLearningPath(currentSubject) : renderCategoryCards(currentSubject, activeTab)}
         </div>
       </section>
     </div>
@@ -118,16 +126,146 @@ export async function renderExamsView(container, router, params = {}) {
       tabBtn.classList.add('active');
       const pane = container.querySelector('#category-content-pane');
       if (pane) {
-        pane.innerHTML = renderCategoryCards(currentSubject, tab);
-        attachCardListeners(pane, router, tab);
+        if (tab === 'path') {
+          pane.innerHTML = renderLearningPath(currentSubject);
+          attachPathListeners(pane, router, currentSubject);
+        } else {
+          pane.innerHTML = renderCategoryCards(currentSubject, tab);
+          attachCardListeners(pane, router, tab);
+        }
       }
     });
   });
 
   const pane = container.querySelector('#category-content-pane');
   if (pane) {
-    attachCardListeners(pane, router, activeTab);
+    if (activeTab === 'path') {
+      attachPathListeners(pane, router, currentSubject);
+    } else {
+      attachCardListeners(pane, router, activeTab);
+    }
   }
+}
+
+function renderLearningPath(subject) {
+  const topics = [
+    { id: 'management-functions', name: 'Principles & Functions of Management', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' },
+    { id: 'human-resource-mgmt', name: 'Human Resource Management & Talent Acquisition', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' },
+    { id: 'human-resource-dev', name: 'Human Resource Development (HRD) & OD', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' },
+    { id: 'org-behaviour', name: 'Organizational Behaviour, Motivation & Leadership', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' },
+    { id: 'industrial-relations', name: 'Industrial Relations & Trade Unions Act 1926', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' },
+    { id: 'labour-legislation', name: 'Labour Legislation & 4 New Labour Codes 2019-20', notesFile: 'data/ugc-net/hrm-code-55/notes-management-and-its-functions.json' }
+  ];
+
+  return `
+    <div class="learning-path-container">
+      <div class="path-intro-box">
+        <div class="path-intro-header">
+          <span class="path-star-icon">⭐</span>
+          <div>
+            <h3 class="path-intro-title">Recommended Study Flow</h3>
+            <p class="path-intro-sub">Master every unit through our scientifically structured 4-step sequence</p>
+          </div>
+        </div>
+        <div class="path-steps-legend">
+          <span class="step-pill">1. Read Notes</span>
+          <span class="step-arrow">→</span>
+          <span class="step-pill">2. Topic MCQ</span>
+          <span class="step-arrow">→</span>
+          <span class="step-pill">3. PYQ</span>
+          <span class="step-arrow">→</span>
+          <span class="step-pill">4. Mock CBT</span>
+        </div>
+      </div>
+
+      <div class="topics-path-list">
+        ${topics.map((t, idx) => {
+          const prog = state.getTopicLearningProgress(t.id);
+          return `
+            <div class="topic-path-card" id="path-topic-${t.id}">
+              <div class="topic-path-header">
+                <div class="tph-left">
+                  <span class="unit-num-badge">Unit ${idx + 1}</span>
+                  <h4 class="topic-path-name">${escapeHtml(t.name)}</h4>
+                </div>
+                <div class="tph-right">
+                  <span class="prog-pct-pill ${prog.percentage === 100 ? 'done' : ''}">${prog.percentage}% Complete</span>
+                </div>
+              </div>
+
+              <div class="topic-path-bar">
+                ${renderProgressBar(prog.percentage, { color: prog.percentage === 100 ? '#10b981' : '#6366f1', height: 6 })}
+              </div>
+
+              <!-- 4 Interactive Steps -->
+              <div class="path-steps-grid">
+                <div class="path-step-item ${prog.notes ? 'step-completed' : ''}" data-step="notes" data-topic="${t.id}" data-file="${t.notesFile}">
+                  <span class="step-num-icon">${prog.notes ? '✓' : '1'}</span>
+                  <div class="step-content">
+                    <span class="step-action-label">Step 1</span>
+                    <span class="step-title">Read Notes</span>
+                  </div>
+                </div>
+
+                <div class="path-step-item ${prog.mcq ? 'step-completed' : ''}" data-step="mcq" data-topic="${t.id}">
+                  <span class="step-num-icon">${prog.mcq ? '✓' : '2'}</span>
+                  <div class="step-content">
+                    <span class="step-action-label">Step 2</span>
+                    <span class="step-title">Topic MCQ</span>
+                  </div>
+                </div>
+
+                <div class="path-step-item ${prog.pyq ? 'step-completed' : ''}" data-step="pyq" data-topic="${t.id}">
+                  <span class="step-num-icon">${prog.pyq ? '✓' : '3'}</span>
+                  <div class="step-content">
+                    <span class="step-action-label">Step 3</span>
+                    <span class="step-title">Solve PYQ</span>
+                  </div>
+                </div>
+
+                <div class="path-step-item ${prog.mock ? 'step-completed' : ''}" data-step="mock" data-topic="${t.id}">
+                  <span class="step-num-icon">${prog.mock ? '✓' : '4'}</span>
+                  <div class="step-content">
+                    <span class="step-action-label">Step 4</span>
+                    <span class="step-title">CBT Mock</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function attachPathListeners(pane, router, subject) {
+  pane.querySelectorAll('.path-step-item').forEach(stepBtn => {
+    stepBtn.addEventListener('click', () => {
+      const step = stepBtn.getAttribute('data-step');
+      const topicId = stepBtn.getAttribute('data-topic');
+      const notesFile = stepBtn.getAttribute('data-file');
+
+      // Toggle step completion status
+      const currentProg = state.getTopicLearningProgress(topicId);
+      const isDone = !currentProg[step];
+      state.updateLearningPath(topicId, step, isDone);
+
+      // Launch corresponding resource
+      if (step === 'notes' && notesFile) {
+        router.navigate('notes', { file: notesFile });
+      } else if (step === 'mcq') {
+        const firstMcq = subject?.categories?.mcq?.[0];
+        if (firstMcq) router.navigate('reader', { file: firstMcq.file, title: firstMcq.title, mode: 'practice' });
+      } else if (step === 'pyq') {
+        const firstPyq = subject?.categories?.pyq?.[0];
+        if (firstPyq) router.navigate('reader', { file: firstPyq.file, title: firstPyq.title, mode: 'study' });
+      } else if (step === 'mock') {
+        const firstMock = subject?.categories?.mock?.[0];
+        if (firstMock) router.navigate('mock', { file: firstMock.file, title: firstMock.title });
+      }
+    });
+  });
 }
 
 function renderCategoryCards(subject, category) {
@@ -251,7 +389,6 @@ function attachCardListeners(pane, router, category) {
       } else if (category === 'notes') {
         router.navigate('notes', { file, title });
       } else {
-        // Default to study mode (direct answers revealed)
         router.navigate('reader', { file, title, mode: 'study' });
       }
     });

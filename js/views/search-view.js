@@ -5,6 +5,7 @@
 
 import { dataLoader } from '../data-loader.js';
 import { renderQuestionCard } from '../utils/renderer.js';
+import { escapeHtml } from '../utils/helpers.js';
 
 export async function renderSearchView(container, router, params = {}) {
   let query = params.query || '';
@@ -146,14 +147,4 @@ export async function renderSearchView(container, router, params = {}) {
   }
 
   renderView();
-}
-
-function escapeHtml(str) {
-  if (!str) return '';
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
 }

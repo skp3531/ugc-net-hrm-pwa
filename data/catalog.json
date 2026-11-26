@@ -21,9 +21,9 @@
           "description": "Comprehensive prep covering Human Resource Management, Organizational Behaviour, Industrial Relations, Labour Laws, and Labour Welfare.",
           "stats": {
             "pyqCount": 3,
-            "mcqCount": 2,
+            "mcqCount": 1,
             "mockCount": 1,
-            "notesCount": 2
+            "notesCount": 1
           },
           "categories": {
             "pyq": [
@@ -68,16 +68,6 @@
                 "marksPerQuestion": 2,
                 "negativeMarks": 0,
                 "file": "data/ugc-net/hrm-code-55/mcq-labour-laws.json"
-              },
-              {
-                "id": "powergrid-raw",
-                "title": "powergrid-raw",
-                "subtitle": "6 High-Yield Exam Questions",
-                "totalQuestions": 6,
-                "durationMinutes": 12,
-                "marksPerQuestion": 2,
-                "negativeMarks": 0,
-                "file": "data/powergrid/powergrid-raw.json"
               }
             ],
             "mock": [
@@ -103,17 +93,6 @@
                 "negativeMarks": 0,
                 "file": "data/ugc-net/hrm-code-55/notes-labour-codes.json",
                 "readTime": "15 min read"
-              },
-              {
-                "id": "notes-powergrid-standards",
-                "title": "POWERGRID Master Study Note & Technical Standards",
-                "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances (CEA Regulations 2010)",
-                "totalQuestions": 0,
-                "durationMinutes": 0,
-                "marksPerQuestion": 2,
-                "negativeMarks": 0,
-                "file": "data/powergrid/notes-powergrid-standards.json",
-                "readTime": "20 min read"
               }
             ]
           }
@@ -170,7 +149,7 @@
               {
                 "id": "notes-powergrid-standards",
                 "title": "POWERGRID Master Study Note & Technical Standards",
-                "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances",
+                "subtitle": "Corporate Profile, HVDC & GIS Milestones, ESG Roadmap, Financials & CEA Clearances (CEA Regulations 2010)",
                 "totalQuestions": 0,
                 "durationMinutes": 0,
                 "marksPerQuestion": 2,

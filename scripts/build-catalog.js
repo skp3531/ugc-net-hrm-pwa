@@ -39,6 +39,13 @@ if (fs.existsSync(CATALOG_PATH)) {
   }
 }
 
+// Reset categories before indexing each run
+for (const exam of catalog.exams) {
+  for (const subject of exam.subjects || []) {
+    subject.categories = { pyq: [], mcq: [], mock: [], notes: [] };
+  }
+}
+
 // Find all JSON files inside /data (excluding catalog.json)
 function walkDir(dir) {
   let results = [];
@@ -48,7 +55,7 @@ function walkDir(dir) {
     const stat = fs.statSync(fullPath);
     if (stat && stat.isDirectory()) {
       results = results.concat(walkDir(fullPath));
-    } else if (file.endsWith('.json') && file !== 'catalog.json' && !file.includes('raw')) {
+    } else if (file.endsWith('.json') && file !== 'catalog.json' && !file.toLowerCase().includes('raw')) {
       results.push(fullPath);
     }
   }
